@@ -1,0 +1,637 @@
+@18 | 웹툰 제작 온라인 강좌 홍보
+#해석
+저는 Toon Skills Company의 매니저 Charlie Reeves입니다. 새로운 웹툰 제작 기술과 기법에 관심이 있으시다면, 이 게시물은 여러분을 위한 것입니다. 올해 저희는 웹툰 제작에 관한 다양한 내용을 담은 특별 온라인 강좌를 개설했습니다. 각 강좌는 여러분의 그림 실력과 스토리텔링 실력 향상을 돕는 10개의 단원으로 구성되어 있습니다. 게다가 이 강좌들은 초급부터 고급까지 어떤 수준에도 맞도록 설계되어 있습니다. 강좌 하나에 45달러이며, 6개월 동안 원하는 만큼 여러 번 강좌를 시청할 수 있습니다. 재능 있고 경험 많은 강사진과 함께하는 저희 강좌는 여러분에게 창의성의 새로운 세계를 열어 줄 것입니다. 이제 https://webtoonskills.com에서 여러분의 웹툰 세계를 만들기 시작할 때입니다.
+#단어
+technique | 기법
+post | 게시물
+launch | 개설하다, 출시하다
+a variety of | 다양한
+production | 제작
+consist of | ~로 구성되다
+unit | 단원
+be designed to | ~하도록 설계되다
+suit | ~에 맞다
+advanced | 고급의
+talented | 재능 있는
+instructor | 강사
+#구문
+we've launched special online courses, **which contain** a variety of contents || 계속적 용법의 관계대명사 which(= and they contain).
+ten units **that help improve** your drawing and story-telling skills || help + (to) 동사원형: ~하는 것을 돕다.
+you can watch your course **as many times as you want** || as many + 복수명사 + as ~: ~만큼 많은 ….
+**It's time to start creating** your webtoon world || It's time to부정사: ~할 때이다. start + 동명사.
+
+@19 | 버스를 기다리며 초조하다가 제시간에 탄 David (초조 → 안도)
+#해석
+David는 Vancouver에서 새 직장 일을 시작하려 하고 있었고, 버스를 기다리고 있었다. 그는 계속해서 시계와 버스가 올 방향을 번갈아 쳐다보았다. 그는 '버스가 아직 안 오네. 첫날부터 늦으면 안 되는데.'라고 생각했다. David는 마음을 놓을 수 없었다. 그가 다시 고개를 들었을 때, 그는 그의 직장으로 곧장 가는 다른 버스가 오는 것을 보았다. 버스는 그의 앞에 멈춰 문을 열었다. 그는 '휴! 다행히 이 버스가 딱 제시간에 와서 늦지 않겠어.'라고 생각하며 버스에 올랐다. 그는 버스의 빈자리에 등을 기대고 깊은 숨을 들이쉬었고, 마침내 긴장을 풀 수 있었다.
+#단어
+back and forth | 왔다 갔다, 번갈아
+direction | 방향
+at ease | 마음 편히
+look up | 고개를 들다, 올려다보다
+get on | ~에 타다
+just in time | 딱 제시간에
+lean back | 등을 기대다
+unoccupied | 비어 있는
+take a deep breath | 심호흡하다
+nervous | 초조한
+relieved | 안도한
+#구문
+He **kept looking** back and forth between his watch and **the direction the bus would come from**. || keep -ing: 계속 ~하다. direction 뒤에 목적격 관계대명사 생략(전치사 from이 뒤에 남음).
+he **saw** a different bus **coming** that was going right to his work || 지각동사 see + 목적어 + -ing. that절은 a different bus를 수식(분리된 관계사절).
+He got on the bus **thinking**, "Phew! ~" || 부대상황의 분사구문.
+took a deep breath, **finally able to relax** || being이 생략된 분사구문(= being finally able to relax).
+
+@20 | 조직 문화 형성에는 가치를 반영한 행동을 공유하는 명시적 지침이 필요하다
+#해석
+가치만으로는 문화를 만들고 구축하지 못한다. 가치를 단지 가끔씩만 실천하는 것은 문화의 창조와 유지에 기여하지 못한다. 가치를 행동으로 바꾸는 것은 싸움의 절반에 불과하다. 확실히 이것은 올바른 방향으로의 한 걸음이지만, 그 행동들은 그런 다음 기대되는 바에 대한 명확하고 간결한 설명과 함께 조직 전체에 걸쳐 널리 공유되고 퍼져야 한다. 단지 그것에 대해 말하는 것으로는 충분하지 않다. 지도자와 모든 관리자들이 자기 사람들을 지도하는 데 사용할 수 있는 구체적인 행동의 시각적 표현을 갖는 것이 매우 중요하다. 스포츠 팀이 잘 수행하고 승리하도록 돕기 위해 고안된 구체적인 작전들이 담긴 플레이북을 가지고 있는 것처럼, 여러분의 회사도 문화를 실행으로 바꾸고 가치를 승리하는 행동으로 바꾸는 데 필요한 핵심적인 변화가 담긴 플레이북을 가져야 한다.
+#단어
+value | 가치
+contribute to | ~에 기여하다
+maintenance | 유지
+half the battle | 싸움의 절반, 중요한 첫 단계
+distribute | 퍼뜨리다, 분배하다
+along with | ~와 함께
+concise | 간결한
+critical | 매우 중요한
+visual representation | 시각적 표현
+coach | 지도하다
+playbook | (스포츠의) 작전집
+shift | 변화
+transform A into B | A를 B로 바꾸다
+#구문
+**Living your values only some of the time does not contribute** to ~ || 동명사구 주어 + 단수 동사.
+those behaviors **must then be shared and distributed** widely ~, along with a clear and concise description of **what is expected** || 조동사 수동태. what은 관계대명사(명사절).
+**It is critical to have** a visual representation of the specific behaviors **that leaders and all people managers can use** to coach their people || 가주어 it-진주어 to부정사. that은 목적격 관계대명사.
+**Just like** a sports team has a playbook with specific plays **designed to help** them perform well ~, your company **should have** a playbook with the key shifts **needed to transform** ~ || just like + 절: ~처럼. 과거분사구가 명사를 후치 수식.
+
+@21 | 넓은 주의 초점으로 스트레스를 흘려보내기 (stressful한 측면을 넘어 더 큰 관점 갖기)
+#해석
+여러분이 주의를 어떻게 집중하는지는 스트레스에 대처하는 방식에 중요한 역할을 한다. 분산된 주의는 스트레스를 떨쳐 버리는 능력을 해치는데, 비록 주의가 분산되어 있더라도 그것은 좁게 초점이 맞추어져 있기 때문이다. 왜냐하면 여러분은 자신의 경험 중 스트레스를 주는 부분에만 집착할 수 있기 때문이다. 주의의 스포트라이트가 넓어지면, 여러분은 더 쉽게 스트레스를 떨쳐 버릴 수 있다. 여러분은 어떤 상황이든 훨씬 더 많은 측면을 균형 잡힌 시각으로 볼 수 있으며, 여러분을 피상적이고 불안을 유발하는 수준의 주의에 묶어 두는 한 부분에 갇히지 않을 수 있다. 좁은 초점은 각 경험의 스트레스 수준을 높이지만, 넓어진 초점은 스트레스 수준을 낮추는데, 각 상황을 더 넓은 관점에 놓을 수 있기 때문이다. 불안을 유발하는 하나의 세부 사항은 더 큰 그림보다 덜 중요하다. 그것은 마치 여러분 자신을 눌어붙지 않는 프라이팬으로 바꾸는 것과 같다. 여러분은 여전히 달걀을 부칠 수 있지만, 달걀은 팬에 들러붙지 않을 것이다.
+#단어
+play a critical role in | ~에 중요한 역할을 하다
+deal with | ~에 대처하다
+scattered | 분산된
+let go of | ~을 떨쳐 버리다, 놓아주다
+fixate on | ~에 집착하다
+attentional | 주의의
+widen | 넓히다
+put ~ in perspective | ~을 균형 잡힌 시각으로 보다
+get locked into | ~에 갇히다
+tie down | 묶어 두다
+superficial | 피상적인
+anxiety-provoking | 불안을 유발하는
+heighten | 높이다
+turn down | 낮추다
+nonstick | (음식이) 눌어붙지 않는
+#구문
+**How you focus your attention plays** a critical role in **how you deal with stress**. || 의문사 how절이 주어(단수 동사 plays)와 전치사 in의 목적어로 쓰임.
+because **even though** your attention is scattered, it is narrowly focused, **for** you are able to fixate ~ || even though: 비록 ~일지라도. for: 왜냐하면(등위접속사).
+one part **that ties you down to** superficial and anxiety-provoking levels of attention || 주격 관계대명사절. tie A down to B: A를 B에 묶어 두다.
+**It's like transforming yourself into** a nonstick frying pan. || It's like + 동명사: ~하는 것과 같다. 재귀대명사 yourself.
+
+@22 | 고객의 브랜드 칭찬에 응답하는 것은 관계 증진에 중요하다
+#해석
+응답의 우선순위를 정할 수 있으면, 특히 기쁘거나 속상한 경험을 둘러싼 일회성 상호 작용이든, 고객층 내에서 상당히 영향력 있는 개인과의 더 장기적인 관계 발전이든, 개별 고객과 더 깊이 연결될 수 있다. 만약 여러분이 어떤 브랜드, 제품, 또는 서비스에 대해 호의적인 댓글을, 혹은 그 문제에 관한 한 어떤 댓글이든 게시해 본 적이 있다면, 예를 들어 그 결과로 여러분이 브랜드 매니저에게 개인적으로 인정을 받는다면 어떤 기분일지 생각해 보라. 일반적으로 사람들은 할 말이 있기 때문에, 그리고 그것을 말한 것에 대해 인정받고 싶기 때문에 게시한다. 특히 사람들이 긍정적인 댓글을 게시할 때 그것은 그 게시물로 이어진 경험에 대한 감사의 표현이다. 옆에 서 있는 사람에게 하는 칭찬은 보통 "고맙습니다"와 같은 응답으로 답해지는 반면, 슬픈 사실은 대부분의 브랜드 칭찬이 응답받지 못한다는 것이다. 이는 무엇이 그 칭찬을 이끌어 냈는지 이해하고 그것을 바탕으로 확고한 팬을 만들 수 있는 잃어버린 기회이다.
+#단어
+prioritize | 우선순위를 정하다
+one-off | 일회성의
+interaction | 상호 작용
+delightful | 기쁜, 즐거운
+upsetting | 속상하게 하는
+influential | 영향력 있는
+customer base | 고객층
+favorable | 호의적인
+for that matter | 그 문제에 관한 한
+acknowledge | 인정하다
+recognize | 인정하다, 알아주다
+appreciation | 감사
+compliment | 칭찬
+go unanswered | 응답받지 못하다
+solid | 확고한, 견고한
+#구문
+**Being able to prioritize** your responses **allows** you **to connect** more deeply with individual customers, **be it** a one-off interaction ~ **or** the development of ~ || 동명사 주어 + allow 목적어 to부정사. be it A or B = whether it be A or B (양보: A이든 B이든).
+think about **what it would feel like if you were** personally acknowledged || 간접의문문 + 가정법 과거.
+because they want **to be recognized for having said** it || 수동 to부정사 + 완료 동명사(말한 것이 인정받는 것보다 앞섬).
+**While** a compliment **to the person standing next to you is** typically answered ~, the sad fact is **that** most brand compliments **go unanswered** || while: 반면에. go + 과거분사: ~한 상태가 되다.
+
+@23 | 산림 자원의 비시장적 가치를 따져 보는 것의 중요성
+#해석
+천연자원 관리자들은 일반적으로 이용에 대해 재정적 보상을 제공하는 시장 유인에 직면한다. 예를 들어, 산림 소유주들은 탄소 포집, 야생 동물 서식지, 홍수 방지, 그리고 기타 생태계 서비스를 위해 숲을 관리하기보다는 나무를 베어 낼 시장 유인을 가지고 있다. 이러한 서비스들은 소유주에게 아무런 재정적 이익도 주지 않으므로 관리 결정에 영향을 미칠 가능성이 낮다. 그러나 비시장적 가치에 기초한 이러한 서비스들이 제공하는 경제적 이익은 목재의 경제적 가치를 넘어설 수도 있다. 예를 들어, 국제연합의 한 계획은 기후 조절, 수질 정화, 침식 방지를 포함하여 열대림이 제공하는 생태계 서비스의 경제적 이익이 헥타르당 시장 이익보다 3배 이상 더 크다고 추정했다. 따라서 나무를 베어 내는 것은 경제적으로 비효율적이며, 시장은 채취적 용도보다 생태계 서비스를 선호하도록 하는 올바른 '신호'를 보내고 있지 않다.
+#단어
+natural resource | 천연자원
+incentive | 유인, 장려책
+financial reward | 재정적 보상
+exploitation | 이용, 개발
+carbon capture | 탄소 포집
+habitat | 서식지
+ecosystem service | 생태계 서비스
+exceed | 넘어서다
+timber | 목재
+initiative | (새로운) 계획
+estimate | 추정하다
+purification | 정화
+erosion | 침식
+inefficient | 비효율적인
+favor A over B | B보다 A를 선호하다
+extractive | 채취의, 추출의
+#구문
+market incentives **that provide** financial rewards for exploitation || 주격 관계대명사절.
+owners of forest lands have a market incentive **to cut down** trees **rather than manage** the forest || incentive를 수식하는 to부정사. A rather than B: B보다는 A(to cut과 (to) manage 병렬).
+These services **provide** the owner **with** no financial benefits, and thus **are unlikely to influence** ~ || provide A with B: A에게 B를 제공하다. be unlikely to: ~할 것 같지 않다.
+the economic benefits **provided by these services, based on their non-market values,** may exceed ~ || 과거분사구 두 개가 주어를 수식, 동사 may exceed.
+are **over three times greater** per hectare **than** the market benefits || 배수 비교: 배수 + 비교급 + than.
+
+@24 | 과잉 관광: 단순히 사람과 장소의 문제가 아니다
+#해석
+과잉 관광이라는 개념은 관광학과 사회 과학 전반에서 흔한, 사람과 장소에 관한 특정한 가정에 기초한다. 둘 다 명확하게 정의되고 경계가 정해진 것으로 여겨진다. 사람들은 주인 아니면 손님의 역할을 하는 경계가 있는 사회적 행위자로 규정된다. 장소도 마찬가지로 명확한 경계를 가진 안정된 용기로 취급된다. 따라서 장소는 관광객으로 가득 찰 수 있고, 그래서 과잉 관광으로 고통받을 수 있다. 그러나 한 장소가 사람들로 가득 차 있다는 것은 무엇을 의미하는가? 실제로 수용 능력이 제한되어 있어서 더 많은 방문객을 위한 공간이 실제로 없는 특정 명소의 예들이 있다. 이는 특히 에펠탑과 같은 일부 인공 구조물의 경우에 해당한다. 그러나 도시, 지역, 심지어 국가 전체와 같은 장소가 여행지로 홍보되고 과잉 관광의 희생자로 묘사되면서 상황은 더 복잡해진다. 무엇이 과도하거나 균형이 맞지 않는지는 매우 상대적이며, 물리적 수용 능력보다는 자연 훼손이나 경제적 누출(정치와 지역 권력 역학은 말할 것도 없고) 같은 다른 측면과 더 관련이 있을 수 있다.
+#단어
+overtourism | 과잉 관광
+rest on | ~에 기초하다
+assumption | 가정
+demarcate | 경계를 정하다
+frame | 규정하다, 틀을 짓다
+bounded | 경계가 있는
+container | 용기, 그릇
+attraction | 명소
+capacity | 수용 능력
+not least | 특히
+destination | 여행지, 목적지
+excessive | 과도한
+out of proportion | 균형이 맞지 않는
+relative | 상대적인
+degradation | 훼손, 악화
+leakage | 누출
+not to mention | ~은 말할 것도 없이
+#구문
+a particular assumption about people and places **common in tourism studies** || 형용사구가 명사를 후치 수식(= which is common ~).
+social actors **either playing** the role of hosts **or** guests || either A or B. 현재분사구가 actors 수식.
+what does it mean **for a place to be** full of people? || 가주어 it, 의미상 주어 for ~, 진주어 to부정사.
+particular attractions **that have** limited capacity and **where** there is actually no room || 관계대명사절과 관계부사절이 and로 병렬.
+**with** places such as cities ~ **being promoted** as destinations **and described** as victims || with + 명사 + 분사(부대상황): ~가 …되면서.
+**What is excessive or out of proportion is** highly relative || what절 주어 + 단수 동사.
+
+@25 | 5개국에서 뉴스를 의도적으로 회피한 응답자 비율 (도표)
+#해석
+위 그래프는 2017년, 2019년, 2022년에 5개국에서 때때로 또는 자주 적극적으로 뉴스를 회피한 응답자의 비율을 보여 준다. ① 세 해 각각에서 그래프의 국가 중 아일랜드가 때때로 또는 자주 적극적으로 뉴스를 회피한 응답자의 비율이 가장 높았다. ② 독일에서 때때로 또는 자주 적극적으로 뉴스를 회피한 응답자의 비율은 세 해 각각에서 30% 미만이었다. ③ 덴마크에서 2019년의 비율은 2017년보다 높았지만 2022년보다는 낮았다. ④ 핀란드에서 2019년의 비율은 2017년보다 낮았으며, 이는 일본에서도 마찬가지였다. ⑤ 일본에서 그 비율은 세 해 각각에서 15%를 넘지 않았다.
+#단어
+respondent | 응답자
+actively | 적극적으로
+avoid | 회피하다
+among | ~ 중에서
+exceed | 넘다, 초과하다
+#구문
+the respondents in five countries **who sometimes or often actively avoided** news || 주격 관계대명사절.
+was higher **than that in 2017** but lower than that in 2022 || that = the percentage.
+**which was also true for** Japan || 계속적 용법의 which가 앞 절 전체를 받음.
+
+@26 | 미국 물리학자 Charles H. Townes의 생애
+#해석
+가장 영향력 있는 미국 물리학자 중 한 명인 Charles H. Townes는 South Carolina에서 태어났다. 어린 시절 그는 농장에서 자라며 하늘의 별을 연구했다. 그는 1939년 California 공과대학에서 박사 학위를 받았고, 그 후 New York 시의 Bell Labs에 취직했다. 제2차 세계 대전 이후 그는 Columbia 대학교의 물리학 부교수가 되었다. 1958년 Townes와 그의 공동 연구자는 레이저의 개념을 제안했다. 레이저 기술은 산업과 연구에서 빠르게 받아들여졌다. 그는 1964년 노벨 물리학상을 받았다. 그는 또한 달 착륙 프로젝트인 아폴로 계획에도 참여했다. 인터넷과 모든 디지털 미디어는 레이저 없이는 상상할 수 없을 것이므로 그의 공헌은 매우 귀중하다.
+#단어
+influential | 영향력 있는
+physicist | 물리학자
+doctoral degree | 박사 학위
+associate professor | 부교수
+co-researcher | 공동 연구자
+propose | 제안하다
+acceptance | 수용
+be involved in | ~에 참여하다
+moon landing | 달 착륙
+contribution | 공헌
+priceless | 매우 귀중한
+unimaginable | 상상할 수 없는
+#구문
+Charles H. Townes, **one of the most influential American physicists**, was born ~ || 동격 삽입구. one of the 최상급 + 복수명사.
+he grew up on a farm, **studying** the stars in the sky || 부대상황 분사구문.
+He earned his doctoral degree ~ in 1939, **and then** he took a job at Bell Labs || 박사 학위 취득 '후에' Bell Labs에서 근무 → ②가 불일치.
+the Internet and all digital media **would be unimaginable without** the laser || without을 이용한 가정법 과거.
+
+@27 | Turtle Island 보트 투어 안내
+#해석
+Turtle Island 보트 투어
+환상적인 Turtle Island 보트 투어가 여러분을 아름다운 바다 세계로 초대합니다.
+기간: 2024년 6월 1일 ~ 8월 31일
+투어 시간: 평일 오후 1시 ~ 5시 / 주말 오전 9시 ~ 오후 1시, 오후 1시 ~ 5시
+※ 각 투어는 4시간 동안 진행됩니다.
+티켓 및 예약: 각 투어당 1인 50달러(17세 이상만 참가 가능) / 예약은 투어 당일 최소 2일 전까지 완료해야 합니다. / 출발 시간 이후 환불 불가 / 각 투어 그룹 규모는 10명으로 제한됩니다.
+활동: 전문 다이버와 함께하는 스노클링 / 열대어 먹이 주기
+※ 저희 웹사이트 www.snorkelingti.com을 자유롭게 둘러보세요.
+#단어
+fantastic | 환상적인
+weekday | 평일
+last | 지속되다
+booking | 예약
+participate | 참가하다
+complete | 완료하다
+no later than | 늦어도 ~까지
+refund | 환불
+departure | 출발
+be limited to | ~로 제한되다
+feed | 먹이를 주다
+tropical fish | 열대어
+#구문
+**Only those aged 17 and over** can participate. || those (who are) aged ~: ~세인 사람들. aged는 과거분사형 형용사.
+Bookings **must be completed no later than 2 days before** the day of the tour. || 조동사 수동태. 당일 예약 불가 → ③ 불일치.
+**Feel free to explore** our website || feel free to + 동사원형: 마음껏 ~하다.
+
+@28 | 2023 Eastland 고등학교 동영상 공모전 안내
+#해석
+2023 Eastland 고등학교 동영상 공모전
+선생님, 친구들과 함께한 가장 기억에 남는 순간을 촬영하고 공유하세요!
+지침: 주제 — 성장하는 우리 공동체의 '즐거운 순간들' / 출품작은 12월 1일부터 12월 14일까지 접수합니다. / 출품작은 학교 웹사이트에 업로드해야 합니다. — 동영상 길이는 3분을 초과할 수 없습니다. — 출품작은 학생 1인당 1편으로 제한됩니다.
+상품: 1등 100달러 기프트 카드, 2등 50달러 기프트 카드 / 수상작은 학교 앱에 게시됩니다. / 수상자는 학교 미술 선생님들이 선정합니다.
+※ 자세한 정보는 학교 웹사이트를 방문하세요.
+#단어
+shoot | 촬영하다
+memorable | 기억에 남는
+guideline | 지침
+theme | 주제
+joyful | 즐거운
+submission | 제출(물)
+accept | 접수하다, 받아들이다
+upload | 업로드하다
+exceed | 초과하다
+entry | 출품작
+post | 게시하다
+#구문
+Shoot and share **your most memorable moments** with your teachers and friends! || 최상급 형용사 + 명사.
+Submissions **will be accepted** from December 1 to December 14. || 미래 수동태.
+Video length **cannot exceed** three minutes. || 3분 초과 불가 → ③ 일치.
+The prize winners **will be chosen by** the school art teachers. || 수동태 by + 행위자.
+
+@29 | 사회적 자극에 반응하고 타인을 모방하려는 유아의 타고난 성향 (어법: ② which → with which)
+#해석
+많은 연구가 사회적 자극에 차별적으로 반응하려는 인간의 타고난 성향에 대한 상당한 증거를 제공한다. 태어날 때부터 유아는 인간의 얼굴과 목소리 쪽으로 우선적으로 향하는데, 그러한 자극이 자신에게 특히 의미 있다는 것을 아는 것처럼 보인다. 더욱이 그들은 이 연관성을 적극적으로 인식하여, 자신에게 제시되는 다양한 얼굴 몸짓, 즉 혀 내밀기, 입술 오므리기, 입 벌리기를 모방한다. 그들은 심지어 자신이 어려움을 겪는 몸짓도 따라 하려고 하며, 성공할 때까지 자신의 얼굴로 실험한다. 그들이 정말로 성공하면 눈을 반짝이는 것으로 기쁨을 표현하고, 실패하면 괴로움을 표현한다. 다시 말해, 그들은 운동 감각적으로 경험된 자신의 신체 움직임을 시각적으로 인식되는 다른 사람들의 신체 움직임과 일치시키는 타고난 능력을 가지고 있을 뿐만 아니라, 그렇게 하려는 타고난 욕구를 가지고 있다. 즉, 그들은 '나와 같다'고 판단하는 다른 사람들을 모방하려는 타고난 욕구를 가지고 있는 것처럼 보인다.
+[어법 포인트] ② which → with which (have difficulty with gestures: 뒤 절이 완전하므로 전치사 + 관계대명사가 필요)
+#단어
+substantial | 상당한
+innate | 타고난
+disposition | 성향
+differentially | 차별적으로
+stimulus (pl. stimuli) | 자극
+orient | 향하게 하다
+preferentially | 우선적으로
+register | 인식하다
+imitate | 모방하다
+protrusion | 내밀기, 돌출
+tightening | 오므리기
+distress | 괴로움
+kinaesthetically | 운동 감각적으로
+perceive | 인식하다
+drive | 욕구, 충동
+#구문
+infants will orient preferentially towards the human face and voice, **seeming to know that** ~ || 부대상황 분사구문(능동 → 현재분사).
+They will even try to match gestures **with which they have some difficulty**, **experimenting** with their own faces || 전치사 + 관계대명사(have difficulty with ~). 부대상황 분사구문.
+When they **do succeed** || 조동사 do가 동사를 강조(정말로 ~하다).
+matching their own ~ bodily movements with **those of others that are visually perceived** || those = the bodily movements(복수 명사 대신).
+others **whom they judge to be 'like me'** || judge + 목적어 + to be(5형식) → 목적어가 관계대명사 whom으로 앞에 나감.
+
+@30 | 공유된 문화 위에서 작동하는 바자 경제의 가격 설정 (어휘: ④ low → high)
+#해석
+바자(시장) 경제는 공유된 문화라는 더 지속적인 유대 위에 놓인, 겉보기에 유연한 가격 결정 메커니즘을 특징으로 한다. 구매자와 판매자 모두 서로의 ① 제약을 알고 있다. 델리의 바자에서 구매자와 판매자는 다른 행위자들이 일상생활에서 가지는 재정적 압박을 상당 부분 ② 평가할 수 있다. 특정 경제 계층에 속한 각 행위자는 상대방이 무엇을 필수품으로, 무엇을 사치품으로 여기는지 이해한다. 비디오 게임과 같은 전자 제품의 경우, 그것은 식품과 같은 다른 가정용 구매품과 같은 수준의 ③ 필수품이 아니다. 그래서 델리 바자의 판매자는 비디오 게임에 대해 직접적으로 매우 ④ 낮은(→ 높은) 가격을 요구하지 않도록 주의하는데, 어느 시점에서도 구매자가 그것을 소유하는 것을 절대적인 필수 사항으로 보지 않을 것이기 때문이다. 이러한 유형의 지식에 접근하는 것은 ⑤ 비슷한 문화적, 경제적 세계에 속함으로써 생기는 서로의 선호와 한계를 연관 지음으로써 가격 합의를 확립한다.
+#단어
+bazaar | 바자, 시장
+feature | ~을 특징으로 하다
+apparently | 겉보기에
+flexible | 유연한
+price-setting | 가격 결정
+atop | ~의 위에
+enduring | 지속적인
+tie | 유대
+restriction | 제약
+assess | 평가하다
+to a large extent | 상당 부분
+constraint | 압박, 제약
+necessity | 필수품
+luxury | 사치품
+possession | 소유
+consensus | 합의, 일치
+#구문
+an apparently flexible price-setting mechanism **that sits atop** more enduring ties of shared culture || 주격 관계대명사절.
+Each actor **belonging to** a specific economic class **understands what the other sees as** a necessity and a luxury || 현재분사구가 주어 수식, 단수 동사. see A as B에서 A가 what으로 나감.
+the seller ~ is careful **not to directly ask for** very high prices || to부정사의 부정은 not to.
+because **at no point will the buyer see** possession of them as an absolute necessity || 부정어구(at no point) 문두 → 조동사-주어 도치.
+
+@31 | 단순한 단어 인식이 아닌 복합적 해석으로서의 읽기 (빈칸: word recognition)
+#해석
+지난 10년 동안 아이들이 어떻게 읽기를 배우는지에 주어진 관심은 텍스트성의 본질, 그리고 모든 연령의 독자가 텍스트가 의미를 갖게 만드는 서로 다르면서도 상호 연관된 방식들을 전면에 내세웠다. '읽기'는 이제 과거 어느 때보다 더 많은 표현 형식에 적용된다. 그림, 지도, 화면, 디자인 그래픽, 사진이 모두 텍스트로 간주된다. 새로운 인쇄 공정에 의해 그림책에서 가능해진 혁신 외에도, 디자인 요소는 시집이나 정보 텍스트 같은 다른 종류에서도 두드러진다. 따라서 읽기는 아이들의 주의가 스케치나 그림을 부속물로 하는 인쇄된 텍스트에 집중되었을 때보다 더 복잡한 종류의 해석이 된다. 이제 아이들은 그림책을 통해 단어와 삽화가 서로를 보완하고 향상시킨다는 것을 배운다. 읽기는 단순히 [단어 인식]이 아니다. 가장 쉬운 텍스트에서조차, 문장이 '말하는' 것은 흔히 그것이 의미하는 것이 아니다.
+#단어
+decade | 10년
+foreground | 전면에 내세우다
+textuality | 텍스트성
+interrelated | 상호 연관된
+representational | 표현의
+regard A as B | A를 B로 간주하다
+innovation | 혁신
+predominate | 두드러지다, 우세하다
+interpretation | 해석
+adjunct | 부속물
+illustration | 삽화
+complement | 보완하다
+enhance | 향상시키다
+recognition | 인식
+#구문
+the attention **given to how children learn to read has foregrounded** ~ || 과거분사구가 주어 수식 + 현재완료(단수 동사 has).
+the different, interrelated ways **in which** readers of all ages **make texts mean** || 전치사 + 관계대명사. make + 목적어 + 동사원형(사역).
+the innovations **made possible** in picture books by new printing processes || 과거분사구 후치 수식(make A possible의 수동).
+reading becomes a more complicated kind of interpretation **than it was when** children's attention was focused ~ || 비교 구문 + 시간 부사절.
+**what a sentence 'says' is** often not **what it means** || what절 주어와 보어.
+
+@32 | 친숙한 영화 음악이 관객의 영화 접근을 돕는다 (빈칸: aids in viewer access to the film)
+#해석
+어떤 영화에서든 음악은 영화 텍스트에 추가적인 층을 더할 수 있는데, 이는 단순히 보이는 행위를 모방하는 것을 넘어선다. 미래 세계를 이야기하는 영화에서 작곡가는 음향 디자이너와 마찬가지로 관객에게 알려지지 않은 새로운 세계를 창조할 추가적인 자유를 갖는다. 그러나 음향 디자이너와 달리 작곡가는 흔히 이러한 새로운 세계를 반영하는 독특한 곡을 만드는 것을 피하고, 종종 친숙한 구조와 박자를 지닌 음악을 제시한다. 이것이 창의성과 시공간의 감각을 방해할 가능성도 있지만, 사실 그것은 [관객이 영화에 접근하는 것을 돕는다]. 알아볼 수 있는 음악을 통해, 미래나 멀고 먼 은하계의 모습이 알아볼 수 있는 맥락 안에 놓일 수 있다. 그러한 친숙함은 관객이 편안한 공간에 놓이게 하여, 영화가 그다음에 관객을 자신의 세계와는 다른, 낯설지만 받아들일 수 있는 세계의 모습으로 이끌 수 있게 한다.
+#단어
+musical score | 영화 음악, 악보
+layer | 층
+imitate | 모방하다
+futuristic | 미래의
+composer | 작곡가
+shy away from | ~을 피하다
+reflect | 반영하다
+possess | 지니다
+cadence | (율동적인) 박자
+interfere with | ~을 방해하다
+recognizable | 알아볼 수 있는
+galaxy | 은하계
+familiarity | 친숙함
+acceptable | 받아들일 수 있는
+#구문
+an additional layer to the film text, **which goes beyond simply imitating the action viewed** || 계속적 용법 which. viewed는 the action을 후치 수식.
+composers, **much like sound designers**, have added freedom **to create** a world **that is unknown and new** to the viewer || 삽입구 + 형용사적 to부정사 + 주격 관계대명사.
+**While it is possible that** this may interfere with ~, it **in fact** aids in ~ || while: ~이긴 하지만(양보). 가주어 it-진주어 that절.
+Such familiarity **allows the viewer to be placed** in a comfortable space **so that** the film may then **lead the viewer to what is** an unfamiliar, but acceptable vision || allow + 목적어 + 수동 to부정사. so that ~ may: ~하도록. what은 관계대명사.
+
+@33 | 맥락 없는 얼굴 표정으로는 감정을 결정할 수 없다 (빈칸: any number of them could be substituted for one another without loss)
+#해석
+피실험자들에게 사람들의 얼굴 사진을 보여 주고 분명히 드러난 표정이나 마음 상태를 확인하도록 요청한 심리학 연구들이 있었다. 그 결과는 언제나 매우 엇갈린다. 17세기에 프랑스 화가이자 이론가인 Charles Le Brun은 화가들이 표현하도록 요구받을 수 있는 다양한 감정을 묘사하는 일련의 얼굴들을 그렸다. 그것들에 관해 놀라운 점은 [그것들 중 얼마든지 손실 없이 서로 대체될 수 있다]는 것이다. 이 모든 것에 빠져 있는 것은 감정을 확정적으로 만들어 줄 어떤 배경이나 맥락이다. 우리는 이 사람이 누구인지, 이 다른 사람들이 누구인지, 그들의 관계가 무엇인지, 그 장면에서 무엇이 걸려 있는지 등을 알아야 한다. 그림에서와 마찬가지로 실제 삶에서도 우리는 단지 얼굴만 마주치는 것이 아니다. 우리는 특정한 상황 속의 사람들을 만나며, 사람에 대한 우리의 이해는 그들과 우리가 살고 숨 쉬고 존재하는 사회적, 인간적 환경으로부터 어떻게든 촉발되어 고립된 채로 유지될 수 없다.
+#단어
+subject | 피실험자
+identify | 확인하다, 식별하다
+evince | (감정 따위를) 분명히 나타내다
+invariably | 언제나, 변함없이
+mixed | 엇갈린
+theorist | 이론가
+illustrate | 묘사하다, 보여 주다
+be called upon to | ~하도록 요구받다
+striking | 놀라운, 눈에 띄는
+determinate | 확정적인
+at stake | 걸려 있는
+come across | 마주치다
+encounter | 만나다
+precipitate | 촉발하다
+isolated | 고립된
+substitute A for B | A를 B 대신 쓰다
+#구문
+psychological studies **in which** subjects **were shown** photographs ~ **and asked to identify** the expression or state of mind **evinced** || 전치사 + 관계대명사. 4형식 수동태(were shown) + ask 수동태. evinced는 후치 수식.
+the various emotions **that painters could be called upon to represent** || 목적격 관계대명사 that(represent의 목적어).
+**What is striking about them is that** ~ / **What is missing** in all this **is** any setting or context **to make the emotion determinate** || what절 주어. to부정사(형용사적) + make 목적어 형용사.
+We must know **who this person is, who these other people are, what their relationship is, what is at stake** || 간접의문문 병렬.
+**In real life as well as in painting** we do not come across just faces || B as well as A.
+
+@34 | 거리를 보는 관점은 그 사람이 이동하는 방식과 밀접하게 연관된다 (빈칸: tracks pretty closely with how she gets around)
+#해석
+도시에서 운전하거나, 걷거나, 교통카드를 찍는 모든 사람은 현관문을 나서는 순간부터 자신을 교통 전문가로 여긴다. 그리고 그녀가 거리를 보는 방식은 [그녀가 이동하는 방식과 상당히 밀접하게 일치한다]. 그것이 바로 우리가 선의를 가진 공공심 있는 수많은 시민들이 서로 엇갈리는 주장을 하는 것을 보게 되는 이유이다. 학교 강당에서 열리는 동네 회의, 그리고 도서관과 교회의 뒷방에서, 전국의 지역 주민들은 도시의 거리를 바꿀 교통 제안에 관해 흔히 논쟁적인 토론을 하기 위해 모인다. 그리고 모든 정치가 그렇듯이, 모든 교통은 지역적이고 대단히 개인적이다. 수만 명의 이동 속도를 높일 수 있는 교통 프로젝트가 몇 개의 주차 공간 손실에 대한 반대나 그 프로젝트가 효과가 없을 것이라는 단순한 두려움 때문에 중단될 수 있다. 그것은 데이터나 교통 공학이나 계획의 문제가 아니다. 거리에 관한 공공 토론은 일반적으로 변화가 개인의 통근, 주차 능력, 무엇이 안전하고 무엇이 안전하지 않은지에 관한 믿음, 또는 지역 사업체의 수익에 어떻게 영향을 미칠지에 관한 감정적 가정에 뿌리를 두고 있다.
+#단어
+swipe | (카드를) 판독기에 통과시키다
+transit | 대중교통
+transportation | 교통
+well-intentioned | 선의의
+civic-minded | 공공심이 있는
+argue past one another | 서로 엇갈리는 주장을 하다
+auditorium | 강당
+resident | 주민
+contentious | 논쟁적인
+proposal | 제안
+intensely | 대단히, 강렬하게
+objection | 반대
+be rooted in | ~에 뿌리를 두다
+commute | 통근
+bottom line | 수익, 순이익
+track with | ~와 일치하다
+get around | 돌아다니다, 이동하다
+#구문
+**Everyone who drives, walks, or swipes** a transit card in a city **views herself as** a transportation expert || 주어 Everyone + 관계사절 + 단수 동사. view A as B.
+**That's why** we find so many ~ citizens **arguing** past one another. || That's why ~: 그것이 ~한 이유이다. find + 목적어 + -ing.
+transportation proposals **that would change** a city's streets || 주격 관계대명사절.
+A transit project **that could speed travel** for tens of thousands of people **can be stopped by** objections to ~ **or by** the simple fear **that** the project won't work || 주어 + 관계사절 + 조동사 수동태. fear that: 동격의 that.
+emotional assumptions about **how a change will affect** a person's commute, ability to park, belief about **what is safe and what isn't** ~ || 간접의문문(전치사 about의 목적어).
+
+@35 | 빠르게 말하는 것의 위험성과 군말 (무관한 문장: ③)
+#해석
+빠르게 말하는 것은 위험성이 높은 일이다. 입이 제한 속도를 훨씬 넘어 달리고 있을 때 설득력 있고, 말을 잘하며, 효과적이기 위한 이상적인 조건을 유지하는 것은 거의 불가능하다. ① 우리는 우리의 정신이 항상 최고의 효율로 좋은 결정을 내릴 만큼 충분히 예리하다고 생각하고 싶어 하지만, 그렇지 않다. ② 실제로 뇌는 말할 수 있는 네다섯 가지의 가능한 것들의 교차로에 도착하여 선택지를 고려하면서 몇 초 동안 공회전하며 머문다. (③ 좋은 결정을 내리는 것은 응답을 생각해 낼 더 많은 시간을 제공하기 때문에 더 빠르게 말하는 데 도움이 된다.) ④ 뇌가 입으로 길 안내 지시를 보내는 것을 멈추고 입이 너무 빨리 움직여서 멈출 수 없을 때, 그때 바로 언어적 접촉 사고, 다른 말로 군말이 생긴다. ⑤ '음', '아', '있잖아', '그러니까' 같은 말은 입이 갈 곳이 없을 때 하는 것이다.
+#단어
+high-risk | 위험성이 높은
+proposition | 일, 문제
+persuasive | 설득력 있는
+well-spoken | 말을 잘하는
+speed limit | 제한 속도
+sharp | 예리한
+efficiency | 효율
+intersection | 교차로
+idle | 공회전하다
+come up with | ~을 생각해 내다
+navigational | 길 안내의
+verbal | 언어의
+fender bender | 가벼운 접촉 사고
+filler | 군말, 채움말
+#구문
+**It's nearly impossible to maintain** the ideal conditions **to be** persuasive ~ || 가주어 it-진주어 to부정사. conditions를 수식하는 to부정사.
+our minds are sharp **enough to always make** good decisions || 형용사 + enough to부정사: ~할 만큼 충분히 ….
+the brain arrives at an intersection ~ and sits idling for a couple of seconds, **considering** the options || sit + -ing(~하며 앉아 있다) + 분사구문.
+**that's when** you get a verbal fender bender, **otherwise known as** filler || that's when ~: 그때가 바로 ~하는 때이다. otherwise known as: 다른 말로 ~로 알려진.
+
+@36 | 협상의 본질과 다양한 기능 (순서: C-A-B)
+#해석
+[주어진 글] 협상은 수용 가능한 결과에 도달하기 위해 상충하는 입장을 탐색하고 조정하려는 시도로 정의될 수 있다.
+(C) 실제로 한쪽 당사자에게 다른 쪽보다 더 유리할 수도 있는 결과의 성격이 무엇이든, 협상의 목적은 공통의 이해관계와 갈등 영역을 확인하는 것이다. 이런 의미에서 당사자들의 의도에 따라 공통의 이해관계 영역은 명확해지고, 다듬어지고, 협상된 형태와 실체를 부여받을 수 있다.
+(A) 차이의 영역은 남을 수 있고 실제로 자주 남으며, 아마 향후 협상의 대상이 되거나 실로 조정할 수 없는 상태로 남을 것이다. 당사자들이 매우 적대적이거나 양극화된 관계를 가지고 있는 경우에는, 그 과정이 흔히 공개적으로 갈등 영역을 설명하는 것으로 지배될 가능성이 크다.
+(B) 이러한 그리고 때로는 다른 형태의 협상에서, 협상은 상충하는 이해관계를 조정하는 것 이외의 기능을 한다. 이러한 기능에는 지연, 홍보, 주의 돌리기, 또는 상대 당사자와 그 협상 입장에 관한 정보를 구하는 것이 포함될 것이다.
+#단어
+negotiation | 협상
+reconcile | 조정하다, 화해시키다
+conflicting | 상충하는
+outcome | 결과
+favour | ~에게 유리하다
+identification | 확인, 식별
+clarify | 명확하게 하다
+refine | 다듬다
+substance | 실체
+irreconcilable | 조정할 수 없는
+antagonistic | 적대적인
+polarised | 양극화된
+exposition | 설명
+publicity | 홍보
+divert | (주의를) 돌리다
+intelligence | 정보
+#구문
+**Whatever the nature of the outcome** (is), **which may actually favour** one party more than another, the purpose of negotiation is ~ || 복합관계대명사 whatever(무엇이든 간에) 양보절에서 be동사 생략. 계속적 용법 which.
+Areas of difference **can and do** frequently remain || 조동사 can과 강조의 do가 remain을 공유.
+**In those instances in which** the parties have highly antagonistic ~ relations, the process **is likely to be dominated by** the exposition ~ of the areas of conflict || 전치사 + 관계대명사. be likely to + 수동태.
+negotiation serves functions **other than reconciling** conflicting interests || other than: ~ 이외의(+동명사).
+
+@37 | 집단 내 규범이 생겨나는 과정 (순서: C-A-B)
+#해석
+[주어진 글] 규범은 사람들이 다른 사람들의 행동에 순응한 결과로 집단 내에서 생겨난다. 따라서 규범의 시작은 한 사람이 특정 상황에서 그렇게 해야 한다고 생각하기 때문에 특정한 방식으로 행동할 때 일어난다.
+(C) 그러면 다른 사람들은 여러 가지 이유로 이 행동에 순응할 수 있다. 최초의 행동을 한 사람은 이런 종류의 상황에서 다른 사람들이 자신이 행동하는 대로 행동해야 한다고 생각할 수도 있다.
+(A) 따라서 그녀는 규범 진술을 규범적인 방식으로 말함으로써 그들에게 그 행동을 규정할 수 있다. 또는 그녀는 몸짓을 하는 것과 같은 다른 방식으로 순응이 요구된다는 것을 전달할 수도 있다. 게다가 그녀는 자신이 바라는 대로 행동하지 않는 것에 대해 그들에게 제재를 가하겠다고 위협할 수도 있다. 이것은 일부 사람들이 그녀의 바람에 순응하여 그녀가 행동하는 대로 행동하게 할 것이다.
+(B) 그러나 다른 일부 사람들은 그 행동을 자신에게 규정받을 필요가 없을 것이다. 그들은 행동의 규칙성을 관찰하고 스스로 순응해야 한다고 결정할 것이다. 그들은 합리적인 이유나 도덕적인 이유로 그렇게 할 수 있다.
+#단어
+norm | 규범
+emerge | 생겨나다
+conform to | ~에 순응하다
+prescribe | 규정하다, 지시하다
+utter | 말하다
+prescriptive | 규범적인
+alternately | 그 대신에, 또는
+conformity | 순응
+threaten | 위협하다
+sanction | 제재를 가하다
+regularity | 규칙성
+on one's own | 스스로
+rational | 합리적인
+moral | 도덕적인
+#구문
+the start of a norm occurs **when** one person acts in a particular manner ~ **because she thinks she ought to** (act in that manner) || ought to 뒤 반복되는 동사구 생략.
+The person **who performed the initial action** may think that others ought to behave **as she behaves** || 주격 관계대명사절이 주어 수식. as: ~하는 대로.
+she may threaten **to sanction** them **for not behaving** as she wishes || threaten + to부정사. 동명사의 부정은 not + -ing.
+This will **cause some to conform** to her wishes **and act** as she acts. || cause + 목적어 + to부정사(to conform과 (to) act 병렬).
+some others will not need **to have the behavior prescribed to them** || have + 목적어 + 과거분사(목적어가 ~되게 하다).
+
+@38 | 과학은 승자 독식의 경쟁만은 아니다 (주어진 문장 위치: ③)
+#해석
+과학은 때때로 승자 독식의 경쟁으로 묘사되는데, 이는 2등이나 3등에게는 보상이 없다는 것을 의미한다. 이것은 과학 경쟁의 본질에 대한 극단적인 견해이다. ( ① ) 과학 경쟁을 그런 식으로 묘사하는 사람들조차도, 반복 연구와 입증이 사회적 가치를 지니며 과학에서 흔하다는 점을 고려하면 그것이 다소 부정확한 묘사라는 점에 주목한다. ( ② ) 그것은 또한 단지 소수의 경쟁만이 존재한다는 것을 암시한다는 점에서도 부정확하다. ( ③ ) [그렇다, 힉스 입자의 확인이나 고온 초전도체의 개발과 같은 일부 경쟁은 세계적 수준으로 여겨진다.] 그러나 다른 많은 경쟁은 여러 부분을 가지고 있으며, 그러한 경쟁의 수는 증가하고 있을지도 모른다. ( ④ ) 예를 들어, 오랫동안 암에 대한 '하나의' 치료법이 있을 것이라고 생각되었지만, 이제는 암이 여러 형태를 띠고 치료법을 제공하기 위해서는 여러 접근법이 필요하다는 것이 인식되고 있다. ( ⑤ ) 한 명의 승자가 있는 것이 아니라 많은 승자가 있을 것이다.
+#단어
+world class | 세계적 수준의
+identification | 확인, 규명
+particle | 입자
+superconductor | 초전도체
+winner-take-all | 승자 독식의
+extreme | 극단적인
+inaccurate | 부정확한
+given that | ~을 고려하면
+replication | 반복 (연구)
+verification | 입증
+to the extent that | ~라는 점에서
+a handful of | 소수의
+by way of example | 예를 들어
+cure | 치료법
+#구문
+Science is sometimes described as a winner-take-all contest, **meaning that** there are no rewards for being second or third. || 앞 절 내용을 부연하는 분사구문.
+**Even those who describe** scientific contests in such a way **note that** ~ || those who ~: ~하는 사람들. 동사 note.
+It is also inaccurate **to the extent that it suggests that** only a handful of contests exist. || to the extent that: ~라는 점에서, ~하는 한.
+**it was thought that** there would be "one" cure ~, but **it is now realized that** cancer takes multiple forms **and that** multiple approaches are needed || 가주어 it-진주어 that절 수동 구문. that절 두 개 병렬.
+
+@39 | 오탈자와 돌연변이 비유의 한계 (주어진 문장 위치: ⑤)
+#해석
+책이나 어떤 글로 쓰인 메시지에서든 오탈자는 대개 내용에 부정적인 영향을 미치며, 때로는 (말 그대로) 치명적이다. ( ① ) 예를 들어, 쉼표 하나의 위치가 바뀐 것이 생사의 문제가 될 수도 있다. ( ② ) 마찬가지로 대부분의 돌연변이는 그것이 발생하는 유기체에 해로운 결과를 초래하는데, 이는 그것이 유기체의 번식 적합도를 낮춘다는 것을 의미한다. ( ③ ) 그러나 때때로, 초판의 텍스트를 재현하는 데 우연히 실패한 것이 더 정확하거나 최신의 정보를 제공할 수도 있는 것처럼, 유기체의 적합도를 높이는 돌연변이가 일어날 수도 있다. ( ④ ) 유리한 돌연변이는 다음 세대에서 더 많이 나타나게 될 것인데, 그것이 발생한 유기체가 더 많은 자손을 낳을 것이고 돌연변이는 자손에게 전달되기 때문이다. ( ⑤ ) [그러나 논증의 다음 단계에서 그 비유는 무너진다.] 대조적으로, 초판의 실수를 우연히 바로잡은 책이 더 잘 팔리는 경향을 보이게 하는 메커니즘은 없다.
+#단어
+analogy | 비유, 유사
+break down | 무너지다, 실패하다
+misprint | 오탈자, 오식
+fatally | 치명적으로
+displacement | (위치의) 바뀜, 이동
+mutation | 돌연변이
+organism | 유기체
+reproductive fitness | 번식 적합도
+occasionally | 때때로
+edition | (출판물의) 판
+favorable | 유리한
+represent | (어떤 비율로) 나타나다
+offspring | 자손
+transmit | 전달하다
+#구문
+most mutations have harmful consequences for the organism **in which they occur**, **meaning that** they reduce ~ || 전치사 + 관계대명사 + 부연의 분사구문.
+**a mutation may occur that increases** the fitness of the organism || 주어가 긴 관계사절을 거느려 동사 뒤로 분리된 형태(a mutation that increases ~ may occur).
+**just as** an accidental failure **to reproduce** the text of the first edition **might provide** ~ || just as: ~와 마찬가지로.
+there is no mechanism **by which a book that accidentally corrects** the mistakes ~ **will tend to sell** better || 전치사 + 관계대명사(by which) 안에 다시 주격 관계사절이 주어(a book)를 수식.
+
+@40 | 한 번에 한 분야씩 탐구하면 평범한 재능으로도 뛰어난 업적을 낼 수 있다 (요약문: enables – leaves)
+#해석
+평균적인 재능을 가진 사람들조차 다양한 과학 분야에서 주목할 만한 업적을 낼 수 있는데, 그들이 그 모든 분야를 한꺼번에 포괄하려고 하지만 않는다면 말이다. 대신에 그들은 한 주제씩 차례로(즉, 서로 다른 기간에) 주의를 집중해야 하는데, 비록 나중의 작업이 다른 영역에서의 이전 성취를 약화시킬지라도 말이다. 이는 뇌가 보편적인 과학에 공간적으로가 아니라 시간적으로 적응한다는 것을 말하는 것과 같다. 사실, 뛰어난 능력을 가진 사람들조차 이런 식으로 진행한다. 따라서 우리가 서로 다른 과학 분야에 출판물을 낸 누군가에게 놀랄 때, 각 주제가 특정한 기간 동안 탐구되었다는 것을 깨달아라. 이전에 얻은 지식은 분명히 저자의 마음에서 사라지지는 않았겠지만, 공식이나 매우 축약된 기호로 응축되어 단순화되었을 것이다. 따라서 대뇌의 칠판에는 새로운 이미지의 인식과 학습을 위한 충분한 공간이 남아 있다.
+[요약문] 한 과학 주제씩 차례로 탐구하는 것은 과학 전반에 걸친 놀라운 업적을 (A) 가능하게 하는데, 이전에 얻은 지식이 뇌 안에서 단순화된 형태로 유지되어 새로운 학습을 위한 공간을 (B) 남겨 두기 때문이다.
+#단어
+notable | 주목할 만한
+so long as | ~하기만 하면
+embrace | 포괄하다, 받아들이다
+concentrate | 집중하다
+attainment | 성취
+sphere | 영역
+amount to | ~와 같다, ~에 해당하다
+adapt to | ~에 적응하다
+astonished | 놀란
+publication | 출판물
+condense | 응축하다
+formula | 공식
+abbreviated | 축약된
+cerebral | 대뇌의
+retain | 유지하다
+#구문
+**Even those with average talent** can produce notable work ~, **so long as** they do not try **to embrace** all of them at once || those with ~: ~을 가진 사람들. so long as: ~하기만 하면.
+**This amounts to saying that** the brain adapts to universal science **in time but not in space** || amount to + 동명사(to는 전치사).
+**realize that** each topic **was explored** during a specific period of time || 명령문 + that절 수동태.
+Knowledge **gained earlier** certainly **will not have disappeared** ~, but it **will have become simplified by condensing** into formulas ~ || 과거분사 후치 수식. will have p.p.: 미래완료(추측). by + 동명사.
+
+@41-42 | 과학자의 선택: 언론에 노출될 것인가 말 것인가 (42번 어휘: (e) running → avoiding)
+#해석
+이야기를 과대 포장하는 데 기여하는 것을 피하는 한 가지 방법은 아무 말도 하지 않는 것일 것이다. 그러나 그것은 대중과 정책 입안자에게 정보를 알리고/알리거나 제안을 해야 한다는 강한 책임감을 느끼는 과학자들에게는 현실적인 선택지가 아니다. 언론 관계자와 이야기하는 것은 메시지를 전달하고 아마도 호의적인 인정을 받는 데 (a) 이점이 있지만, 잘못된 해석, 반복적인 해명의 필요성, 그리고 끝없는 논란에 얽힐 위험이 있다. 그러므로 언론과 이야기할지 말지의 결정은 매우 개인적으로 이루어지는 경향이 있다. 수십 년 전에는 지구 과학자들이 언론의 관심을 끄는 결과를 내는 것이 (b) 드문 일이었고, 그 결과 언론과의 접촉은 거의 기대되거나 권장되지 않았다. 1970년대에 언론과 자주 이야기한 소수의 과학자들은 그렇게 한 것에 대해 동료 과학자들로부터 종종 (c) 비판을 받았다. 이제 상황은 상당히 다른데, 많은 과학자들이 지구 온난화와 관련 문제들의 중요성 때문에 목소리를 낼 책임감을 느끼고, 많은 기자들도 이러한 감정을 공유하기 때문이다. 게다가 많은 과학자들이 언론의 관심과 그에 따르는 대중의 인정을 (d) 즐긴다는 것을 알게 되고 있다. 동시에 다른 과학자들은 계속해서 기자들과 이야기하는 것을 거부하며, 그렇게 함으로써 자신의 과학을 위한 시간을 더 확보하고 잘못 인용될 위험과 언론 보도와 관련된 다른 불쾌한 일들을 (e) 무릅쓴다(→ 피한다).
+#단어
+overhype | 과대광고하다
+realistic | 현실적인
+policymaker | 정책 입안자
+get a message out | 메시지를 전달하다
+recognition | 인정
+run the risk of | ~의 위험을 무릅쓰다
+misinterpretation | 잘못된 해석
+clarification | 해명
+entanglement | 얽힘
+controversy | 논란
+individualized | 개인화된
+consequently | 그 결과
+speak out | 목소리를 내다
+resist | 거부하다, 저항하다
+thereby | 그렇게 함으로써
+misquote | 잘못 인용하다
+unpleasantry | 불쾌한 일
+coverage | 보도
+#구문
+One way **to avoid contributing** to overhyping a story **would be to say** nothing. || avoid + 동명사. contribute to의 to는 전치사 → overhyping. be동사 보어로 to부정사.
+scientists **who feel a strong sense of responsibility to inform** the public ~ || 주격 관계대명사절 + 형용사적 to부정사.
+the decision **of whether to speak** with the media **tends to be** highly individualized || whether to부정사: ~할지 말지.
+**it was unusual for Earth scientists to have** results **that were of interest** to the media || 가주어-의미상 주어-진주어. of + 추상명사 = 형용사(of interest = interesting).
+were often criticized by their fellow scientists **for having done so** || 완료 동명사(비판받은 시점보다 앞선 행동).
+other scientists continue **to resist speaking** with reporters, **thereby preserving** ~ **and avoiding** ~ || resist + 동명사. thereby + 분사구문(결과).
+
+@43-45 | 부상을 극복하고 자전거 타기에서 새 열정을 찾은 Clara (43번 순서: D-C-B)
+#해석
+(A) Emma와 Clara는 끝없는 바다에 시선을 고정한 채 해안 도로에 나란히 서 있었다. 그들을 둘러싼 숨 막힐 듯 아름다운 풍경은 말로 표현할 수 없을 정도였다. 해가 뜬 직후, 그들은 해안 도로를 따라 자전거를 탈 준비를 마쳤다. Emma가 Clara 쪽으로 돌아서며 물었다. "이번이 네가 가장 좋아하는 라이딩이 될 것 같아?" Clara의 얼굴이 환한 미소로 밝아지며 고개를 끄덕였다. "물론이지! (a) 나는 저 아름다운 파도를 보면서 달리는 게 너무 기대돼!"
+(D) Emma와 Clara는 자전거에 올라타 해안 도로가 끝나는 하얀 절벽을 향해 페달을 밟기 시작했다. 속도를 높이며 넓고 푸른 바다를 즐기던 Emma는 흥분을 감추지 못하고 외쳤다. "Clara, 경치가 정말 멋져!" 하지만 Clara의 침묵은 그녀가 생각에 잠겨 있다는 것을 말해 주는 듯했다. Emma는 그녀의 침묵의 의미를 이해했다. 옆에서 자전거를 타는 Clara를 보며, Emma는 Clara의 과거 비극에 대해 생각했는데, (e) 그녀는 이제 그것을 극복한 것처럼 보였다.
+(C) Clara는 재능 있는 수영 선수였지만, 어깨 부상 때문에 올림픽 수영 메달리스트가 되겠다는 꿈을 포기해야 했다. 하지만 그녀는 그 고난에 건설적인 방식으로 대응했다. 수년간의 힘든 훈련 끝에 그녀는 놀라운 회복을 이루었고 자전거 타기에 대한 새로운 열정을 찾았다. Emma는 고통스러운 과거가 어떻게 그녀를 더 성숙하게 만들었는지, 그리고 결국 어떻게 (d) 그녀를 더 강하게 만들었는지를 보았다. 한 시간 후, Emma보다 앞서 달리던 Clara가 뒤를 돌아보며 외쳤다. "저 하얀 절벽 좀 봐!"
+(B) 목적지에 도착했을 때 Emma와 Clara는 자전거를 멈췄다. Emma가 Clara에게 다가가 말했다. "자전거 타기는 수영과는 다르지, 그렇지?" Clara는 미소를 지으며 대답했다. "사실 꽤 비슷해. 수영과 마찬가지로 자전거 타기도 내가 정말 살아 있다고 느끼게 해 줘." 그녀는 덧붙였다. "그것은 (b) 나에게 삶의 힘든 도전에 맞서며 산다는 것이 무엇을 의미하는지 보여 줘." Emma는 동의하며 고개를 끄덕이고 제안했다. "너의 첫 해안 자전거 라이딩은 대성공이었어. 내년 여름에 다시 오는 게 어때?" Clara는 기뻐하며 대답했다. "(c) 너와 함께라면, 당연하지!"
+[지칭] (a) Clara (b) Clara (c) Emma (d) Clara (e) Clara → (c)만 Emma
+#단어
+side by side | 나란히
+fix one's eyes on | ~에 시선을 고정하다
+boundless | 끝없는
+breathtaking | 숨 막힐 듯 아름다운
+beyond description | 말로 표현할 수 없는
+light up | 밝아지다
+nod | 고개를 끄덕이다
+cliff | 절벽
+exclaim | 외치다
+be lost in one's thoughts | 생각에 잠기다
+tragedy | 비극
+overcome | 극복하다
+hardship | 고난
+constructive | 건설적인
+recovery | 회복
+mature | 성숙한
+destination | 목적지
+in agreement | 동의하여
+#구문
+Emma and Clara stood side by side on the beach road, **with their eyes fixed** on the boundless ocean. || with + 명사 + 과거분사(부대상황): ~을 …한 채로.
+The breathtaking scene **that surrounded them** was beyond description. || 주격 관계대명사절이 주어를 수식.
+**I can't wait to ride while watching** those beautiful waves! || can't wait to: 몹시 ~하고 싶다. 접속사 + 분사(while watching).
+**Speeding up and enjoying** the wide blue sea, Emma **couldn't hide** her excitement || 분사구문(동시 동작).
+Clara's past tragedy, **which she now seemed to have overcome** || 계속적 용법 which + 완료부정사(seemed보다 앞선 일).
+**Just like swimming**, riding **makes me feel** truly alive. || make + 목적어 + 동사원형(사역).
+It shows me **what it means to live while facing** life's tough challenges. || 간접의문문 + 가주어 it-진주어 to live.
