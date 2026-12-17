@@ -1,0 +1,735 @@
+@18 | 자선 음악회 연주자로 참여해 줄 것을 요청
+#해석
+Bernstein 씨께,
+제 이름은 Calbary 병원의 마케팅 책임자인 Thomas Cobb입니다. 저희 병원은 9월 18일에 병원 본관 홀에서 자선 음악회를 열 계획입니다. 저희는 그것이 도움이 필요한 사람들의 의료비를 충당하기 위한 기금을 모으는 데 도움이 될 것으로 기대합니다. 음악회를 더 특별하게 만들기 위해, 저희는 음악회의 개막 무대에 귀하를 초대하고 싶습니다. 피아니스트로서 귀하의 명성은 잘 알려져 있으며, 모두가 귀하의 연주를 보게 되어 매우 기뻐할 것입니다. 아름다운 피아노 선율은 관객들에게 즐거운 경험을 만들어 주는 데 도움이 될 것입니다. 긍정적인 답변을 기대하겠습니다.
+Thomas A. Cobb 드림
+#단어
+marketing director | 마케팅 책임자
+charity concert | 자선 음악회
+raise money | 기금을 모으다
+cover | (비용을) 충당하다
+medical cost | 의료비
+those in need | 도움이 필요한 사람들
+opening | 개막
+reputation | 명성
+performance | 연주
+audience | 관객
+positive | 긍정적인
+#구문
+We expect it **to be** helpful in **raising** money **to cover** the medical costs of **those in need** || expect 목적어 to부정사 + in + 동명사 + 목적의 to부정사 + those + 전치사구.
+**To make** the concert more special, we want to invite you || 목적의 to부정사 + make + 목적어 + 형용사.
+Beautiful piano melodies will help **create** an enjoyable experience || help + 동사원형.
+
+@19 | 부상 후 복귀전에서 자신감을 되찾은 David (불안 → 자신감)
+#해석
+농구 코트에 발을 들여놓았을 때, David는 갑자기 지난 시즌 부상을 당했던 날이 생각나서 얼어붙었다. 그는 부상 전만큼 잘 경기할 수 있을지 확신이 없었다. 심각한 손목 부상으로 그는 시즌의 나머지를 놓쳤었다. 수술을 기억하며 그는 혼잣말을 했다. "내 농구 경력이 완전히 끝났다고 생각했어." 그러나 팬들의 열광적인 환호를 듣자마자, 그는 자신의 몸이 살아나는 것을 느꼈고 생각했다. "분명히 내 팬들, 친구들, 그리고 가족이 오늘 내가 경기하는 것을 보기를 고대하고 있어." 경기가 시작되자마자 그는 에너지로 가득 찼다. 그가 시도한 처음 다섯 번의 슛이 바구니 안으로 들어갔다. "나 돌아왔어! 할 수 있어." 그가 외쳤다.
+#단어
+step onto | ~에 발을 들여놓다
+get injured | 부상을 당하다
+freeze | 얼어붙다
+injury | 부상
+wrist | 손목
+surgery | 수술
+upon -ing | ~하자마자
+wild | 열광적인
+cheer | 환호
+come alive | 살아나다
+for sure | 분명히
+be filled with | ~으로 가득 차다
+attempt | 시도하다
+anxious | 불안한
+confident | 자신감 있는
+#구문
+David suddenly thought of the day **he had gotten injured** last season and froze || 관계부사 생략 + 과거완료.
+He was not sure **if** he could play **as well as before the injury** || if(~인지) + 원급 비교.
+A serious wrist injury **had caused him to miss** the rest of the season || 과거완료 + cause 목적어 to부정사.
+**upon hearing** his fans' wild cheers, he felt his body **coming alive** || upon + 동명사 + 지각동사 + 목적어 + 현재분사.
+The first five shots **he attempted** went in the basket || 목적격 관계대명사 생략.
+
+@20 | 교육은 일상에서 아이들과의 상호 작용을 통해 이루어져야 한다
+#해석
+우리는 모든 사람이 빠르고 확실한 해결책을 찾고 있는 것처럼 보이는 시대에 살고 있다. 컴퓨터 회사들은 심지어 컴퓨터가 부모를 대체할 수 있는 방법을 광고하기 시작했다. 그들은 너무 늦었다. 텔레비전이 이미 그렇게 했다. 그러나 진지하게 말하자면, 도덕 교육을 포함한 교육의 모든 분야에서, 우리는 특정한 묶음의 내용이나 특정한 교수법, 또는 학생과 공간의 특정한 배치가 우리의 목적을 달성할 것이라고 가정할 때 실수를 저지른다. 그 답은 더 어렵기도 하고 더 단순하기도 하다. 우리 부모와 교사는 아이들과 함께 살고, 그들과 이야기하고, 그들의 말을 듣고, 그들과 함께하는 것을 즐기며, 우리가 하는 일과 말하는 방식으로 대부분의 다른 사람들과 감사하며, 또는 적어도 비폭력적으로 사는 것이 가능하다는 것을 그들에게 보여 주어야 한다.
+#단어
+advertise | 광고하다
+replace | 대체하다
+branch | 분야
+moral education | 도덕 교육
+suppose | 가정하다
+batch | 묶음
+configuration | 배치
+accomplish | 달성하다
+end | 목적
+company | 함께 있음, 동석
+appreciatively | 감사하며
+nonviolently | 비폭력적으로
+#구문
+We live in a time **when** everyone seems to be looking for quick and sure solutions || 관계부사 when.
+ways **in which** computers can replace parents || 전치사 + 관계대명사.
+we make a mistake **when we suppose that** a particular batch of content **or** a particular teaching method **or** a particular configuration of students and space **will accomplish** our ends || 주어 A or B or C + 동사.
+show them **by what we do and how we talk that it is possible to live** appreciatively ~ || 4형식 show + 간접목적어 + (by구 삽입) + that절(가주어-진주어).
+
+@21 | 리더는 협업 스위치를 꺼서 개별 작업을 유도해야 한다 (밑줄: 사람들이 함께 일하는 것을 멈추고 개별적으로 일하게 하기)
+#해석
+협업 전등 스위치를 끄는 것은 리더들이 할 수 있는 독특한 위치에 있는 일인데, 몇몇 장애물이 사람들이 자발적으로 혼자 일하는 것을 가로막기 때문이다. 우선 한 가지는, 정보에서 소외될 것에 대한 두려움이 그들을 기업 소셜 미디어에 붙어 있게 할 수 있다. 개인들은 고립되는 것, 또는 고립된 것처럼 보이는 것을 원하지 않는다. 또 다른 이유는, 팀원들이 무엇을 하고 있는지 아는 것이 편안함과 안정감을 주는데, 사람들이 집단과 조화를 이루도록 자신의 행동을 조정할 수 있기 때문이다. 처음부터 성공하지 못할 가능성이 높은 새로운 것을 시도하기 위해 혼자 떨어져 나가는 것은 위험하다. 그러나 개인들에게 과도하게 연결되어 있는 것이 안심이 되는 느낌을 주지만, 그들이 주기적으로 떨어져 나가 스스로 생각하고 다양한, 완전히 성숙하지는 않더라도, 아이디어를 만들어 낸다면 조직에 더 좋다. 따라서 사람들이 스스로는 그것을 선택하지 않을 때에도, 그것을 벌처럼 보이게 하지 않으면서, 간헐적인 상호 작용을 시행함으로써 전체에 좋은 조건을 만드는 것이 리더의 일이 된다.
+#단어
+flick | (스위치를) 탁 켜다/끄다
+collaboration | 협업
+be positioned to | ~할 위치에 있다
+obstacle | 장애물
+stand in the way of | ~을 가로막다
+voluntarily | 자발적으로
+be left out of the loop | 정보에서 소외되다
+glued to | ~에 붙어 있는
+enterprise | 기업
+isolated | 고립된
+security | 안정감
+adjust | 조정하다
+go off on one's own | 혼자 떨어져 나가다
+reassuring | 안심시키는
+hyperconnected | 과도하게 연결된
+periodically | 주기적으로
+generate | 만들어 내다
+mature | 성숙한
+enforce | 시행하다
+intermittent | 간헐적인
+#구문
+Flicking the collaboration light switch is something **that leaders are uniquely positioned to do** || 동명사 주어 + 목적격 관계대명사.
+several obstacles stand in the way of **people voluntarily working** alone || 동명사의 의미상 주어.
+the fear of **being left out** of the loop can **keep them glued** to their enterprise social media || 수동형 동명사 + keep + 목적어 + 과거분사.
+**knowing what their teammates are doing provides** a sense of comfort and security || 동명사 주어 + 간접의문문 + 단수 동사.
+**even though it feels reassuring for individuals to be** hyperconnected, **it's better** for the organization **if** they periodically go off **and think** for themselves **and generate** diverse ― **if not quite mature** ― ideas || 가주어-의미상 주어-진주어 + 동사 병렬 + if not(~은 아니더라도).
+**it becomes the leader's job to create** conditions **that are good** for the whole **by enforcing** intermittent interaction ~, **without making it seem like** a punishment || 가주어-진주어 + by + 동명사 + without + make + 목적어 + 동사원형.
+
+@22 | 전문직에 부여되는 자율성은 그에 상응하는 사회적 책임을 수반한다
+#해석
+역사적으로 전문직과 사회는 그들 관계의 조건을 정의하기 위한 협상 과정에 참여해 왔다. 이 과정의 핵심에는 전문직의 자율성 추구와 대중의 책임 요구 사이의 긴장이 있다. 사회가 전문직에 권력과 특권을 부여하는 것은 그들이 사회 복지에 기여하고 더 넓은 사회적 가치와 일치하는 방식으로 업무를 수행하려는 의지와 능력을 전제로 한다. 전문가들의 전문 지식과 특권적 지위가 그들이 봉사하는 사람들을 희생시키면서 자신의 이익을 증진하는 데 쉽게 사용될 수 있는 권위와 권력을 부여한다는 것은 오랫동안 인식되어 왔다. 2세기 전 Edmund Burke가 말했듯이, "사람은 자신의 욕구에 도덕적 사슬을 채우려는 성향에 정확히 비례하여 시민적 자유의 자격을 갖춘다." 자율성은 결코 일방통행이 아니었으며 결코 절대적으로, 그리고 되돌릴 수 없게 부여되지 않는다.
+#단어
+profession | 전문직
+engage in | ~에 참여하다
+negotiate | 협상하다
+define | 정의하다
+terms | 조건
+tension | 긴장
+pursuit | 추구
+autonomy | 자율성
+accountability | 책임
+grant | 부여하다
+privilege | 특권
+premise | 전제로 하다
+well-being | 복지
+consistent with | ~와 일치하는
+confer | 부여하다
+at the expense of | ~을 희생시키면서
+be qualified for | ~의 자격을 갖추다
+in proportion to | ~에 비례하여
+disposition | 성향
+appetite | 욕구
+irreversibly | 되돌릴 수 없게
+#구문
+a negotiating process **intended to define** the terms of their relationship || 과거분사 후치 수식.
+**At the heart of this process is the tension** between ~ || 장소 부사구 문두 + 도치.
+Society's granting of power and privilege to the professions **is premised on** their willingness and ability **to contribute** to social well-being **and to conduct** their affairs in a manner **consistent with** broader social values || 수동태 + to부정사 병렬 + 형용사구 후치 수식.
+**It has long been recognized that** the expertise and privileged position of professionals **confer** authority and power **that could readily be used to advance** their own interests at the expense of **those they serve** || 가주어-진주어 + 복수 동사 + 관계사절 + those + 목적격 관계대명사 생략.
+Autonomy **has never been** a one-way street **and is never granted** absolutely and irreversibly || 현재완료 + 수동태 병렬.
+
+@23 | 제약받지 않는 것에서 오는 심미적 즐거움
+#해석
+칸트의 관점에서 기하학적 형태는 너무 완벽해서 심미적 경험을 유발할 수 없다. 그것이 근본적인 개념이나 관념과 일치하는 한, 그래서 고대 그리스인들이 추구하고 찬양했던 정밀성을 가지고 있는 한, 기하학적 형태는 파악될 수는 있지만, 감정을 불러일으키지 않으며, 가장 중요하게는 상상력을 자유롭고 새로운 (정신적) 범위로 움직이지 않는다. 반대로 어느 정도의 측정 불가능성을 가지고 있거나 제약받는 것처럼 보이지 않는 형태나 현상은 인간의 상상력을 자극하며, 그래서 숭고한 심미적 경험을 유발하는 능력을 가진다. 측정할 수 없는 대상, 즉 정의할 수 없거나 형태가 없는 대상을 경험하는 것과 관련된 즐거움은 자기 자신의 정서적, 정신적 활동을 즐기는 것으로 정의될 수 있다. 즉 그 즐거움은 도전받고 눈앞에 있는 현상을 이해하고 해독하기 위해 애쓰는 것으로 이루어진다. 게다가 즐거움의 일부는 자신의 안전지대가 (일시적으로) 침해되는 것에서 나온다.
+#단어
+geometrical | 기하학의
+induce | 유발하다
+aesthetic | 심미적인
+insofar as | ~하는 한
+underlying | 근본적인
+precision | 정밀성
+grasp | 파악하다
+give rise to | 불러일으키다
+length | 범위, 정도
+phenomenon | 현상
+immeasurability | 측정 불가능성
+constrained | 제약받는
+stimulate | 자극하다
+sublime | 숭고한
+indefinable | 정의할 수 없는
+consist of | ~으로 이루어지다
+decode | 해독하다
+comfort zone | 안전지대
+momentarily | 일시적으로
+violate | 침해하다
+#구문
+geometrical shapes are **too perfect to induce** an aesthetic experience || too ~ to.
+**Insofar as** they agree with the underlying concept or idea ― thus **possessing** the precision **that** the ancient Greeks sought and celebrated ― geometrical shapes can be grasped || insofar as + 분사구문 + 목적격 관계대명사.
+Forms or phenomena, on the contrary, **that possess** a degree of immeasurability, **or that do not appear** constrained, **stimulate** the human imagination || 주어를 수식하는 관계사절 병렬(삽입구로 분리) + 복수 동사.
+The pleasure **associated with experiencing** immeasurable objects ~ **can be defined as enjoying** one's own emotional and mental activity || 과거분사 후치 수식 + define A as B 수동.
+the pleasure consists of **being challenged and struggling** to understand and decode the phenomenon **present to view** || 동명사 병렬 + 형용사구 후치 수식.
+part of the pleasure comes from **having one's comfort zone (momentarily) violated** || have + 목적어 + 과거분사.
+
+@24 | 시민 참여 감소: 정부 서비스의 대가
+#해석
+세계는 질서를 유지하기 위해 공공 행정 및 관리 체계를 도입한 법과 통치의 나라가 되었다. 이러한 행정 관리 체계와 함께, 도시의 정부 기관들은 과세 과정 및/또는 서비스 수수료를 통해 제공되는 점점 더 높은 수준의 서비스(예: 경찰과 소방, 도로 유지 관리, 공공 설비, 폐기물 관리 등)를 시민들에게 제공하도록 발전해 왔다. 흔히 이것은 시민 참여를 대체했다. 서비스를 위한 돈은 시민의 책임과 공공 참여를 대체하는 것이 아니다. 시민의 책임은 정부가 대체 제공자가 됨으로써 서서히 대신되고 있다. 결과적으로 우리 도시 기반 사회가 참여하려는 태도와 책임감에 철학적, 사회적 변화가 있다. 따라서 공동체 의식과 모든 시민이 적극적인 참여자가 되어야 할 관련 책임이 줄어들고 있다. 시민의 의무와 참여를 정부가 대체하는 것은 심각한 영향을 미칠 수 있다. 이것은 세계의 국가들이 전 지구적 대비의 일환으로 자연재해와 인재에 대응하는 것을 방해한다.
+#단어
+governance | 통치
+public administration | 공공 행정
+keep order | 질서를 유지하다
+administrative | 행정의
+institution | 기관
+evolve | 발전하다
+citizenry | 시민
+taxation | 과세
+fee | 수수료
+maintenance | 유지 관리
+utility | 공공 설비
+displace | 대체하다
+involvement | 참여
+replacement | 대체물
+supplant | 대신하다
+substitute | 대체(의)
+consequentially | 결과적으로
+diminish | 줄어들다
+implication | 영향
+impede | 방해하다
+preparedness | 대비
+#구문
+a nation of laws and governance **that has introduced** a system of public administration and management **to keep** order || 주격 관계대명사 + 목적의 to부정사.
+urban institutions of government have evolved **to offer** increasing levels of services to their citizenry, **provided** through a taxation process and/or fee for services || 결과의 to부정사 + 과거분사구.
+Responsibility of the citizen **is slowly being supplanted by government being** the substitute provider || 현재진행 수동태 + 동명사의 의미상 주어.
+The sense of community and associated responsibility of all citizens **to be** active participants **is** therefore diminishing || 형용사적 to부정사 + 단수 동사.
+This impedes the nations of the world **to be** responsive to natural and man-made disasters || impede + 목적어 + to부정사.
+
+@25 | 2015~2020년 태양광 산업 근로자가 가장 많이 증가한 미국 주 (표)
+#해석
+위 표는 2015년과 2020년 사이 태양광 산업에서 추가된 근로자 수에 따라 순위를 매긴 미국의 7개 주를 보여 주며, 각 주의 해당 증가율에 대한 정보를 제공한다. ① 이 기간 동안 추가된 근로자 수와 관련하여 1위를 차지한 플로리다는 71%의 증가를 보였다. ② 유타에서 추가된 근로자 수는 미네소타에서 추가된 근로자 수의 2배 이상이었다. ③ 텍사스와 버지니아의 경우, 각 주는 50% 미만의 증가를 보였다. ④ 뉴욕은 1,900명 이상의 근로자를 추가하여 24%의 증가를 보였다. ⑤ 이 7개 주 중에서 펜실베이니아는 이 기간 동안 가장 적은 수의 근로자를 추가했다.
+#단어
+solar industry | 태양광 산업
+rank | 순위를 매기다
+corresponding | 해당하는
+growth percentage | 증가율
+with regard to | ~와 관련하여
+exhibit | 보이다
+regarding | ~에 관하여
+display | 보이다
+#구문
+seven U.S. states **ranked by** the number of workers **added** in the solar industry || 과거분사 후치 수식 중첩.
+Florida, **which ranked first** with regard to the number of workers added, exhibited 71% growth || 계속적 용법 관계대명사 삽입.
+The number of workers added in Utah was **more than twice the number** of workers added in Minnesota || 배수 표현.
+New York added more than 1,900 workers, **displaying** 24% growth || 분사구문.
+
+@26 | 영국의 조각가 Henry Moore의 생애
+#해석
+20세기 가장 중요한 영국 예술가 중 한 명인 Henry Moore(1898~1986)는 석탄 광부의 일곱 번째 자녀였다. Henry Moore는 학창 시절 일찍부터 예술에 재능을 보였다. 그가 자원 입대했던 제1차 세계대전 후에, Moore는 Leeds 미술 학교에서 조각을 공부하기 시작했다. 그 후 그는 런던의 왕립 예술 대학에 입학하여 그곳에서 학위를 취득했다. 전 세계에 알려진 그의 조각은 신체의 형태를 독특한 방식으로 표현한다. 그의 예술적 주제 중 하나는 Northampton의 성 마태 교회에 있는 'Madonna and Child'에서 보이듯 어머니와 아이였다. 그는 열심히 일하여 경제적 성공을 거두었고 예술의 교육과 진흥을 지원하기 위해 Henry Moore 재단을 설립했다.
+#단어
+significant | 중요한
+coal miner | 석탄 광부
+talent | 재능
+volunteer for | ~에 자원하다
+army service | 군 복무
+sculpture | 조각
+earn a degree | 학위를 취득하다
+present | 표현하다
+theme | 주제
+financial | 경제적인
+establish | 설립하다
+foundation | 재단
+promotion | 진흥
+#구문
+Henry Moore (1898-1986), **one of the most significant British artists** of the 20th century, was the seventh child of a coal miner || 동격.
+After World War I, **during which he volunteered** for army service, Moore began to study sculpture || 전치사 + 관계대명사(계속적 용법).
+His sculptures, **known around the world**, present the forms of the body in a unique way || 과거분사구 삽입.
+He **achieved financial success** from his hard work || 경제적 성공 → ⑤ 불일치.
+
+@27 | 2021 Whir 자동차 그리기 대회 안내
+#해석
+2021 Whir 어린이 자동차 그리기 대회
+주제: 가족
+자녀가 자동차를 좋아하나요? 자녀가 자신이 좋아하는 것에 대해 생각하고 그것을 그릴 수 있는 이 기회를 잡으세요. 아이들은 분명 이 대회를 즐기고 배울 것입니다!
+세부 사항: 10개의 출품작이 선정되며, 각각 50달러 상품권을 받습니다. / 그림 기술은 심사에서 고려되지 않습니다.
+제출: 자녀의 그림 사진을 찍으세요. / 저희 웹사이트(www.whircar4kids.com)를 방문하여 10월 3일까지 사진을 업로드하세요.
+참고: 그림에는 가족과 자동차가 포함되어야 합니다. / 참가자는 3~7세여야 합니다.
+더 알아보시려면 저희 웹사이트를 방문하세요.
+#단어
+theme | 주제
+opportunity | 기회
+definitely | 분명히
+entry | 출품작
+award | 수여하다
+gift certificate | 상품권
+judging | 심사
+submission | 제출
+upload | 업로드하다
+contain | 포함하다
+participant | 참가자
+#구문
+Take this opportunity **for your child to think** about **what they love** and draw it || 의미상 주어 + 형용사적 to부정사 + what절.
+Ten entries are chosen, and each **is awarded** a $50 gift certificate || 4형식 수동태.
+Drawing skills **are not considered** in judging || 고려되지 않음 → ② 불일치.
+
+@28 | Mary 고등학교 외국어 프로그램 안내
+#해석
+Mary 고등학교 외국어 프로그램
+다른 문화에 대해 배우고 싶으신가요? 새로운 언어를 배우는 것이 그렇게 하는 가장 좋은 방법입니다. 오셔서 저희의 새로운 외국어 수업을 즐기세요.
+언어: 아랍어, 프랑스어, 스페인어 (학생은 하나만 선택할 수 있습니다.)
+날짜 및 시간: 2021년 9월 13일 ~ 2021년 10월 29일 / 월요일 ~ 금요일, 오후 4시 ~ 6시
+등록: 9월 1일부터 9월 5일까지 저희 웹사이트(www.maryhighs.edu)에서 가능
+수업료: 50달러 (등록 시 전액 납부가 필요합니다.)
+환불 정책: 9월 5일 또는 그 이전에 취소하면 납부금이 환불됩니다.
+수업에 대한 더 많은 정보를 원하시면 (215) 8393-6047로 언제든지 연락하시거나 info@maryhighs.edu로 이메일을 보내 주세요.
+#단어
+foreign language | 외국어
+Arabic | 아랍어
+registration | 등록
+available | 가능한
+tuition fee | 수업료
+full payment | 전액 납부
+refund policy | 환불 정책
+cancel | 취소하다
+refund | 환불하다
+feel free to | 언제든지 ~하다
+#구문
+**Learning a new language is** the best way **to do** it || 동명사 주어 + 형용사적 to부정사.
+Full payment **is required when registering** || 수동태 + 접속사 + 분사.
+**If you cancel on or before September 5**, your payment **will be refunded** || 조건절 + 미래 수동태 → ④ 일치.
+
+@29 | 정직한 의사소통을 보장하는 인지 메커니즘 (어법: ③ which → that)
+#해석
+다른 사람들이 전달하는 것은 무엇이든 받아들이는 것은 그들의 이해관계가 우리의 이해관계와 일치할 때만 이득이 된다. 몸속의 세포, 벌집 속의 벌을 생각해 보라. 인간 사이의 의사소통에 관한 한, 그러한 이해관계의 공통성은 ① 좀처럼 달성되지 않는다. 임신한 어머니조차 태아가 보내는 화학 신호를 불신할 이유가 있다. 다행히도 가장 적대적인 관계에서조차 의사소통이 작동하게 하는 방법이 있다. 먹잇감은 포식자에게 ② 자신을 쫓지 말라고 설득할 수 있다. 그러나 그러한 의사소통이 일어나려면, 신호를 받는 사람들이 그것을 믿는 것이 더 낫다는 ③ 강력한 보장이 있어야 한다. 메시지는 전반적으로 ④ 정직하게 유지되어야 한다. 인간의 경우, 정직성은 ⑤ 전달된 정보를 평가하는 일련의 인지 메커니즘에 의해 유지된다. 이러한 메커니즘은 우리가 대부분의 유익한 메시지를 받아들이는, 즉 개방적인 동시에, 대부분의 해로운 메시지를 거부하는, 즉 경계하는 것을 가능하게 한다.
+[어법 포인트] ③ which → that (strong guarantees의 내용을 설명하는 동격절이고 뒤에 완전한 절이 오므로 접속사 that)
+#단어
+pay off | 이득이 되다
+correspond to | ~와 일치하다
+beehive | 벌집
+as far as ~ is concerned | ~에 관한 한
+commonality | 공통성
+pregnant | 임신한
+mistrust | 불신하다
+fetus | 태아
+adversarial | 적대적인
+prey | 먹잇감
+convince | 설득하다
+predator | 포식자
+chase | 쫓다
+guarantee | 보장
+better off | 더 나은
+on the whole | 전반적으로
+cognitive | 인지의
+evaluate | 평가하다
+beneficial | 유익한
+vigilant | 경계하는
+#구문
+**Accepting whatever others are communicating only pays off if** their interests correspond to ours || 동명사 주어 + 복합관계대명사 + only if.
+even a pregnant mother has reasons **to mistrust** the chemical signals **sent by her fetus** || 형용사적 to부정사 + 과거분사 후치 수식.
+even in **the most adversarial of relationships** || the 최상급 + of + 복수명사.
+A prey can convince a predator **not to chase** it || convince 목적어 to부정사의 부정.
+**for such communication to occur**, there must be strong guarantees **that** those **who receive the signal** will be **better off believing** it || 의미상 주어 + to부정사 + 동격 that + better off -ing.
+The messages have to **be kept**, on the whole, **honest** || keep + 목적어 + 형용사의 수동태.
+These mechanisms allow us **to accept** most beneficial messages ― to be open ― **while rejecting** most harmful messages || allow 목적어 to부정사 + while + 분사.
+
+@30 | 교통의 파생 수요와 저장 불가능성 (어휘: ④ seized → missed)
+#해석
+경제 체계에서는 한 부문에서 일어나는 일이 다른 부문에 영향을 미친다. 한 부문에서 상품이나 서비스에 대한 수요는 다른 부문으로부터 파생된다. 예를 들어 가게에서 상품을 사는 소비자는 아마 이 제품의 대체를 촉발할 것이며, 이것은 제조, 자원 추출, 그리고 물론 운송 같은 활동에 대한 ① 수요를 만들어 낼 것이다. 운송에 관해 다른 점은 그것이 단독으로 존재할 수 없고 이동은 ② 저장될 수 없다는 것이다. 팔리지 않은 제품은 팔릴 때까지 (흔히 할인 유인책과 함께) 가게 선반에 남아 있을 수 있지만, 비행기의 팔리지 않은 좌석이나 같은 비행편의 사용되지 않은 화물 용량은 팔리지 않은 채로 남으며 ③ 나중에 추가 용량으로 되가져올 수 없다. 이 경우 제공되는 운송의 양이 그것에 대한 수요를 초과했기 때문에 기회가 ④ 포착되었다(→ 놓쳐졌다). 운송의 파생 수요는 흔히 그에 상응하는 공급과 조화시키기가 매우 어려우며, 실제로 운송 회사들은 (흔히 훨씬 더 높은 가격으로) ⑤ 예상치 못한 수요를 수용하기 위해 약간의 추가 용량을 갖는 것을 선호할 것이다.
+[어휘 포인트] ④ seized → missed(lost): 공급이 수요를 초과해 좌석이 팔리지 않았으므로 기회를 '놓친' 것이다.
+#단어
+sector | 부문
+derive | 파생시키다
+trigger | 촉발하다
+replacement | 대체
+generate | 만들어 내다
+manufacturing | 제조
+resource extraction | 자원 추출
+discount incentive | 할인 유인책
+cargo capacity | 화물 용량
+additional | 추가의
+seize | 포착하다, 잡다
+exceed | 초과하다
+derived demand | 파생 수요
+reconcile | 조화시키다
+equivalent | 상응하는
+accommodate | 수용하다
+unforeseen | 예상치 못한
+#구문
+**what takes place** in one sector has impacts on another || what절 주어.
+a consumer **buying** a good in a store will likely trigger the replacement of this product, **which will generate** demands for ~ || 현재분사 후치 수식 + 계속적 용법 which.
+**What is different about transport is that** it cannot exist alone **and** a movement cannot be stored || what절 주어 + 보어 that절.
+An unsold product can remain on the shelf of a store **until bought** || until + 과거분사.
+an opportunity has been missed, **since** the amount of transport **being offered** has exceeded the demand for it || since(이유) + 현재분사 수동 후치 수식.
+The derived demand of transportation is often very difficult **to reconcile with** an equivalent supply || 난이 형용사 + to부정사.
+
+@31 | 고고학 기록은 매우 불완전하다 (빈칸: incomplete)
+#해석
+인간 문화의 고고학적 기록을 조사할 때, 사람들은 그것이 매우 [불완전하다]는 것을 고려해야 한다. 인간 문화의 많은 측면은 고고학자들이 낮은 고고학적 가시성이라고 묘사하는 것을 가지고 있는데, 이는 그것이 고고학적으로 확인하기 어렵다는 것을 의미한다. 고고학자들은 문화의 유형적(또는 물질적) 측면, 즉 도구, 음식, 구조물처럼 다루고 사진 찍을 수 있는 것들에 초점을 맞추는 경향이 있다. 문화의 무형적 측면을 재구성하는 것은 더 어려운데, 유형적인 것으로부터 더 많은 추론을 이끌어 낼 것을 요구한다. 예를 들어 고고학자들이 석기와 음식 잔해로부터 기술과 식단을 확인하고 그것에 대해 추론하는 것은 비교적 쉽다. 같은 종류의 물리적 잔해를 사용하여 사회 체계와 사람들이 무엇에 대해 생각하고 있었는지에 대해 추론하는 것은 더 어렵다. 고고학자들은 그것을 하지만, 쓰레기로 인식되는 물리적 잔해로부터 신념 체계에 대한 해석을 하는 데까지 이르는 데에는 필연적으로 더 많은 추론이 수반된다.
+#단어
+archaeological | 고고학의
+record | 기록
+vastly | 매우
+visibility | 가시성
+identify | 확인하다
+tangible | 유형의
+material | 물질적인
+handle | 다루다
+structure | 구조물
+reconstruct | 재구성하다
+intangible | 무형의
+draw an inference | 추론을 이끌어 내다
+remains | 잔해
+interpretation | 해석
+belief system | 신념 체계
+incomplete | 불완전한
+#구문
+**When examining** the archaeological record of human culture, one has to consider **that** it is vastly incomplete || 접속사 + 분사 + 목적어 that절.
+Many aspects of human culture have **what archaeologists describe as** low archaeological visibility, **meaning** they are difficult to identify archaeologically || what + describe A as B + 분사구문.
+**Reconstructing** intangible aspects of culture is more difficult, **requiring that one draw** more inferences from the tangible || 동명사 주어 + 분사구문 + require that + (should) 동사원형.
+**It is** relatively easy ~ **for archaeologists to identify and draw** inferences about technology and diet || 가주어-의미상 주어-진주어.
+there are necessarily more inferences **involved in getting from** physical remains **recognized as** trash **to making** interpretations || 과거분사 후치 수식 + from A to B(동명사).
+
+@32 | TV 시청은 고통스러운 자기 인식에서 벗어나는 수단일 수 있다 (빈칸: escape painful self-awareness through distraction)
+#해석
+TV를 보는 것처럼 평범한 행동조차 어떤 사람들에게는 [주의 분산을 통해 고통스러운 자기 인식에서 벗어나는] 방법일 수 있다. 이 생각을 검증하기 위해 Sophia Moskalenko와 Steven Heine은 참가자들에게 그들의 시험 성과에 대해 거짓 피드백을 주고, 그런 다음 연구의 다음 단계로 동영상을 보도록 각자를 TV 앞에 앉혔다. 음악 사운드트랙과 함께 자연 풍경을 보여 주는 동영상이 나오자, 실험자는 이것이 잘못된 동영상이라고 외치고는 아마도 올바른 것을 가지러 간 것처럼 하며 동영상이 재생되는 동안 참가자를 혼자 남겨 두었다. 실패 피드백을 받은 참가자들은 자신이 성공했다고 생각한 참가자들보다 동영상을 훨씬 더 오래 보았다. 연구자들은 텔레비전 시청을 통한 주의 분산이 고통스러운 실패나 자아와 자기 지침 사이의 불일치와 관련된 불편함을 효과적으로 완화할 수 있다고 결론지었다. 대조적으로 성공한 참가자들은 자기 관련 생각으로부터 주의를 돌리고 싶은 마음이 거의 없었다!
+#단어
+mundane | 보통의, 평범한
+false | 거짓의
+feedback | 피드백
+performance | 성과
+seat | 앉히다
+come on | (화면에) 나오다
+exclaim | 외치다
+supposedly | 아마도, 짐작건대
+distraction | 주의 분산
+relieve | 완화하다
+discomfort | 불편함
+mismatch | 불일치
+self-guide | 자기 지침
+self-awareness | 자기 인식
+#구문
+**Even as mundane a behavior as watching TV** may be a way for some people **to escape** painful self-awareness || as + 형용사 + a + 명사 + as 어순 + 의미상 주어 + to부정사.
+gave participants false feedback about their test performance, and then **seated each one in front of** a TV set **to watch** a video || 4형식 + 목적의 to부정사.
+When the video came on, **showing** nature scenes with a musical soundtrack, the experimenter exclaimed that ~ and went supposedly to get the correct one, **leaving** the participant alone **as** the video played || 분사구문 + 결과 분사구문 + leave + 목적어 + 형용사.
+The participants **who had received** failure feedback watched the video **much longer than those who thought** they had succeeded || 과거완료 + 비교급 강조 + those who.
+distraction through television viewing can effectively relieve the discomfort **associated with** painful failures or mismatches || 과거분사 후치 수식.
+
+@33 | 문화적 관념은 이전 관념의 산물로서 발전한다 (빈칸: are outgrowths of previous ideas)
+#해석
+개인적이고 문화적으로 형성된 행동과 문화적 통합 상태 사이의 상호 의존성을 인식하는 것이 중요하다. 사람들은 자신이 내면화한 문화적 패턴이 제공하는 형식 안에서 일하는데, 그것들이 아무리 모순적일지라도 그러하다. 관념은 다른 받아들여진 관념의 논리적 함의나 결과로서 만들어지며, 문화적 혁신과 발견이 가능한 것은 바로 이런 방식에서이다. 새로운 관념은 논리적 추론을 통해 발견되지만, 그러한 발견은 개념 체계에 내재하고 필수적이며 그것의 전제를 받아들이기 때문에만 가능해진다. 예를 들어 새로운 소수의 발견은 사용되는 특정 수 체계의 '실제' 결과이다. 따라서 문화적 관념은 [이전 관념의 산물이기] 때문에 '진보'와 '발전'을 보여 준다. 많은 개인의 누적된 작업은 특정 '발견'이 가능하거나 더 가능성이 높아지는 지식의 집적을 만들어 낸다. 그러한 발견은 '무르익은' 것이어서 더 일찍 일어날 수는 없었을 것이며, 또한 여러 개인에 의해 동시에 이루어질 가능성이 높다.
+#단어
+interdependence | 상호 의존성
+integration | 통합
+internalise | 내면화하다
+contradictory | 모순적인
+work out | 만들어 내다
+implication | 함의
+innovation | 혁신
+reasoning | 추론
+inherent in | ~에 내재하는
+integral to | ~에 필수적인
+conceptual | 개념의
+premise | 전제
+prime number | 소수
+employ | 사용하다
+outgrowth | 산물, 결과
+cumulative | 누적된
+corpus | 집적
+ripe | 무르익은
+simultaneously | 동시에
+#구문
+People work within the forms **provided by** the cultural patterns **that they have internalised**, **however contradictory these may be** || 과거분사 후치 수식 + 목적격 관계대명사 + however + 형용사(양보).
+**it is in this way that** cultural innovations and discoveries are possible || It is ~ that 강조 구문(부사구 강조).
+such discoveries are inherent in and integral to the conceptual system **and are made possible only because of** the acceptance of its premises || 두 형용사구가 목적어 공유 + make possible 수동.
+a corpus of knowledge **within which** certain 'discoveries' become possible or more likely || 전치사 + 관계대명사.
+Such discoveries are 'ripe' and **could not have occurred** earlier and are also likely to be made simultaneously || could not have p.p.
+
+@34 | 동물 학습의 보편적 기능: 무해한 자극 속에서 활동하기 (빈칸: operate in the presence of harmless stimuli)
+#해석
+동물이 [무해한 자극이 있는 상태에서 활동할] 수 있게 하는 것은 학습의 거의 보편적인 기능이다. 대부분의 동물은 이전에 접하지 않았던 물체를 선천적으로 피한다. 낯선 물체는 위험할 수 있다. 그것을 조심스럽게 다루는 것은 생존 가치가 있다. 그러나 그러한 조심스러운 행동이 지속된다면, 먹이 섭취와 다른 필요한 활동을 방해하여 조심의 이점이 사라질 정도가 될 수 있다. 바람이 불 때마다 또는 구름이 그림자를 드리울 때마다 등딱지 속으로 움츠러드는 거북은 결코 경주에서 이기지 못할 것이며, 게으른 토끼와의 경주에서도 이기지 못할 것이다. 이 문제를 극복하기 위해 거의 모든 동물은 자주 발생하는 안전한 자극에 습관화된다. 낯선 물체에 직면하면 경험이 없는 동물은 얼어붙거나 숨으려고 시도할 수 있지만, 불쾌한 일이 아무것도 일어나지 않으면 머지않아 그것은 활동을 계속할 것이다. 낯선 물체가 유용할 가능성도 존재하므로, 그것이 즉각적인 위협을 가하지 않는다면 더 면밀한 조사가 가치 있을 수 있다.
+#단어
+universal | 보편적인
+function | 기능
+innately | 선천적으로
+encounter | 접하다
+unfamiliar | 낯선
+caution | 조심
+survival value | 생존 가치
+persist in | ~을 지속하다
+interfere with | ~을 방해하다
+to the extent that | ~할 정도로
+withdraw | 움츠러들다
+shell | 등딱지
+puff | (바람의) 한 번 불기
+cast a shadow | 그림자를 드리우다
+habituate to | ~에 습관화되다
+stimuli | 자극(stimulus의 복수)
+confront | 직면하게 하다
+inexperienced | 경험이 없는
+pose a threat | 위협을 가하다
+inspection | 조사
+worthwhile | 가치 있는
+#구문
+**Enabling animals to operate** in the presence of harmless stimuli **is** an almost universal function of learning || 동명사 주어 + enable 목적어 to부정사 + 단수 동사.
+Most animals innately avoid objects **they have not previously encountered** || 목적격 관계대명사 생략.
+**If persisted in**, however, such careful behavior could interfere with feeding ~ **to the extent that** the benefit of caution **would be lost** || if + 과거분사 + to the extent that.
+A turtle **that withdraws** into its shell **at every puff of wind or whenever** a cloud casts a shadow would never win races, **not even** with a lazy rabbit || 주격 관계대명사 + whenever + not even.
+**Confronted by** a strange object, an inexperienced animal may freeze or attempt to hide || 과거분사 분사구문.
+**if it poses no immediate threat**, a closer inspection may be worthwhile || 조건절.
+
+@35 | 이민에 대한 경제학적 관점: 비용과 편익 분석 (무관한 문장: ③)
+#해석
+다양한 이론적 관점이 이민에 대한 통찰을 제공한다. 행위자들이 효용 극대화에 참여한다고 가정하는 경제학은 하나의 틀을 대표한다. ① 이 관점에서 개인은 합리적 행위자, 즉 주어진 지역에 남아 있는 것의 비용과 편익 대 떠나는 것의 비용과 편익에 대한 평가를 바탕으로 이주 결정을 내린다고 가정된다. ② 편익에는 단기적, 장기적 금전적 이익, 안전, 그리고 문화적 표현의 더 큰 자유가 포함될 수 있지만 그것에 국한되지는 않는다. (③ 더 큰 금전적 이익을 가진 사람들은 사치품을 구매함으로써 자신의 사회적 지위를 과시하는 데 돈을 사용하는 경향이 있다.) ④ 개인적 비용에는 이동 비용, 외국 땅에서 사는 것의 불확실성, 다른 언어에 적응하는 것의 어려움, 다른 문화에 대한 불확실성, 그리고 새로운 땅에서 사는 것에 대한 큰 걱정이 포함되지만 그것에 국한되지는 않는다. ⑤ 가족, 친구와의 이별과 미지의 것에 대한 두려움과 관련된 심적 비용도 비용 편익 평가에서 고려되어야 한다.
+#단어
+theoretical | 이론적인
+perspective | 관점
+insight | 통찰
+immigration | 이민
+assume | 가정하다
+utility maximization | 효용 극대화
+framework | 틀
+rational | 합리적인
+i.e. | 즉
+migration | 이주
+assessment | 평가
+monetary | 금전적인
+show off | 과시하다
+luxurious | 사치스러운
+adapt to | ~에 적응하다
+psychic | 심적인
+separation | 이별
+take into account | 고려하다
+#구문
+Economics, **which assumes that** actors engage in utility maximization, represents one framework || 계속적 용법 관계대명사 + that절.
+**it is assumed that** individuals are rational actors, i.e., **that** they make migration decisions **based on** their assessment of the costs **as well as** benefits of remaining in a given area **versus** the costs and benefits of leaving || 가주어-진주어 + that절 동격 + based on + A as well as B + versus.
+Benefits **may include but are not limited to** short-term and long-term monetary gains || 조동사 + 동사 / be동사 병렬 공유 목적어.
+Psychic costs **associated with** separation from family ~ also **should be taken into account** || 과거분사 후치 수식 + 조동사 수동태.
+
+@36 | 기업들이 친환경 제품 시장을 외면하는 이유 (순서: C-B-A)
+#해석
+[주어진 글] 친환경 제품은 많은 경우 주류 제품보다 더 높은 원료 비용을 수반한다.
+(C) 게다가 그러한 제품에 전형적인 제한적인 원료 목록과 디자인 기준은 친환경 제품을 핵심 성능 차원에서 주류 제품보다 열등하게 만들 수 있다(예: 덜 효과적인 세제). 결과적으로 일부 제품의 더 높은 비용과 더 낮은 성능은 고객층의 작은 부분만을 끌어들여, 조달, 제조, 유통에서 더 낮은 규모의 경제로 이어진다.
+(B) 친환경 제품이 성공하더라도, 그것은 회사의 더 수익성 높은 주류 제품을 잡아먹을 수도 있다. 그러한 단점을 고려할 때, 성공적인 주류 제품으로 주류 소비자에게 서비스를 제공하는 기업들은 분명해 보이는 투자 결정에 직면한다.
+(A) 그들은 현재의 비고객에게 서비스를 제공할 수도 있는 위험하고, 수익성이 낮고, 판매량이 적은 제품보다는, 인구가 많은 고객층에 서비스를 제공하는 알려져 있고, 수익성 있고, 판매량이 많은 제품에 돈과 시간을 투입하는 것을 더 좋아한다. 그러한 선택이 주어지면, 이러한 기업들은 시장의 친환경 부문을 작은 틈새 경쟁자들에게 맡기는 것을 선택할 수도 있다.
+#단어
+ingredient | 원료, 재료
+mainstream | 주류의
+restrictive | 제한적인
+criteria | 기준(criterion의 복수)
+inferior to | ~보다 열등한
+core | 핵심의
+dimension | 차원
+cleanser | 세제
+customer base | 고객층
+economies of scale | 규모의 경제
+procurement | 조달
+distribution | 유통
+cannibalize | 잡아먹다
+offering | 제품
+downside | 단점
+obvious | 분명한
+profitable | 수익성 있는
+high-volume | 판매량이 많은
+populous | 인구가 많은
+segment | 부문
+niche | 틈새
+#구문
+higher ingredient costs **than those of** mainstream products || those = the ingredient costs.
+the restrictive ingredient lists and design criteria **that are typical of** such products **may make** green products **inferior to** mainstream products || 주격 관계대명사 + make + 목적어 + 형용사구.
+the higher costs and lower performance of some products attract only a small portion of the customer base, **leading to** lower economies of scale || 결과 분사구문.
+**Given** such downsides, companies **serving** mainstream consumers ~ face **what seems like** an obvious investment decision || given + 현재분사 후치 수식 + what절.
+They'd rather put money and time into ~ products **that serve** populous customer segments **than into** risky, less-profitable, low-volume products || would rather A than B.
+
+@37 | 사회적 로봇 개인 비서의 특징과 활용 (순서: B-A-C)
+#해석
+[주어진 글] 최근 사회적 로봇을 개인 가정 비서로 제공하는 여러 상업적 벤처가 출범했는데, 아마도 결국에는 기존의 스마트홈 비서와 경쟁하게 될 것이다.
+(B) 개인 로봇 비서는 물리적 조작이나 이동 능력이 없는 장치이다. 대신 그것은 뚜렷한 사회적 존재감을 가지고 있으며, 눈, 귀, 입처럼 사회적으로 상호 작용하는 능력을 암시하는 시각적 특징을 가지고 있다.
+(A) 그것들은 모터가 달려 있어서 방 안에서 사용자를 추적할 수 있으며, 환경 속 사람들을 인식하고 있다는 인상을 준다. 개인 로봇 비서는 스마트홈 비서의 서비스와 유사한 서비스를 제공하지만, 그것의 사회적 존재감은 사회적 로봇에게 고유한 기회를 제공한다.
+(C) 예를 들어, 음악을 재생하는 것 외에도, 사회적 개인 비서 로봇은 음악에 대한 자신의 몰입을 표현하여 사용자들이 로봇과 함께 음악을 듣고 있는 것처럼 느끼게 할 것이다. 이러한 로봇은 감시 장치로 사용되거나, 의사소통의 중개자 역할을 하거나, 더 풍부한 게임에 참여하거나, 이야기를 들려주거나, 격려나 동기를 제공하는 데 사용될 수 있다.
+#단어
+commercial | 상업적인
+venture | 벤처 (사업)
+launch | 출범시키다
+social robot | 사회적 로봇
+rival | 경쟁하다
+existing | 기존의
+manipulation | 조작
+locomotion | 이동
+capability | 능력
+distinct | 뚜렷한
+presence | 존재감
+suggestive of | ~을 암시하는
+motorized | 모터가 달린
+track | 추적하다
+impression | 인상
+engagement | 몰입
+surveillance | 감시
+intermediate | 중개자
+incentive | 동기, 유인
+#구문
+a number of commercial ventures have been launched **that offer** social robots as personal home assistants, **perhaps eventually to rival** existing smart-home assistants || 주어 수식 관계사절 분리 + 결과의 to부정사.
+Personal robotic assistants are devices **that have no** physical manipulation or locomotion capabilities || 주격 관계대명사.
+visual features **suggestive of** their ability **to interact** socially || 형용사구 후치 수식 + 형용사적 to부정사.
+They might be motorized and can track the user around the room, **giving the impression of being aware of** the people || 분사구문 + of + 동명사.
+**in addition to playing** music, a social personal assistant robot **would express** its engagement with the music **so that** users would feel like they are listening ~ || in addition to + 동명사 + so that.
+
+@38 | 재료의 구조와 특성의 관계에 대한 과학적 이해 (주어진 문장 위치: ④)
+#해석
+최초의 인류는 매우 제한된 수의 재료, 즉 돌, 나무, 점토, 가죽 등 자연적으로 발생하는 재료에만 접근할 수 있었다. ( ① ) 시간이 지나면서 그들은 자연 재료보다 우수한 특성을 가진 재료를 생산하는 기술을 발견했다. 이러한 새로운 재료에는 도자기와 다양한 금속이 포함되었다. ( ② ) 게다가 재료의 특성이 열처리와 다른 물질의 첨가에 의해 변경될 수 있다는 것이 발견되었다. ( ③ ) 이 시점에서 재료 활용은 전적으로 주어진, 다소 제한된 재료 세트로부터 그것의 특성에 근거하여 어떤 용도에 가장 적합한 것을 결정하는 것을 수반하는 선택 과정이었다. ( ④ ) [비교적 최근에 이르러서야 과학자들은 재료의 구조적 요소와 그것의 특성 사이의 관계를 이해하게 되었다.] 대략 지난 100년 동안 습득된 이 지식은 그들이 재료의 특성을 상당 부분 만들어 낼 수 있게 했다. ( ⑤ ) 따라서 금속, 플라스틱, 유리, 섬유를 포함하여 우리의 현대적이고 복잡한 사회의 요구를 충족시키는 다소 전문화된 특성을 가진 수만 가지의 서로 다른 재료가 발전해 왔다.
+#단어
+relatively | 비교적
+structural | 구조적인
+element | 요소
+property | 특성
+have access to | ~에 접근할 수 있다
+clay | 점토
+skin | 가죽
+superior to | ~보다 우수한
+pottery | 도자기
+alter | 변경하다
+heat treatment | 열처리
+substance | 물질
+utilization | 활용
+be suited for | ~에 적합하다
+application | 용도
+approximately | 대략
+empower | ~할 수 있게 하다
+fashion | 만들어 내다
+fiber | 섬유
+#구문
+**It was not until** relatively recent times **that** scientists came to understand ~ || It was not until ~ that …: ~에 이르러서야 비로소 …했다.
+a very limited number of materials, **those that occur naturally** || 동격 + those that.
+techniques for producing materials **that had properties superior to those of** the natural ones || 주격 관계대명사 + 형용사구 후치 수식 + those = properties.
+materials utilization was totally a selection process **that involved deciding** from a given, rather limited set of materials, **the one best suited** for an application || 관계사절 + involve + 동명사 + 목적어 후치(the one).
+This knowledge, **acquired over approximately the past 100 years**, has empowered them **to fashion** ~ the characteristics of materials || 과거분사구 삽입 + empower 목적어 to부정사.
+
+@39 | 개인적 이야기와 더 큰 서사가 결합된 소비자 공동체 (주어진 문장 위치: ⑤)
+#해석
+음식 선택을 결정하는 사회적 역학의 복잡성이 증가하면서 마케팅 담당자와 광고주의 일은 점점 더 어려워지고 있다. ( ① ) 과거에 대량 생산은 제품의 광범위한 유통뿐만 아니라 접근성과 적정 가격을 가능하게 했으며, 진보의 표시로 받아들여졌다. ( ② ) 오늘날 그것은 점점 개인적 선호를 반영한다고 여겨지는 점점 더 작은 부문들로의 소비자 파편화로 대체되고 있다. ( ③ ) 모든 사람은 자신이 다르고 특별하다고 느끼며 자신의 성향에 맞는 제품을 기대한다. ( ④ ) 실제로 이러한 이른바 개인적 선호는 결국 문화적 감성, 사회적 동일시, 정치적 감성, 그리고 식단과 건강에 대한 관심을 중심으로 굳어지는, 떠오르고 일시적이며 항상 변화하는, 거의 부족 같은 집단과 겹치게 된다. ( ⑤ ) [개인적 이야기는 더 큰 서사와 연결되어 새로운 정체성을 만들어 낸다.] 이러한 소비자 공동체는 국경을 넘어서며, 전 세계적이고 널리 공유되는 아이디어, 이미지, 관행의 저장소를 자양분으로 삼는다.
+#단어
+narrative | 서사
+generate | 만들어 내다
+identity | 정체성
+complexity | 복잡성
+dynamics | 역학
+marketer | 마케팅 담당자
+mass production | 대량 생산
+allow for | 가능하게 하다
+accessibility | 접근성
+affordability | 적정 가격
+distribution | 유통
+fragmentation | 파편화
+segment | 부문
+inclination | 성향
+supposedly | 이른바
+overlap with | ~와 겹치다
+temporary | 일시적인
+tribal | 부족 같은
+solidify | 굳어지다
+sensibility | 감성
+feed on | ~을 자양분으로 삼다
+repository | 저장소
+#구문
+The growing complexity of the social dynamics **determining** food choices **makes** the job of marketers and advertisers increasingly more difficult || 현재분사 후치 수식 + 단수 동사 + make + 목적어 + 형용사.
+mass production allowed for accessibility and affordability of products, **as well as** their wide distribution, **and was accepted as** a sign of progress || A as well as B + accept A as B 수동.
+the fragmentation of consumers among smaller and smaller segments **that are supposed to reflect** personal preferences || 주격 관계대명사 + be supposed to.
+Everybody feels different and special and expects products **serving** his or her inclinations || 현재분사 후치 수식.
+these supposedly individual preferences **end up overlapping with** emerging, temporary, always changing, almost tribal formations **solidifying** around ~ || end up -ing + 현재분사 후치 수식.
+These consumer communities go beyond national boundaries, **feeding on** global and widely shared repositories || 분사구문.
+
+@40 | 컴퓨터는 정보 처리에 능하지만 포괄적 판단을 방해한다 (요약문: competent – comprehensive)
+#해석
+컴퓨터는 상당한 정도로 정보를 획득하고, 보존하고, 추출하는 문제를 해결했다. 데이터는 사실상 무제한의 양으로 그리고 관리 가능한 형태로 저장될 수 있다. 컴퓨터는 책의 시대에는 얻을 수 없었던 범위의 데이터를 이용 가능하게 만든다. 그것은 데이터를 효과적으로 포장한다. 그것을 접근 가능하게 만들기 위해 더 이상 문체가 필요하지 않으며, 암기도 필요하지 않다. 맥락에서 분리된 단일 결정을 다룰 때, 컴퓨터는 불과 10년 전에도 상상할 수 없었던 도구를 제공한다. 그러나 그것은 또한 관점을 축소시킨다. 정보가 매우 접근하기 쉽고 의사소통이 즉각적이기 때문에, 그것의 중요성에 대한, 또는 심지어 무엇이 중요한지에 대한 정의에 대한 초점이 감소한다. 이러한 역학은 정책 입안자들이 문제를 예측하기보다는 문제가 발생하기를 기다리도록, 그리고 결정의 순간들을 역사적 연속체의 일부라기보다는 일련의 고립된 사건으로 여기도록 부추길 수 있다. 이런 일이 일어나면, 정보의 조작이 주요 정책 도구로서 성찰을 대체한다.
+[요약문] 컴퓨터가 탈맥락화된 방식으로 정보를 처리하는 데 분명히 (A) 유능하지만, 정책 결정 과정에서 볼 수 있듯이, 그것은 더 넓은 맥락과 관련된 (B) 포괄적인 판단을 내리는 것을 방해한다.
+#단어
+to a considerable extent | 상당한 정도로
+acquire | 획득하다
+preserve | 보존하다
+retrieve | 추출하다
+effectively | 사실상
+manageable | 관리 가능한
+unattainable | 얻을 수 없는
+package | 포장하다
+accessible | 접근 가능한
+memorization | 암기
+diminish | 축소시키다
+perspective | 관점
+instantaneous | 즉각적인
+diminution | 감소
+significance | 중요성
+policymaker | 정책 입안자
+anticipate | 예측하다
+isolated | 고립된
+continuum | 연속체
+manipulation | 조작
+reflection | 성찰
+competent | 유능한
+decontextualized | 탈맥락화된
+comprehensive | 포괄적인
+#구문
+The computer makes available a range of data **unattainable** in the age of books || make + 목적격 보어(available) + 목적어(도치) + 형용사 후치 수식.
+style is no longer needed **to make it accessible**, **nor is memorization** || 목적의 to부정사 + nor 도치.
+**In dealing with** a single decision **separated from** its context, the computer supplies tools **unimaginable** even a decade ago || in + 동명사 + 과거분사 후치 수식 + 형용사 후치 수식.
+there is a diminution of focus on its significance, or even on the definition of **what is significant** || what절.
+This dynamic may encourage policymakers **to wait** for an issue to arise **rather than anticipate** it, **and to regard** moments of decision **as** a series of isolated events **rather than** part of a historical continuum || encourage 목적어 to부정사 병렬 + regard A as B + rather than.
+
+@41-42 | 무관한 요인이 결과에 영향을 미치지 않게 하라! (42번 어휘: (e) different → similar)
+#해석
+비타민 C의 효과를 조사하는 연구에서 연구자들은 일반적으로 피험자를 두 집단으로 나눈다. 한 집단(실험 집단)은 비타민 C 보충제를 받고, 다른 집단(통제 집단)은 받지 않는다. 연구자들은 한 집단이 다른 집단보다 감기에 덜 걸리거나 더 짧게 걸리는지 판단하기 위해 두 집단을 관찰한다. 다음 논의는 이런 종류의 실험에 내재된 몇 가지 함정과 그것을 (a) 피하는 방법을 설명한다. 피험자를 두 집단으로 분류할 때, 연구자들은 각 사람이 실험 집단이나 통제 집단에 배정될 (b) 동등한 기회를 갖도록 보장해야 한다. 이것은 무작위화에 의해 달성된다. 즉 피험자들은 동전 던지기나 우연을 포함하는 다른 방법으로 같은 모집단에서 무작위로 선택된다. 무작위화는 결과가 피험자의 집단 분류에 영향을 미칠 수 있는 요인이 아니라 처치를 반영하도록 보장하는 데 도움이 된다. 중요하게도, 관찰된 감기의 발생률, 심각도, 또는 지속 기간의 차이가 어쨌든 발생했을 수도 있는 가능성을 (c) 배제하기 위해, 두 집단의 사람들은 비슷해야 하며 감기와 관련하여 같은 이력을 가져야 한다. 예를 들어 통제 집단이 보통 실험 집단보다 두 배 많은 감기에 걸린다면, 그 결과는 (d) 아무것도 증명하지 못한다. 영양소를 포함하는 실험에서는 두 집단의 식단도, 특히 연구되는 영양소와 관련하여 (e) 달라야(→ 비슷해야) 한다. 실험 집단에 있는 사람들이 평소 식단에서 비타민 C를 더 적게 섭취하고 있었다면, 보충제의 어떤 효과도 분명히 드러나지 않을 수 있다.
+#단어
+effectiveness | 효과
+subject | 피험자
+experimental group | 실험 집단
+supplement | 보충제
+control group | 통제 집단
+pitfall | 함정
+inherent in | ~에 내재된
+sort | 분류하다
+assign | 배정하다
+randomization | 무작위화
+population | 모집단
+flip a coin | 동전을 던지다
+treatment | 처치
+track record | 이력
+with respect to | ~와 관련하여
+rule out | 배제하다
+severity | 심각도
+duration | 지속 기간
+nutrient | 영양소
+apparent | 분명한
+irrelevant | 무관한
+#구문
+Researchers observe both groups **to determine whether** one group has fewer or shorter colds than the other || 목적의 to부정사 + whether.
+researchers must ensure **that** each person has an equal chance of **being assigned to either** the experimental group **or** the control group || ensure that + 수동형 동명사 + either A or B.
+Randomization helps to ensure that results reflect **the treatment and not factors that might influence** the grouping of subjects || A and not B + 주격 관계대명사.
+**to rule out** the possibility **that** observed differences in the rate, severity, or duration of colds **might have occurred anyway** || 목적의 to부정사 + 동격 that + might have p.p.
+**If** the control group **would normally catch twice as many colds as** the experimental group, then the findings prove nothing || 배수사 + as many ~ as.
+**If** those in the experimental group **were receiving** less vitamin C from their usual diet, then any effects of the supplement **may not be** apparent || 조건절.
+
+@43-45 | 요리 시험을 준비하는 Katie를 도운 룸메이트 Sally (43번 순서: D-B-C)
+#해석
+(A) Sally가 사진 수업을 마치고 집에 돌아왔을 때, 그녀는 Katie가 나무 도마 위에서 무언가를 썰며 돌아다니는 소리를 들을 수 있었다. 룸메이트가 무엇을 하고 있는지 궁금해서 (a) 그녀는 부엌으로 달려갔다. Sally는 Katie가 맛있어 보이는 무언가를 요리하는 것을 지켜보았다. 그러나 Katie는 다음 날 요리 시험 준비에 너무 집중하고 있어서 그녀를 알아차리지 못했다. 그녀는 그날 수업에서 교수님이 하신 말씀을 기억하려고 애쓰고 있었다.
+(D) 그 수업에서 Brown 교수님은 "식사 경험의 모든 단계를 고려하여 음식을 적절하게 제시해야 합니다. 여러분이 사진작가라고 상상해 보세요."라고 말씀하셨다. 교수님이 언급하신 것을 떠올리며 Katie는 혼잣말을 했다. "우리는 재료를 그림을 구성하는 색깔로 볼 필요가 있어." Sally는 Katie가 요리 시험 준비에 어려움을 겪고 있다는 것을 분명히 알 수 있었다. (e) 그녀의 기분을 나아지게 해 주려고 Sally는 친절하게 물었다. "내가 도와줄 수 있는 게 있을까?"
+(B) 룸메이트의 말에 놀란 Katie는 Sally에게 고개를 돌리고 한숨을 쉬었다. "모르겠어. 이건 정말 어려워." 파스타 소스를 저으며 Katie는 말을 이어 갔다. "Brown 교수님은 시각적인 면이 식사의 핵심적인 부분을 구성한다고 말씀하셨어. 내 레시피는 좋아 보이는데, 최종 요리의 느낌을 바꿀 방법이 전혀 생각나지 않아." 눈에 띄게 좌절한 (b) 그녀가 막 자신의 모든 노력을 버리고 다시 시작하려던 참에 Sally가 갑자기 그녀를 멈춰 세웠다.
+(C) "잠깐! 다시 시작할 필요 없어. 접시에 색깔만 더하면 돼." 궁금해진 Katie가 물었다. "(c) 내가 그걸 어떻게 할 수 있어?" Sally는 냉장고에서 채소가 든 용기를 꺼내며 대답했다. "(d) 네 소스와 어울리는 색깔 있는 파스타를 만드는 게 어때?" 미소를 지으며 그녀가 덧붙였다. "그렇게 어렵지 않아. 파스타를 초록색, 주황색, 심지어 보라색으로 만드는 데 필요한 건 밝은 색깔의 채소뿐이야." Katie는 이제 사진작가처럼 아름다운 색깔로 파스타를 만들 수 있다는 것을 알고 미소 지었다.
+[지칭] (a) Sally (b) Katie (c) Katie (d) Katie (e) Katie → (a)만 Sally
+#단어
+chop | 썰다
+cutting board | 도마
+roommate | 룸메이트
+present | 제시하다
+properly | 적절하게
+dining | 식사
+recall | 떠올리다
+mention | 언급하다
+ingredient | 재료
+have a hard time -ing | ~하는 데 어려움을 겪다
+sigh | 한숨 쉬다
+stir | 젓다
+visual | 시각적인
+make up | 구성하다
+alter | 바꾸다
+visibly | 눈에 띄게
+frustrated | 좌절한
+start over | 다시 시작하다
+container | 용기
+go with | ~와 어울리다
+#구문
+she could hear Katie **moving** around, **chopping** things on a wooden cutting board || 지각동사 + 목적어 + 현재분사 + 분사구문.
+**Wondering what** her roommate was doing, she ran to the kitchen || 분사구문 + 간접의문문.
+Katie didn't notice her **because she was too focused on preparing** for her cooking test || too focused on + 동명사.
+**Recalling what the professor had mentioned**, Katie said to herself || 분사구문 + what절(과거완료).
+**Trying to make her feel better**, Sally kindly asked, "Is there anything I can do to help?" || 분사구문 + 사역동사 + 목적격 관계대명사 생략.
+**Visibly frustrated**, she **was just about to throw away** all of her hard work and start again, **when** Sally suddenly stopped her || 과거분사 분사구문 + be about to ~ when ….
+**all you need are** brightly colored vegetables **to make** your pasta green, orange, or even purple || 목적격 관계대명사 생략 + make + 목적어 + 형용사.
