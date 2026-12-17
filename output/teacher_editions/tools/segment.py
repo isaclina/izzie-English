@@ -67,7 +67,7 @@ def lines_from_ocr(pdf, n):
 START = re.compile(r'^(\d{2})\s*[.,](\s|$)')
 SET = re.compile(r'^\[\s*(41|43)\s*[～~∼\-–]\s*(42|45)\s*\]')
 GRP = re.compile(r'^\[\s*(\d{2})\s*[～~∼\-–]\s*(\d{2})\s*\]')
-HDR = re.compile(r'(문제지|교시|홀수형|짝수형|영어\s*영역|^\d{1,2}$|^[A-Z]$|^\d+\s*\d+$|저작권|한국교육과정평가원|이 문제지에|확인 사항|답안지)')
+HDR = re.compile(r'(문제지|^고\s*3$|교시|홀수형|짝수형|영어\s*영역|^\d{1,2}$|^[A-Z]$|^\d+\s*\d+$|저작권|한국교육과정평가원|이 문제지에|확인 사항|답안지)')
 
 def segment(n):
     pdf = find_pdf(n)
