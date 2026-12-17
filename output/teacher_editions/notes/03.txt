@@ -1,0 +1,669 @@
+@18 | 조류 관찰 클럽 가입 방법 문의
+#해석
+관계자분께,
+제 이름은 Michael Brown입니다. 저는 어린 시절부터 조류 관찰자였습니다. 저는 항상 마당에서 새를 관찰하고 모습과 소리로 새를 식별하는 것을 즐겨 왔습니다. 어제 저는 우연히 귀하의 클럽에 관한 기사를 읽었습니다. 저는 새를 관찰하러 매년 여행을 떠나는 열정적인 조류 관찰자들의 공동체에 대해 알게 되어 놀랍고 신이 났습니다. 저는 귀하의 클럽에 꼭 가입하고 싶지만, 귀하의 웹사이트는 공사 중인 것 같습니다. 저는 이 연락처 이메일 주소 외에는 어떤 정보도 찾을 수 없었습니다. 클럽에 가입하는 방법을 알고 싶습니다. 답장을 기다리겠습니다.
+Michael Brown 드림
+#단어
+To whom it may concern | 관계자분께
+bird-watcher | 조류 관찰자
+identify | 식별하다
+by sight and sound | 모습과 소리로
+happen to | 우연히 ~하다
+article | 기사
+passionate | 열정적인
+annually | 매년
+go birding | 새를 관찰하러 가다
+appear to | ~인 것 같다
+under construction | 공사 중인
+except for | ~을 제외하고
+sign up for | ~에 가입하다
+#구문
+I **have been** a bird-watcher **since** childhood. || 현재완료 계속 + since(~ 이래로).
+I was surprised and excited **to find out** about a community of passionate bird-watchers **who travel annually to go birding**. || 감정의 원인 to부정사 + 주격 관계대명사절 + 목적의 to부정사.
+your website **appears to be** under construction || appear to부정사: ~인 것 같다.
+I would like to know **how to sign up** for the club. || 의문사 + to부정사(명사구).
+
+@19 | 기록 경신 실패 후 동료의 격려로 자신감을 되찾은 Jamie (좌절 → 고무)
+#해석
+달리기 경주의 마지막 걸음에 온 힘을 쏟으며 Jamie는 결승선을 통과했다. 실망스럽게도 그녀는 또다시 개인 최고 기록을 깨지 못했다. Jamie는 마침내 기록을 깨기 위해 몇 달 동안 자신을 몰아붙였지만, 모두 헛수고였다. 그녀가 자신의 실패에 대해 어떻게 느끼는지 알아차린 그녀의 팀 동료 Ken이 다가와 말했다. "Jamie, 오늘 개인 최고 기록을 세우진 못했지만 네 경기력은 극적으로 향상되었어. 네 달리기 실력이 정말 많이 늘었어! 다음 경주에서는 분명 개인 최고 기록을 깰 거야!" 그의 말을 듣고 나서 그녀는 자신에 대해 자신감을 느꼈다. 이제 목표를 향해 계속 노력할 동기를 얻은 Jamie는 미소를 지으며 대답했다. "네 말이 맞아! 다음 경주에서는 꼭 내 최고 기록을 깰 거야!"
+#단어
+put energy into | ~에 힘을 쏟다
+finish line | 결승선
+to one's disappointment | 실망스럽게도
+personal best | 개인 최고 기록
+push oneself | 자신을 몰아붙이다
+for nothing | 헛되이
+recognize | 알아차리다
+approach | 다가가다
+dramatically | 극적으로
+progress | 향상되다, 진보하다
+motivated | 동기를 얻은
+frustrated | 좌절한
+encouraged | 고무된, 용기를 얻은
+#구문
+**Putting all of her energy into** her last steps of the running race, Jamie crossed the finish line. || 동시 동작의 분사구문.
+**To her disappointment**, she **had failed to beat** her personal best time || to one's + 감정명사: ~하게도. 과거완료 + fail to부정사.
+**Recognizing how she felt** about her failure, Ken, her teammate, approached her || 분사구문 + 간접의문문. Ken과 her teammate는 동격.
+Jamie, **now motivated to keep pushing** for her goal, replied with a smile. || 과거분사구 삽입(= who was now motivated ~). keep -ing.
+
+@20 | 더 나은 선택을 위해 성공 가능성을 확률적으로 분석해야 한다
+#해석
+인생 여정의 모든 단계에서 우리는 먼 곳으로 이어지는 수많은 다른 길이 있는 분기점을 마주친다. 각각의 선택은 어떤 길이 우리를 목적지에 데려다줄지에 관한 불확실성을 수반한다. 선택을 하기 위해 직관을 믿는 것은 흔히 결국 우리가 차선의 선택을 하는 것으로 끝난다. 불확실성을 숫자로 바꾸는 것은 길을 분석하고 목적지로 가는 지름길을 찾는 강력한 방법임이 입증되었다. 확률이라는 수학 이론은 위험을 제거하지는 못했지만, 우리가 그 위험을 더 효과적으로 관리할 수 있게 해 준다. 그 전략은 미래가 지닌 모든 가능한 시나리오를 분석한 다음, 그중 어떤 비율이 성공이나 실패로 이어지는지를 보는 것이다. 이것은 어떤 길을 택할지에 관한 결정의 근거로 삼을 훨씬 더 나은 미래의 지도를 제공한다.
+#단어
+encounter | 마주치다
+junction | 분기점
+pathway | 길
+uncertainty | 불확실성
+destination | 목적지
+intuition | 직관
+end up with | 결국 ~하게 되다
+suboptimal | 차선의
+potent | 강력한
+shortcut | 지름길
+probability | 확률
+eliminate | 제거하다
+proportion | 비율
+base A on B | A의 근거를 B에 두다
+#구문
+junctions with many different pathways **leading into** the distance || 현재분사구가 pathways 수식.
+**Trusting** our intuition to make the choice often **ends up with us making** a suboptimal choice. || 동명사 주어 + 단수 동사. with 뒤 us는 동명사 making의 의미상 주어.
+**Turning** the uncertainty into numbers **has proved** a potent way of analyzing ~ || 동명사 주어 + prove(~임이 입증되다).
+The strategy is **to analyze** all the possible scenarios **that the future holds** and then **to see what proportion of them lead** to success or failure. || 보어로 쓰인 to부정사 병렬. 간접의문문.
+a much better map of the future **on which to base** your decisions about **which path to choose** || 전치사 + 관계대명사 + to부정사(= on which you can base ~). 의문사 + 명사 + to부정사.
+
+@21 | 자기 성찰의 수단으로서의 일기 쓰기 (밑줄: use writing as a means of reflecting on oneself)
+#해석
+18세기와 19세기에 성숙기를 맞이하면서, 개인 일기는 근대적 주체성 구성의 중심이 되었는데, 그 핵심에는 세계와 자아를 이해하는 데 이성과 비판을 적용하는 것이 있으며, 이는 새로운 종류의 지식의 창출을 가능하게 했다. 일기는 계몽되고 자유로운 주체가 구성될 수 있는 핵심 매체였다. 그것은 사람이 자신의 행방, 감정, 생각에 대해 매일 쓸 수 있는 공간을 제공했다. 시간이 흐르고 다시 읽으면서, 이질적인 기록, 사건, 우연한 일들이 자아에 관한 통찰과 이야기로 만들어질 수 있었고, 주체성의 형성을 가능하게 했다. "말로 만들어지고 탐구되는 [것으로서의] 자아"라는 생각이 나타나는 것은 바로 그러한 맥락에서이다. 일기는 개인적이고 사적이었다. 사람은 자기 자신을 위해 썼다. 혹은 하버마스의 표현으로는, 자기 자신에게 자신을 공개했다. 사적인 영역에서 자아를 공개함으로써, 자아는 또한 자기 검토와 자기 비판의 대상이 되었다.
+#단어
+come of age | 성숙기에 이르다
+centerpiece | 중심, 핵심
+construction | 구성
+subjectivity | 주체성
+application | 적용
+reason | 이성
+critique | 비판
+enlightened | 계몽된
+whereabouts | 행방, 소재
+disparate | 이질적인
+entry | (일기의) 기록, 항목
+happenstance | 우연한 일
+render A into B | A를 B로 만들다
+allow for | ~을 가능하게 하다
+formulation | 표현, 공식화
+sphere | 영역
+self-inspection | 자기 검토
+#구문
+**Coming of age** in the 18th and 19th centuries, the personal diary became a centerpiece ~ || 분사구문(때·이유).
+a modern subjectivity, **at the heart of which is** the application of reason ~, **which allowed** the creation of a new kind of knowledge || 전치사구(at the heart of which)가 앞으로 나오며 주어-동사 도치. 이어서 계속적 용법 which.
+central media **through which** enlightened and free subjects **could be constructed** || 전치사 + 관계대명사 + 조동사 수동태.
+**It is in that context that** the idea of "the self ~" emerges. || It is ~ that 강조 구문(부사구 강조).
+**By making** the self public in a private sphere, the self also became an object for self-inspection ~ || by + 동명사. make + 목적어 + 형용사.
+
+@22 | 도시에서 효율적인 배송 수단으로서의 자전거
+#해석
+도시 배송 차량은 도시 유통의 밀집도에 더 잘 맞도록 조정될 수 있는데, 이는 흔히 자전거를 포함하여 밴과 같은 더 작은 차량을 수반한다. 후자(자전거)는 특히 인구 밀도가 높고 혼잡한 지역에서 선호되는 '최종 구간' 차량이 될 잠재력을 가지고 있다. 네덜란드처럼 자전거 이용률이 높은 지역에서는 배송용 자전거가 개인 화물(예: 식료품)을 운반하는 데에도 사용된다. 낮은 구입 및 유지 비용 때문에, 화물 자전거는 인도네시아의 베짝(세 바퀴 자전거)처럼 선진국과 개발도상국 모두에서 많은 잠재력을 지닌다. 전기 보조 배송용 세발자전거를 이용하는 서비스는 프랑스에서 성공적으로 시행되었고, 소포 배송과 출장 음식 배달처럼 다양한 서비스를 위해 유럽 전역에서 점차 채택되고 있다. 자전거를 화물 차량으로 이용하는 것은 도심이나 상업 지구 같은 도시의 특정 지역에 자동차 접근을 제한하는 정책, 또는 자전거 전용 도로의 확장과 결합될 때 특히 장려된다.
+#단어
+urban | 도시의
+adapt | 조정하다, 적응시키다
+density | 밀집도, 밀도
+distribution | 유통, 배송
+last-mile | 최종 구간의
+congested | 혼잡한
+cargo | 화물
+acquisition | 구입, 획득
+maintenance | 유지
+convey | 전달하다, 지니다
+alike | 똑같이, 모두
+implement | 시행하다
+adopt | 채택하다
+parcel | 소포
+catering | 출장 음식 제공
+restrict | 제한하다
+dedicated bike lane | 자전거 전용 도로
+#구문
+the density of urban distribution, **which often involves** smaller vehicles such as vans, including bicycles || 계속적 용법 which.
+**The latter** have the potential **to become** a preferred 'last-mile' vehicle || the latter: 후자(= bicycles). potential을 수식하는 to부정사.
+Services **using** electrically assisted delivery tricycles **have been** successfully **implemented** ~ and **are** gradually **being adopted** || 현재분사구 주어 수식. 현재완료 수동과 진행 수동의 병렬.
+services **as varied as** parcel and catering deliveries || as ~ as: ~만큼 다양한.
+**Using bicycles as cargo vehicles is** particularly encouraged **when combined with** policies **that restrict** ~ || 동명사 주어. 접속사 + 과거분사(when (it is) combined).
+
+@23 | 자유로운 선택을 보장하는 정보 공개의 이점
+#해석
+보다 공격적인 형태의 규제와 대조적으로, 정보 공개의 중요한 이점은 그것의 유연성과 자유 시장의 작동에 대한 존중이다. 규제 명령은 무딘 칼이다. 그것은 다양성을 무시하는 경향이 있고 의도하지 않은 심각한 역효과를 낼 수 있다. 예를 들어, 가전제품에 대한 에너지 효율 요건은 성능이 떨어지거나 소비자가 원하지 않는 특성을 지닌 제품을 만들어 낼 수 있다. 대조적으로 정보 제공은 선택의 자유를 존중한다. 자동차 제조업체가 자동차의 안전 특성을 측정하고 공개하도록 요구받는다면, 잠재적 자동차 구매자는 안전 문제를 가격이나 스타일과 같은 다른 속성과 맞바꾸어 따져 볼 수 있다. 식당 손님들이 식사의 칼로리 정보를 받는다면, 체중을 줄이고 싶은 사람들은 그 정보를 이용할 수 있고, 칼로리에 관심이 없는 사람들은 영향을 받지 않은 채로 둔다. 정보 공개는 개인적 의사 결정의 자율성(그리고 질)을 방해하지 않으며, 심지어 촉진할 것이다.
+#단어
+disclosure | (정보) 공개
+as opposed to | ~와 대조적으로
+aggressive | 공격적인
+regulation | 규제
+flexibility | 유연성
+mandate | 명령
+blunt | 무딘
+neglect | 무시하다
+adverse effect | 역효과, 부작용
+appliance | 가전제품
+provision | 제공
+publicize | 공개하다
+trade A against B | A와 B를 맞바꾸어 따지다
+attribute | 속성
+unconcerned | 관심이 없는
+interfere with | ~을 방해하다
+autonomy | 자율성
+#구문
+An important advantage of disclosure, **as opposed to** more aggressive forms of regulation, **is** its flexibility and respect ~ || 삽입구. 주어(advantage)에 맞춘 단수 동사.
+goods **that work less well or that have characteristics that consumers do not want** || 관계사절 병렬 + 관계사절 속 목적격 관계대명사.
+**If** automobile manufacturers **are required to measure and publicize** ~ || be required to: ~하도록 요구받다.
+those who want to lose weight can make use of the information, **leaving those who are unconcerned about calories unaffected** || 결과의 분사구문. leave + 목적어 + 형용사(과거분사): ~을 …한 상태로 두다.
+Disclosure **does not interfere with, and should even promote,** the autonomy || 두 동사(구)가 목적어 the autonomy를 공유.
+
+@24 | 분리되고 독립적인 뇌 세포의 시지각
+#해석
+뇌의 시각 체계의 서로 다른 부분은 '알아야 할 필요가 있는 것만 아는' 원칙에 따라 정보를 얻는다. 손 근육이 물체를 향해 뻗도록 돕는 세포들은 물체의 크기와 위치를 알아야 하지만, 색깔에 대해서는 알 필요가 없다. 그것들은 모양에 대해 약간 알아야 하지만 아주 자세히 알 필요는 없다. 사람들의 얼굴을 인식하도록 돕는 세포들은 모양의 세부 사항에 극도로 민감해야 하지만, 위치에는 덜 주의를 기울여도 된다. 물체를 보는 사람은 누구나 그것에 관한 모든 것, 즉 모양, 색깔, 위치, 움직임을 본다고 가정하는 것은 자연스럽다. 그러나 뇌의 한 부분은 그것의 모양을 보고, 다른 부분은 색깔을 보고, 또 다른 부분은 위치를 감지하며, 또 다른 부분은 움직임을 인지한다. 결과적으로 국소적인 뇌 손상 이후에는 물체의 특정 측면은 보면서 다른 측면은 보지 못하는 것이 가능하다. 수 세기 전에 사람들은 어떻게 누군가가 물체가 무슨 색인지 보지 않고 그 물체를 볼 수 있는지 상상하기 어려웠다. 오늘날에도 여러분은 물체가 어디에 있는지 보지 못한 채 그것을 보거나, 그것이 움직이고 있는지 보지 못한 채 그것을 보는 사람들에 대해 알게 되면 놀랄지도 모른다.
+#단어
+visual system | 시각 체계
+on a need-to-know basis | 알 필요가 있는 것만 아는 원칙으로
+reach out to | ~을 향해 뻗다
+location | 위치
+in great detail | 아주 자세히
+recognize | 인식하다
+sensitive to | ~에 민감한
+assume | 가정하다
+detect | 감지하다
+perceive | 인지하다
+consequently | 결과적으로
+localized | 국소적인
+aspect | 측면
+#구문
+Cells **that help your hand muscles reach out** to an object **need to know** ~ || 주격 관계대명사절 + help + 목적어 + 동사원형. 주어 Cells → 동사 need.
+**It is natural to assume that anyone who sees** an object **sees** everything about it || 가주어-진주어 to부정사. that절 주어 anyone(+관계사절) → 단수 동사 sees.
+**one** part of your brain sees its shape, **another** sees color, **another** detects location, and **another** perceives movement || one ~, another ~: 여럿을 하나씩 열거.
+people **found it difficult to imagine how** someone could see an object **without seeing what color it is** || 가목적어 it-진목적어 to부정사. 간접의문문 두 개.
+
+@25 | 2020년 미국인의 연령대별 선호 거주지 유형 (도표)
+#해석
+위 그래프는 2020년 조사에 근거하여 연령대별 미국인이 선호하는 거주지 유형의 비율을 보여 준다. ① 세 연령대 각각에서 소도시/시골 지역이 가장 선호되는 거주지 유형이었다. ② 18~34세 집단에서 대도시/소도시를 선호한 사람들의 비율은 대도시/소도시의 교외를 선호한 사람들의 비율보다 높았다. ③ 35~54세 집단에서 대도시/소도시의 교외를 선호한 사람들의 비율은 대도시/소도시를 선호한 사람들의 비율을 넘어섰다. ④ 55세 이상 집단에서 세 가지 선호 거주지 유형 중 대도시/소도시를 선택한 사람들의 비율이 가장 낮았다. ⑤ 세 가지 선호 거주지 유형의 각 비율은 세 연령대 모두에서 20%보다 높았다.
+#단어
+preferred | 선호되는
+age group | 연령대
+based on | ~에 근거하여
+survey | 조사
+rural | 시골의
+suburb | 교외
+exceed | 넘어서다
+#구문
+the percentage of those **who preferred** Big/Small City was higher **than that of those who preferred** Suburb ~ || those who ~: ~한 사람들. that = the percentage.
+**Each** percentage of the three preferred types of place to live **was** higher than 20% || each + 단수명사 → 단수 동사.
+
+@26 | 사회학자 Niklas Luhmann의 생애
+#해석
+20세기의 저명한 사회학자인 Niklas Luhmann은 1927년 독일 Lüneburg에서 태어났다. 제2차 세계 대전 이후 그는 1949년까지 Freiburg 대학교에서 법학을 공부했다. 경력 초기에 그는 Lower Saxony 주 정부에서 일했는데, 그곳에서 그는 교육 개혁을 담당했다. 1960~1961년에 Luhmann은 Harvard 대학교에서 사회학을 공부할 기회를 가졌는데, 그곳에서 가장 유명한 사회 체계 이론가 중 한 명인 Talcott Parsons의 영향을 받았다. 이후 Luhmann은 자신만의 사회 체계 이론을 발전시켰다. 1968년 그는 Bielefeld 대학교의 사회학 교수가 되었다. 그는 대중 매체와 법을 포함한 다양한 주제를 연구했다. 그의 책들은 번역하기 어렵다고 알려져 있지만, 실제로 다른 언어로 널리 번역되었다.
+#단어
+renowned | 저명한
+sociologist | 사회학자
+law | 법학, 법
+be in charge of | ~을 담당하다
+reform | 개혁
+be influenced by | ~의 영향을 받다
+theorist | 이론가
+develop | 발전시키다
+a variety of | 다양한
+translate | 번역하다
+#구문
+Early in his career, he worked for the State of Lower Saxony, **where he was in charge of** educational reform. || 계속적 용법의 관계부사 where.
+Talcott Parsons, **one of the most famous social system theorists** || 동격 명사구.
+**Although his books are known to be difficult to translate**, they have in fact been widely translated || be known to: ~라고 알려져 있다. difficult to translate: 번역하기 어려운(to부정사의 부사적 용법). → ⑤ 불일치.
+
+@27 | Natural Jade 리조트 보수 공사 안내
+#해석
+보수 공사 안내
+Natural Jade 리조트는 손님들께 더 나은 서비스를 제공하기 위해 지속적으로 시설을 개선하고 있습니다. 따라서 아래 일정에 따라 리조트의 일부 구역을 보수할 예정입니다.
+보수 기간: 2022년 11월 21일 ~ 12월 18일 / 보수 공사는 매일 오전 9시부터 오후 5시까지 진행됩니다.
+폐쇄 구역: 체육관과 실내 수영장
+추가 정보: 모든 야외 레저 활동은 평소와 같이 이용 가능합니다. / 손님들은 식당의 모든 식사에 대해 15% 할인을 받습니다. / 손님들은 테니스장을 무료로 이용하실 수 있습니다.
+소음과 기타 불편을 최소화하기 위해 가능한 모든 조치를 취하겠습니다. 양해해 주셔서 진심으로 감사드립니다.
+#단어
+renovation | 보수, 개조
+notice | 안내, 공지
+continually | 지속적으로
+facility | 시설
+serve | (손님을) 응대하다
+renovate | 보수하다
+according to | ~에 따라
+take place | 진행되다
+as usual | 평소와 같이
+for free | 무료로
+take measures | 조치를 취하다
+minimize | 최소화하다
+inconvenience | 불편
+#구문
+we are continually improving our facilities **to better serve** our guests || 목적의 to부정사(to와 동사 사이에 부사가 들어간 분리부정사).
+Renovations will take place **every day** from 9:00 a.m. to 5:00 p.m. || 매일 진행 → ② '주말에만' 불일치.
+**Areas to be Closed** || 수동형 to부정사가 명사 수식(폐쇄될 구역).
+
+@28 | 2022 Valestown 재활용 포스터 공모전 안내
+#해석
+2022 Valestown 재활용 포스터 공모전
+올해 Valestown 재활용 포스터 공모전에 참가하여 여러분의 예술적 재능을 뽐내세요!
+지침: 참가는 Valestown의 고등학생만 가능합니다. / 참가자는 '미래를 위한 재활용'이라는 주제를 사용해야 합니다.
+제출 형식: 파일 유형 — PDF만 가능 / 최대 파일 크기 — 40MB
+심사 기준: 주제 활용 / 창의성 / 예술적 기량
+세부 사항: 출품은 1인당 포스터 1편으로 제한됩니다. / 출품작은 12월 19일 오후 6시까지 웹사이트에 업로드해야 합니다. / 수상자는 12월 28일 웹사이트에 발표됩니다.
+자세한 정보는 www.vtco.org를 방문하세요.
+#단어
+recycle | 재활용하다
+show off | 뽐내다, 자랑하다
+artistic | 예술적인
+participation | 참가
+theme | 주제
+submission | 제출(물)
+format | 형식
+maximum | 최대의
+judging criteria | 심사 기준
+creativity | 창의성
+be limited to | ~로 제한되다
+announce | 발표하다
+#구문
+Join this year's ~ Contest **and** show off your artistic talent! || 명령문 두 개의 병렬.
+Participation is **only for** high school students in Valestown. || 고등학생만 → ① 불일치.
+Submissions **should be uploaded** to the website **by** 6 p.m., December 19. || 조동사 수동태. by: ~까지(완료 기한).
+
+@29 | 변화와 자기표현의 수단으로서의 패션 (어법: ② them → themselves)
+#해석
+유행은 끊임없이 개인이 자신을 새롭게 연출할 새로운 기회를 제시하며, 변화의 계기를 나타낸다. 유행이 궁극적으로 어떻게 개인에게 힘과 자유를 줄 수 있는지를 이해하기 위해서는, 먼저 변화의 토대로서 패션의 중요성을 논해야 한다. 패션이 왜 그렇게 매력적인지에 관해 나의 정보 제공자들이 제시한 가장 흔한 설명은 패션이 일종의 연극 의상을 구성한다는 것이다. 옷은 사람들이 세상에 자기 자신을 내보이는 방식의 일부이며, 패션은 사회에서 일어나고 있는 일과 패션 자체의 역사와 관련하여 그들을 현재에 위치시킨다. 표현의 한 형태로서 패션은 수많은 모호성을 내포하고 있어, 개인이 특정 의복과 관련된 의미를 재창조할 수 있게 해 준다. 패션은 가장 간단하고 저렴한 자기표현 방법 중 하나이다. 옷은 저렴하게 구매될 수 있으면서도, 비록 이 중 어느 것도 사실이 아니더라도 부, 지적 능력, 여유, 또는 환경 의식이라는 관념을 쉽게 전달하게 해 준다. 패션은 또한 다양한 방식으로 행위 주체성을 강화하여 행동을 위한 공간을 열어 줄 수 있다.
+[어법 포인트] ② them → themselves (present의 주어 people과 목적어가 같은 대상이므로 재귀대명사)
+#단어
+restage | 새롭게 연출하다
+represent | 나타내다
+occasion | 계기, 기회
+ultimately | 궁극적으로
+informant | 정보 제공자
+as to | ~에 관해
+appealing | 매력적인
+constitute | 구성하다
+theatrical | 연극의
+costumery | 의상
+relative to | ~와 관련하여
+a host of | 수많은
+ambiguity | 모호성
+convey | 전달하다
+notion | 관념, 개념
+stature | 능력, 위상
+agency | 행위 주체성
+#구문
+new opportunities **for individuals to restage themselves**, **representing** occasions for change || 의미상 주어 for ~ + to부정사. 부연의 분사구문.
+The most common explanation **offered by my informants as to why** fashion is so appealing **is that** ~ || 과거분사구 + as to + 간접의문문이 주어를 수식, 동사 is, 보어 that절.
+Clothes are part of **how people present themselves** to the world || 주어 people = 목적어 → 재귀대명사.
+fashion contains a host of ambiguities, **enabling** individuals **to recreate** the meanings **associated with** specific pieces of clothing || 분사구문 + enable 목적어 to부정사 + 과거분사 후치 수식.
+clothes can be inexpensively purchased **while making it easy to convey** notions of wealth ~, **even if none of these is true** || 가목적어 it-진목적어 to부정사. none of + 복수명사 + 단수 동사(is).
+
+@30 | 사이버 공간에 대한 과대광고와 인간 중심 컴퓨팅 (어휘: ⑤ maintain → delay)
+#해석
+우리는 가는 곳마다 전능한 '사이버 공간'에 대해 듣는다! 과대광고는 우리가 지루한 삶을 떠나 고글과 보디슈트를 착용하고 어떤 금속성의 3차원 멀티미디어 별세계로 들어갈 것이라고 약속한다. 산업 혁명이 그 위대한 혁신인 모터와 함께 도래했을 때, 우리는 어떤 ① 멀리 떨어진 모터 공간으로 가기 위해 우리의 세계를 떠나지 않았다! 오히려 우리는 자동차, 냉장고, 드릴 프레스, 연필깎이로서 모터를 우리 삶 속으로 가져왔다. 이 ② 흡수는 너무나 완전해서 우리는 이 모든 도구를 그것의 '모터성'이 아니라 그것의 용도를 밝히는 이름으로 부른다. 이러한 혁신은 바로 그것이 우리의 일상생활에 들어와 깊이 ③ 영향을 미쳤기 때문에 주요한 사회 경제적 운동으로 이어졌다. 사람들은 수천 년 동안 근본적으로 변하지 않았다. 기술은 끊임없이 변한다. 그것(기술)이 우리에게 ④ 적응해야 하는 쪽이다. 그것이 바로 인간 중심 컴퓨팅하에서 정보 기술과 그 기기들에 일어날 일이다. 컴퓨터가 우리를 마법 같은 새로운 세상으로 데려갈 것이라고 더 오래 믿을수록, 우리는 컴퓨터와 우리 삶의 자연스러운 융합, 즉 사회 경제적 혁명이라고 불리기를 열망하는 모든 주요 운동의 특징을 더 오래 ⑤ 유지할(→ 지연시킬) 것이다.
+#단어
+almighty | 전능한
+hype | 과대광고
+otherworld | 별세계, 내세
+innovation | 혁신
+remote | 멀리 떨어진
+on the contrary | 오히려, 그와는 반대로
+absorption | 흡수
+refer to A with B | A를 B로 부르다
+declare | 밝히다, 선언하다
+socioeconomic | 사회 경제적인
+precisely | 바로, 정확히
+profoundly | 깊이
+fundamentally | 근본적으로
+human-centric | 인간 중심의
+fusion | 융합
+hallmark | 특징
+aspire to | ~하기를 열망하다
+#구문
+This absorption has been **so complete that** we refer to all these tools **with names that declare** their usage, **not** their "motorness." || so ~ that: 너무 ~해서 …하다. 주격 관계대명사절.
+These innovations led to a major socioeconomic movement **precisely because** they entered and affected profoundly our everyday lives. || precisely because: 바로 ~이기 때문에.
+**It's the one that must adapt** to us. || It(= Technology) is the one that ~: 그것이 ~해야 하는 쪽이다.
+**That's exactly what will happen** with information technology || 관계대명사 what절이 보어.
+**The longer** we continue to believe ~, **the longer** we will delay their natural fusion with our lives, **the hallmark of every major movement that aspires to be called** ~ || the 비교급 ~, the 비교급 …. 동격 명사구 + 수동 to부정사.
+
+@31 | 많이 읽히지만 존경받지 못하는 스포츠 저널리즘의 역설 (빈칸: admired)
+#해석
+스포츠 저널리즘의 직업적 지위에 관해서는, 특히 인쇄 매체에서, 매우 역설적인 무언가가 있다. 기자들은 묘사와 논평이라는 일상적인 책무를 이행하면서 그들이 쓴 스포츠 경기 기사는 스포츠 팬들에게 열심히 참고되고, 여러 형태의 스포츠를 취재하는 더 넓은 저널리즘적 역할에서 스포츠 기자들은 모든 동시대 작가 중 가장 눈에 띄는 사람들에 속한다. 엘리트 계층인 '유명 인사' 스포츠 기자들의 생각은 주요 신문사들이 많이 찾으며, 그들의 수익성 좋은 계약은 저널리즘의 다른 '분야' 동료들의 부러움을 산다. 그러나 스포츠 기자들은 그들의 독자층 규모나 급여 규모에 상응하는 지위를 자신의 직업 내에서 갖지 못하는데, 스포츠는 '뉴스 미디어의 장난감 부서'라는 (이제는 상투적 문구의 지위에 이른) 옛말이 스포츠 기자들이 하는 일의 가치를 일축하는 말로 여전히 손쉽게 쓰이고 있다. 스포츠 저널리즘을 진지하게 받아들이기를 꺼리는 이러한 태도는 스포츠 신문 기자들이 많이 읽히지만 거의 [존경받지] 못한다는 역설적인 결과를 낳는다.
+#단어
+paradoxical | 역설적인
+status | 지위
+medium | 매체
+discharge | 이행하다
+commentary | 논평
+account | 기사, 설명
+consult | 참고하다
+contemporary | 동시대의
+rumination | 생각, 숙고
+celebrity | 유명 인사
+sought after | 많이 찾는, 수요가 많은
+lucrative | 돈을 많이 버는
+envy | 부러움(의 대상)
+standing | 지위, 위상
+correspond to | ~에 상응하다
+cliché | 상투적 문구
+to hand | 손쉽게 쓸 수 있는
+dismissal | 일축, 무시
+reluctance | 꺼림
+#구문
+**In discharging** their usual responsibilities ~, reporters' accounts of sports events **are eagerly consulted** by sports fans || in + 동명사: ~하는 데 있어서. 수동태.
+sports journalists are **among the most visible of** all contemporary writers || be among + 최상급: 가장 ~한 것들 중 하나이다.
+**their lucrative contracts being** the envy of colleagues || 독립분사구문(의미상 주어 their lucrative contracts).
+a standing in their profession **that corresponds to** the size of their readerships || 주격 관계대명사절.
+**with the old saying ~ still readily to hand** as a dismissal of the worth of **what sports journalists do** || with + 명사 + 형용사구(부대상황). what 관계대명사절.
+the paradoxical outcome **that** sports newspaper writers are much read but little admired || 동격의 that.
+
+@32 | 도시가 언어와 취향의 변화를 이끄는 이유: 타인과의 최대 접촉 (빈칸: offer the greatest exposure to other people)
+#해석
+사람들은 항상 다른 사람들 곁에 있으면서 그들로부터 배우기를 원해 왔다. 도시는 오랫동안 사회적 가능성의 발전기이자 예술, 음악, 패션의 주물 공장이었다. 속어, 또는 여러분이 원한다면 '어휘적 혁신'은 항상 도시에서 시작되었는데, 그것은 서로에게 그토록 자주 노출되는 모든 다양한 사람들의 결과물이다. 그것은 전염성 질병과 다르지 않은 방식으로 바깥쪽으로 퍼져 나가는데, 전염병 자체도 일반적으로 도시에서 '급속히 퍼진다'. 저명한 언어학자 Leonard Bloomfield가 주장했듯이 한 사람이 말하는 방식이 '그가 이전에 들은 것의 복합적 결과'라면, 언어 혁신은 가장 많은 사람이 가장 많은 다른 사람의 말을 듣고 그들과 이야기한 곳에서 일어날 것이다. 도시는 [다른 사람들에게 가장 많이 노출되게 해 주기] 때문에 취향의 변화를 이끄는데, 그 다른 사람들은 놀랍지 않게도 흔히 도시가 끌어들이는 것처럼 보이는 창의적인 사람들이다. 점점 더 세계적이고 점점 더 멀리 도달하는 미디어는 언어를 더 많은 사람에게 더 빠르게 퍼뜨린다.
+#단어
+dynamo | 발전기, 원동력
+foundry | 주물 공장
+slang | 속어
+lexical | 어휘의
+outgrowth | 결과물, 파생물
+be exposed to | ~에 노출되다
+outward | 바깥쪽으로
+transmissible | 전염성의
+take off | 급속히 퍼지다, 유행하다
+noted | 저명한
+linguist | 언어학자
+composite | 복합적인
+drive | 이끌다
+far-reaching | 멀리 미치는
+#구문
+an outgrowth of all those different people **so frequently exposed to one another** || 과거분사구가 people 수식.
+in a manner **not unlike** transmissible disease, **which itself typically "takes off"** in cities || not unlike: ~와 다르지 않은(이중 부정). 계속적 용법 which.
+**If, as the noted linguist ~ argued, the way a person talks is** a "composite result of **what he has heard** before," then ~ || 삽입절(as ~ argued). the way + 절. 관계대명사 what.
+language innovation would happen **where the most people heard and talked to the most other people** || 장소의 부사절(where: ~하는 곳에서).
+other people, **who not surprisingly are often the creative people cities seem to attract** || 계속적 용법 관계사절 + 목적격 관계대명사 생략.
+
+@33 | 꿀벌 군집의 지역 정보 기반 노동력 조절 (빈칸: allow the colony to regulate its workforce)
+#해석
+흔히 댄스 플로어라고 불리는 꿀벌 군집의 입구는 군집의 상태와 벌집 밖 환경에 관한 정보의 시장이다. 댄스 플로어에서의 상호 작용을 연구하는 것은 지역 정보에 반응하여 자신의 행동을 바꾸는 개체들이 어떻게 [군집이 노동력을 조절할 수 있게 하는지]에 대한 여러 실례를 제공한다. 예를 들어, 벌집으로 돌아오자마자 물을 모아 온 꿀벌은 벌집 안에서 물을 넘겨줄 수령 벌을 찾는다. 만약 이 찾는 시간이 짧으면, 돌아온 벌은 다른 벌들을 물 공급원으로 모집하기 위해 8자 춤을 출 가능성이 더 크다. 반대로 이 찾는 시간이 길면, 그 벌은 물 모으기를 포기할 가능성이 더 크다. 수령 벌들은 자신을 위해서든 다른 벌과 애벌레에게 전달하기 위해서든 물이 필요할 때만 물을 받아들이기 때문에, 이 하역 시간은 군집의 전반적인 물 필요량과 상관관계가 있다. 따라서 하역 시간(증가 또는 감소)에 대한 개별 물 조달자의 반응은 군집의 필요에 따라 물 수집을 조절한다.
+#단어
+colony | 군집
+referred to as | ~라고 불리는
+hive | 벌집
+interaction | 상호 작용
+illustrative | 실례가 되는
+in response to | ~에 반응하여
+upon -ing | ~하자마자
+unload | (짐을) 내리다
+waggle dance | (꿀벌의) 8자 춤
+recruit | 모집하다
+conversely | 반대로
+give up | 포기하다
+brood | 애벌레
+be correlated with | ~와 상관관계가 있다
+forager | 조달자
+regulate | 조절하다
+workforce | 노동력
+#구문
+The entrance to a honeybee colony, **often referred to as the dancefloor**, is a market place || 과거분사구 삽입.
+**Studying** interactions on the dancefloor **provides** us **with** a number of illustrative examples of **how individuals changing their own behavior** in response to local information **allow** the colony **to regulate** its workforce || 동명사 주어. 간접의문문 안 주어 individuals를 현재분사구가 수식, 동사 allow.
+**upon returning** to their hive honeybees **that have collected water** search out a receiver bee **to unload their water to** within the hive || upon + 동명사: ~하자마자. 주어 honeybees + 관계사절 + 동사 search.
+**Since** receiver bees will only accept water if they require it, **either for themselves or to pass on** to other bees and brood ~ || since: ~이므로. either A or B.
+
+@34 | 시간의 분할이 기후 변화에 대한 우리의 책임을 가린다 (빈칸: we face the facts but then deny our responsibility)
+#해석
+우리는 우리의 의식을 현재, 과거, 미래로 분리하는 것이 허구이자 이상하게도 자기 지시적인 틀이라는 것을 이해한다. 여러분의 현재는 여러분 어머니의 미래의 일부였고, 여러분 자녀의 과거는 부분적으로 여러분의 현재일 것이다. 시간에 대한 우리의 의식을 이런 관습적인 방식으로 구조화하는 것에는 일반적으로 아무런 문제가 없으며, 그것은 흔히 충분히 잘 작동한다. 그러나 기후 변화의 경우, 시간을 과거, 현재, 미래로 날카롭게 나누는 것은 절망적일 정도로 오해의 소지가 있었으며, 가장 중요하게는 지금 살아 있는 우리의 책임의 정도를 시야에서 가려 왔다. 시간에 대한 의식의 축소는 사실 우리의 삶이 깊이 뒤얽혀 있는 과거와 미래의 전개에 대한 책임으로부터 우리 자신을 분리하는 길을 쉽게 만든다. 기후의 경우, [우리가 사실을 직시하지만 그런 다음 우리의 책임을 부인하는] 것이 아니다. 시간의 분할에 의해 현실이 시야에서 흐릿해지고, 그래서 과거와 미래에 대한 책임의 문제가 자연스럽게 제기되지 않는 것이다.
+#단어
+segregation | 분리
+consciousness | 의식
+fiction | 허구
+oddly | 이상하게도
+self-referential | 자기 지시적인
+framework | 틀
+conventional | 관습적인
+desperately | 절망적일 정도로
+misleading | 오해의 소지가 있는
+extent | 정도
+smooth the way to | ~으로 가는 길을 쉽게 하다
+divorce A from B | A를 B로부터 분리하다
+intertwine | 뒤얽히게 하다
+obscure | 흐릿하게 하다
+partitioning | 분할
+deny | 부인하다
+#구문
+the segregation of our consciousness into present, past, and future is **both** a fiction **and** an oddly self-referential framework || both A and B.
+**Nothing is generally wrong with structuring** our consciousness of time in this conventional manner || There is nothing wrong with ~ 계열 표현: ~에 아무 문제가 없다.
+has, most importantly, **hidden from view the extent of the responsibility** of those of us alive now || hide A from view에서 목적어 A가 길어 뒤로 이동.
+developments in the past and the future **with which our lives are in fact deeply intertwined** || 전치사 + 관계대명사(be intertwined with).
+**it is not that** we face the facts but then deny our responsibility. **It is that** the realities are obscured ~ || it is not that A. It is that B: A인 것이 아니라 B인 것이다.
+
+@35 | 초임 교사에게 중요한 목소리 조절 기술 (무관한 문장: ③)
+#해석
+배우, 가수, 정치인, 그리고 수많은 다른 사람들은 사용된 단어의 단순한 해독을 넘어서는 의사소통 수단으로서 인간 목소리의 힘을 인식한다. 그러므로 목소리를 조절하고 그것을 다양한 목적으로 사용하는 것을 배우는 것은 초임 교사로서 개발해야 할 가장 중요한 기술 중 하나이다. ① 지시를 더 자신 있게 할수록 학급의 긍정적 반응 가능성은 더 커진다. ② 학교에서 일할 때 목소리를 크게 낼 수 있는 것이 매우 유용할 때가 있으며, 시끄러운 교실, 식당, 운동장을 뚫고 들릴 수 있다는 것을 아는 것은 가지고 있기에 훌륭한 기술이다. (③ 학교의 심각한 소음 문제를 해결하기 위해 학생, 학부모, 교사가 함께 해결책을 찾아야 한다.) ④ 그러나 나는 항상 가장 큰 목소리는 극도로 아껴 쓰고 가능한 한 소리치는 것을 피하라고 조언하고 싶다. ⑤ 조용하고, 권위 있고, 절제된 어조가 약간 당황한 듯한 고함보다 훨씬 더 큰 영향력을 가진다.
+#단어
+countless | 수많은
+means | 수단
+decoding | 해독
+early career | 경력 초기의
+instruction | 지시
+project one's voice | 목소리를 크게 내다
+cut through | ~을 뚫고 나가다
+address | 해결하다, 다루다
+sparingly | 아껴서, 절약하여
+authoritative | 권위 있는
+measured | 절제된, 신중한
+panicked | 당황한
+#구문
+**Learning to control** your voice and use it for different purposes **is** ~ one of the most important skills **to develop** as an early career teacher. || 동명사 주어 + 단수 동사. skills를 수식하는 to부정사.
+**The more confidently** you give instructions, **the higher** the chance of a positive class response (is). || the 비교급 ~, the 비교급 …(be동사 생략).
+There are times **when being able to project your voice loudly will be** very useful ~, and **knowing that you can cut through** ~ **is** a great skill **to have** || 관계부사 when. 동명사 주어 두 개.
+I would always advise **that you use** your loudest voice incredibly sparingly **and avoid shouting** || 제안·충고 동사 advise + that + (should) 동사원형. avoid + 동명사.
+has **so much more** impact **than** slightly panicked shouting || so much가 비교급 more를 강조.
+
+@36 | 물벼룩의 적응적 가소성 (순서: B-A-C)
+#해석
+[주어진 글] 매력적인 물벼룩의 한 종은 진화 생물학자들이 적응적 가소성이라고 부르는 일종의 유연성을 보인다.
+(B) 새끼 물벼룩이 물벼룩을 잡아먹는 생물의 화학적 신호가 포함된 물에서 성체로 발달하고 있다면, 그것은 포식자로부터 자신을 방어하기 위해 투구와 가시 돌기를 발달시킨다. 주변의 물에 포식자의 화학적 신호가 포함되어 있지 않으면, 물벼룩은 이러한 보호 장치를 발달시키지 않는다.
+(A) 그것은 영리한 묘책인데, 가시 돌기와 투구를 만드는 것은 에너지 면에서 비용이 많이 들고, 에너지를 보존하는 것은 유기체의 생존 및 번식 능력에 필수적이기 때문이다. 물벼룩은 필요할 때만 가시 돌기와 투구를 만드는 데 필요한 에너지를 소비한다.
+(C) 그러므로 이러한 가소성은 적응, 즉 번식 적합도에 기여했기 때문에 종 안에 존재하게 된 특성일 가능성이 충분하다. 많은 종에 걸쳐 적응적 가소성의 사례가 많이 있다. 가소성은 환경에 충분한 변화가 있다면 적합도에 도움이 된다.
+#단어
+fascinating | 매력적인
+water flea | 물벼룩
+exhibit | 보이다
+evolutionary biologist | 진화 생물학자
+adaptive plasticity | 적응적 가소성
+chemical signature | 화학적 신호
+prey on | ~을 잡아먹다
+predator | 포식자
+spine | 가시 돌기
+in terms of | ~ 면에서
+conserve | 보존하다
+expend | 소비하다
+adaptation | 적응
+trait | 특성
+reproductive fitness | 번식 적합도
+conducive to | ~에 도움이 되는
+variation | 변화, 변이
+#구문
+a kind of flexibility **that evolutionary biologists call adaptive plasticity** || call A B에서 A가 관계대명사 that으로 앞에 나감.
+water **that includes the chemical signatures of creatures that prey on water fleas** || 주격 관계대명사절이 겹쳐 쓰임.
+The water flea **only expends the energy needed** to produce spines and a helmet **when it needs to** (produce them). || 과거분사 후치 수식. to 뒤 반복 동사구 생략(대부정사).
+**it may well be that** this plasticity is an adaptation: a trait **that came to exist** in a species **because it contributed** to reproductive fitness || may well: ~할 가능성이 크다. come to + 동사원형: ~하게 되다.
+
+@37 | 변호사들이 사용하는 성공 보수 가격 책정 (순서: C-B-A)
+#해석
+[주어진 글] 가장 흔히 알려진 형태의 성과 기반 가격 책정은 변호사들이 사용하는 성공 보수 책정이라고 불리는 관행이다.
+(C) 성공 보수 책정은 개인 상해 사건과 특정 소비자 사건에 비용이 청구되는 주요 방식이다. 이 방식에서 변호사는 사건이 해결될 때까지 수수료나 보수를 받지 않으며, 사건이 해결되면 의뢰인이 받는 돈의 일정 비율을 받는다.
+(B) 성공 보수 책정을 이용함으로써, 의뢰인은 합의금을 받을 때까지 수수료를 지불하지 않는다는 것을 보장받는다. 성공 보수 책정의 이러한 사례와 다른 사례에서 서비스의 경제적 가치는 서비스 전에 결정하기 어렵고, 제공자는 구매자에게 가치를 전달하는 데 따른 위험과 보상을 공유할 수 있게 해 주는 가격을 개발한다.
+(A) 따라서 의뢰인에게 유리한 결과만 보수가 지급된다. 의뢰인의 관점에서 볼 때 그 가격 책정은 부분적으로 의미가 있는데, 이러한 사건의 대부분의 의뢰인들이 법률 회사에 익숙하지 않고 어쩌면 위협을 느끼기 때문이다. 그들이 가장 두려워하는 것은 해결되는 데 수년이 걸릴 수도 있는 사건에 대한 높은 수수료이다.
+#단어
+results-based | 성과 기반의
+pricing | 가격 책정
+contingency pricing | 성공 보수 책정
+personal injury | 개인 상해
+bill | 비용을 청구하다
+settle | (분쟁을) 해결하다
+settlement | 합의(금), 해결
+ensure | 보장하다
+instance | 사례
+determine | 결정하다
+in one's favor | ~에게 유리하게
+compensate | 보수를 지급하다
+make sense | 의미가 통하다
+intimidate | 위협하다
+#구문
+a practice **called** contingency pricing, **used by lawyers** || 과거분사구가 명사 수식.
+the major way **that** personal injury and certain consumer cases **are billed** || 관계부사 대용 that(= in which).
+lawyers do not receive fees or payment **until** the case is settled, **when** they are paid a percentage of the money **that the client receives** || not ~ until: ~할 때까지 …하지 않다. 계속적 용법 관계부사 when. 4형식 수동태.
+clients **are ensured that** they pay no fees until they receive a settlement || ensure A that ~의 수동태.
+providers develop a price **that allows them to share** the risks and rewards of delivering value to the buyer || allow + 목적어 + to부정사.
+
+@38 | 자연과 도시의 분리를 표현하는 공원 (주어진 문장 위치: ⑤)
+#해석
+공원은 그 시대의 문화적 관심사가 요구하는 형태를 띤다. 일단 공원이 자리를 잡으면, 그것은 결코 비활성적인 무대가 아니다. 그것의 목적과 의미는 계획자와 공원 이용자에 의해 만들어지고 다시 만들어진다. 그러나 공원이 만들어지는 순간은 특히 시사하는 바가 큰데, 그것이 자연과 자연과 도시 사회의 관계에 관한 생각을 드러내고 실현하기 때문이다. ( ① ) 실제로 공원을 공공장소라는 더 넓은 범주와 구별하는 것은 공원이 구현하도록 의도된 자연의 재현이다. ( ② ) 공공장소에는 공원, 콘크리트 광장, 보도, 심지어 실내 아트리움도 포함된다. ( ③ ) 공원은 일반적으로 나무, 풀, 그리고 다른 식물을 그것의 중심적인 특징으로 갖는다. ( ④ ) 도시 공원에 들어갈 때, 사람들은 흔히 거리, 자동차, 건물로부터의 뚜렷한 분리를 상상한다. ( ⑤ ) [그럴 만한 이유가 있다. 전통적으로 공원 설계자들은 공원 경계에 키 큰 나무를 심고, 돌담을 쌓고, 다른 분리 수단을 건설함으로써 그러한 느낌을 만들어 내려고 시도했다.] 이 생각의 이면에 있는 것은 미적으로 암시적인 공원 공간을 설계하려는 조경가들의 욕구뿐만 아니라, 도시와 자연을 대조적인 공간이자 대립하는 힘으로 상상하는 훨씬 더 긴 서구 사상의 역사이다.
+#단어
+boundary | 경계
+partition | 분리, 칸막이
+in place | 자리를 잡은
+inert | 비활성의, 움직이지 않는
+telling | 시사하는 바가 큰
+actualize | 실현하다
+distinguish A from B | A를 B와 구별하다
+representation | 재현, 표현
+embody | 구현하다
+plaza | 광장
+atrium | 아트리움(중앙 홀)
+landscape architect | 조경가
+aesthetically | 미적으로
+suggestive | 암시적인
+envision | 상상하다, 마음속에 그리다
+antithetical | 대조적인
+oppositional | 대립하는
+#구문
+Parks take the shape **demanded by the cultural concerns of their time**. || 과거분사구 후치 수식.
+Moments of park creation are particularly telling, however, **for** they reveal and actualize ideas ~ || for: 왜냐하면(등위접속사).
+**what distinguishes a park from the broader category of public space is the representation of nature that parks are meant to embody** || what절 주어 + is + 보어(목적격 관계대명사 that절 포함).
+**What's behind this idea is not only** landscape architects' desire to design ~, **but** a much longer history of Western thought **that envisions** cities and nature **as** antithetical spaces || not only A but (also) B. envision A as B.
+
+@39 | 협상에서 큰 쟁점을 잘게 나누는 살라미 전술 (주어진 문장 위치: ④)
+#해석
+협상가는 살라미 전술 사용이라고 알려진, 큰 쟁점을 더 작은 조각으로 나누는 방법을 찾으려고 노력해야 한다. ( ① ) 양적이고 측정 가능한 단위로 표현될 수 있는 쟁점은 나누기 쉽다. ( ② ) 예를 들어, 보상 요구는 시간당 센트 단위의 증가분으로 나뉠 수 있고, 임대료는 제곱피트당 달러로 제시될 수 있다. ( ③ ) 원칙이나 선례의 쟁점을 세분하려고 할 때, 당사자들은 그 쟁점을 세분하는 방법으로 시간 범위(원칙이 언제 시행되는지 또는 얼마나 오래 지속될지)를 이용할 수 있다. ( ④ ) [합의 조건이 몇 달 후 미래까지 시행될 필요가 없을 때 합의에 도달하기가 더 쉬울 수 있다.] 또 다른 접근법은 원칙이 적용될 수 있는 방식의 수를 다양하게 하는 것이다. ( ⑤ ) 예를 들어, 회사는 직원의 직계 가족이 아플 경우 직원이 3시간 이내로, 그리고 한 달에 한 번 이하로 회사를 비울 기회를 허용하는 가족 비상 휴가 제도를 고안할 수 있다.
+#단어
+agreement | 합의
+settlement terms | 합의 조건
+implement | 시행하다
+negotiator | 협상가
+slice | 나누다, 얇게 썰다
+tactics | 전술
+quantitative | 양적인
+measurable | 측정 가능한
+compensation | 보상
+increment | 증가(분)
+lease rate | 임대료
+quote | (가격을) 제시하다
+fractionate | 세분하다
+precedent | 선례
+time horizon | 시간 범위
+go into effect | 시행되다
+devise | 고안하다
+leave | 휴가
+immediate family | 직계 가족
+#구문
+**It may be easier to reach** an agreement **when** settlement terms **don't have to be implemented until** months in the future. || 가주어-진주어. not ~ until. 수동 부정사.
+ways **to slice** a large issue into smaller pieces, **known as using salami tactics** || 형용사적 to부정사 + 과거분사구.
+Issues **that can be expressed** in quantitative, measurable units **are easy to slice**. || 주격 관계대명사절. 난이 형용사(easy) + to부정사.
+**When working to fractionate** issues of principle or precedent, parties may use the time horizon || 접속사 + 분사구문.
+a family emergency leave plan **that allows employees the opportunity to be away** ~ **for a period of no longer than three hours, and no more than once a month** || allow + 간접목적어 + 직접목적어. no longer than: ~ 이내로, no more than: ~ 이하로.
+
+@40 | 지속되는 인간의 욕구인 장인 정신과 그것을 제한하는 요인들 (요약문: persisted – limit)
+#해석
+'장인 정신'은 산업 사회의 도래와 함께 쇠퇴한 삶의 방식을 암시할지 모르지만, 이는 오해의 소지가 있다. 장인 정신은 지속적이고 기본적인 인간의 충동, 즉 일 자체를 위해 일을 잘하고자 하는 욕구를 일컫는다. 장인 정신은 숙련된 육체노동보다 훨씬 더 넓은 영역을 포괄한다. 그것은 컴퓨터 프로그래머, 의사, 예술가에게 도움이 된다. 육아는 숙련된 기술로서 행해질 때 향상되며, 시민 의식도 마찬가지이다. 이 모든 영역에서 장인 정신은 객관적 기준, 즉 그 자체에 초점을 맞춘다. 그러나 사회적, 경제적 조건은 흔히 장인의 단련과 헌신을 방해한다. 학교는 좋은 일을 할 도구를 제공하지 못할 수 있고, 직장은 품질에 대한 열망을 진정으로 가치 있게 여기지 않을 수 있다. 그리고 장인 정신은 개인에게 일에 대한 자부심으로 보상을 줄 수 있지만, 이 보상은 단순하지 않다. 장인은 흔히 상충하는 탁월함의 객관적 기준에 직면한다. 어떤 것을 그 자체를 위해 잘하려는 욕구는 경쟁 압력, 좌절, 또는 집착에 의해 약화될 수 있다.
+[요약문] 다양한 맥락에서 시간이 지나도 (A) 지속되어 온 인간의 욕구인 장인 정신은 흔히 그것의 완전한 발전을 (B) 제한하는 요인들에 부딪힌다.
+#단어
+craftsmanship | 장인 정신
+decline | 쇠퇴하다
+misleading | 오해의 소지가 있는
+enduring | 지속적인
+impulse | 충동
+for its own sake | 그 자체를 위해
+cut a wide swath | 넓은 영역을 차지하다
+manual labor | 육체노동
+citizenship | 시민 의식
+objective | 객관적인
+stand in the way of | ~을 방해하다
+discipline | 단련, 규율
+commitment | 헌신
+aspiration | 열망
+obsession | 집착
+persist | 지속되다
+#구문
+"Craftsmanship" may suggest a way of life **that declined with** the arrival of industrial society || 주격 관계대명사절.
+Craftsmanship names an enduring, basic human impulse, **the desire to do a job well for its own sake** || 동격 명사구.
+parenting improves **when it is practiced** as a skilled craft, **as does citizenship** || as + 대동사 + 주어(도치): ~도 마찬가지이다.
+**though** craftsmanship can **reward** an individual **with** a sense of pride in work || reward A with B: A에게 B로 보상하다.
+the desire to do something well for its own sake **can be weakened by** competitive pressure, by frustration, or by obsession || 조동사 수동태.
+
+@41-42 | 의사 결정에서 단순한 공식(알고리즘)과 체크리스트의 힘 (42번 어휘: (d) relaxed → stressed)
+#해석
+매우 단순한 알고리즘조차 단순한 예측 문제에서 전문가의 판단을 능가할 수 있다는 증거가 있다. 예를 들어, 알고리즘은 가석방으로 석방된 죄수가 계속해서 또 다른 범죄를 저지를지 예측하거나, 잠재적 후보자가 미래에 일을 잘 수행할지 예측하는 데 있어 인간보다 더 (a) 정확한 것으로 입증되었다. 여러 다른 분야에 걸친 100개 이상의 연구에서, 모든 사례의 절반은 단순한 공식이 인간 전문가보다 (b) 상당히 더 나은 예측을 한다는 것을 보여 주며, 나머지는(아주 적은 소수를 제외하고) 둘 사이의 무승부를 보여 준다. 많은 다양한 요인이 관련되어 있고 상황이 매우 불확실할 때, 단순한 공식은 가장 중요한 요인에 초점을 맞추고 일관성을 유지함으로써 승리할 수 있는 반면, 인간의 판단은 특히 두드러지고 아마도 (c) 관련 없는 고려 사항에 너무 쉽게 영향을 받는다. 비슷한 생각이 '체크리스트'가 사람들이 (d) 느긋함을(→ 스트레스를) 느낄 때 중요한 단계나 고려 사항을 놓치지 않도록 보장함으로써 다양한 분야에서 전문가 결정의 질을 향상시킬 수 있다는 추가적인 증거에 의해 뒷받침된다. 예를 들어, 중환자실에서 환자를 치료하는 것은 하루에 수백 가지의 작은 조치를 요구할 수 있고, 하나의 작은 실수가 생명을 앗아 갈 수 있다. 중요한 단계를 놓치지 않도록 보장하기 위해 체크리스트를 사용하는 것은 활성 감염 예방부터 폐렴 감소에 이르기까지 다양한 의료 상황에서 매우 (e) 효과적임이 입증되었다.
+#단어
+algorithm | 알고리즘
+outperform | 능가하다
+judgement | 판단
+prediction | 예측
+accurate | 정확한
+release | 석방하다
+parole | 가석방
+commit a crime | 범죄를 저지르다
+candidate | 후보자
+domain | 분야
+formula | 공식
+remainder | 나머지
+a handful | 소수
+win out | 승리하다, 이기다
+consistent | 일관된
+salient | 두드러진
+irrelevant | 관련 없는
+intensive care | 중환자실, 집중 치료
+crucial | 중요한
+infection | 감염
+pneumonia | 폐렴
+#구문
+algorithms **have proved more accurate than humans in predicting whether** a prisoner **released on parole** will go on to commit another crime || prove + 형용사 보어. in -ing: ~하는 데 있어서. whether절. 과거분사 후치 수식.
+half of all cases show simple formulas make significantly better predictions ~, **and the remainder** (except a very small handful), **show** a tie || 주어 the remainder(나머지 사례들)를 받는 복수 동사 show.
+simple formulas can win out **by focusing** on the most important factors **and being consistent**, **while** human judgement is too easily influenced ~ || by + 동명사 병렬. while: 반면에.
+further evidence **that 'checklists' can improve** the quality of expert decisions ~ **by ensuring that** important steps or considerations **aren't missed** || 동격 that절. by + 동명사 + that절(수동태).
+**Using checklists to ensure that no crucial steps are missed has proved to be** remarkably effective || 동명사 주어 + 단수 동사(has proved). prove to be: ~임이 입증되다.
+
+@43-45 | 아버지의 색맹을 위한 딸의 특별한 생일 선물 (43번 순서: D-C-B)
+#해석
+(A) "Hailey, 조심해!" Camila는 언니가 커다란 케이크를 테이블로 옮기는 것을 보며 불안하게 소리쳤다. "걱정하지 마, Camila." Hailey가 웃으며 대답했다. Camila는 Hailey가 케이크를 파티 테이블에 안전하게 놓고 나서야 안심했다. "아빠가 곧 오실 거야. (a) 언니는 아빠 생신 선물로 뭘 샀어?" Camila가 궁금해서 물었다. "그게 뭔지 알면 아빠가 놀라실 거야!" Hailey가 윙크하며 대답했다.
+(D) "(d) 언니는 아빠께 지갑이나 시계를 사 드렸겠지." Camila가 말했다. 이에 대한 대답으로 Hailey는 말했다. "아니. 훨씬 더 개인적인 걸 샀어. 그런데 아빠에 대해 (e) 네가 알아야 할 게 있어…" 그들은 갑자기 초인종 소리에 말을 멈추었다. 그들의 아빠였고, 그들은 아빠를 보고 매우 기뻐했다. "사랑스러운 나의 숙녀들, 내 생일에 너희 집에 초대해 줘서 고맙구나." 그는 딸들을 안아 주며 즐겁게 걸어 들어왔다. 그들은 모두 식당으로 걸어 들어갔는데, 그곳에서 그는 무지개색 생일 케이크와 50송이의 빨간 장미의 환영을 받았다.
+(C) "생신 축하드려요! 오늘 오십 세가 되셨네요, 아빠. 사랑해요!" Camila가 말했고, 그런 다음 (c) 그녀의 언니가 아빠에게 작은 소포를 건넸다. 그가 그것을 열었을 때, 그는 안에서 안경 하나를 발견했다. "언니, 아빠는 시력에 문제가 없으시잖아." Camila가 어리둥절해하며 말했다. "사실 Camila, 나는 아빠가 오랫동안 색맹을 앓아 오셨다는 걸 최근에 알게 됐어. 우리를 걱정시키지 않으려고 그것을 비밀로 해 오셨던 거야." Hailey가 설명했다.
+(B) "아빠, 이 안경은 아빠의 적록 색맹을 교정하는 데 도움이 될 수 있어요." Hailey가 말했다. 그는 천천히 안경을 쓰고 테이블 위의 생일 선물들을 바라보았다. 생애 처음으로 선명한 빨간색과 초록색을 보며, 그는 울기 시작했다. "놀랍구나! 저 멋진 색깔들을 봐!" 그는 놀라서 외쳤다. Hailey는 눈물을 흘리며 그에게 말했다. "아빠, 이제 마침내 무지개와 장미의 진정한 아름다움을 즐기실 수 있게 되어서 기뻐요. 빨간색은 사랑을, 초록색은 건강을 나타내요. 아빠는 둘 다 누리실 자격이 있어요." Camila는 (b) 그녀의 안경 선물이 아빠를 얼마나 행복하게 했는지 보면서 고개를 끄덕였다.
+[지칭] (a) Hailey (b) Hailey (c) Hailey (d) Hailey (e) Camila → (e)만 Camila
+#단어
+yell | 소리치다
+uneasily | 불안하게
+shortly | 곧
+out of interest | 궁금해서, 관심에서
+wink | 윙크
+bet | 분명히 ~이다, 장담하다
+interrupt | 중단시키다
+overjoyed | 매우 기쁜
+greet | 맞이하다
+parcel | 소포
+eyesight | 시력
+puzzled | 어리둥절한
+color blindness | 색맹
+so as not to | ~하지 않기 위해
+correct | 교정하다
+stare at | ~을 응시하다
+vivid | 선명한
+in amazement | 놀라서
+represent | 나타내다
+deserve | ~을 누릴 자격이 있다
+#구문
+Camila yelled uneasily, **watching her sister carrying** a huge cake to the table || 분사구문 + 지각동사 watch + 목적어 + -ing.
+Camila **relaxed only when** Hailey **had safely placed** the cake on the party table. || only when ~: ~하고 나서야 비로소. 과거완료.
+Dad will be surprised **to find out what it is**! || 감정의 원인 to부정사 + 간접의문문.
+They were suddenly interrupted by **the doorbell ringing**. || 동명사 ringing의 의미상 주어 the doorbell.
+the dining room, **where he was greeted with** a rainbow-colored birthday cake || 계속적 용법 관계부사.
+he has long **been suffering** from color blindness. He's kept it a secret **so as not to worry** us || 현재완료 진행. keep + 목적어 + 목적격보어. so as not to: ~하지 않기 위해.
+Camila nodded, **seeing how happy her gift of the glasses had made their dad** || 분사구문 + 감탄 간접의문(how + 형용사 + 주어 + 동사). make + 목적어 + 형용사.
