@@ -1,0 +1,658 @@
+@18 | 크루즈 여행 상품 특별 할인 판촉 행사 안내
+#해석
+소중한 회원 여러분께,
+Royal Ocean Cruises에 신나는 소식이 있습니다! 여러분의 성원에 감사드리기 위해 독점 프로모션을 제공하게 되어 매우 기쁩니다! 향후 6개월 이내에 출발하는 크루즈를 예약하시고 15% 할인을 누리세요. 추가로, 무료 특선 식사 패키지와 선내 기념품점에서 사용할 수 있는 20달러 쿠폰을 제공합니다. 이 혜택을 이용하시려면 저희 웹사이트에 가셔서 프로모션 코드 'ROC25'를 입력하기만 하시면 됩니다. 또 하나의 잊지 못할 여행을 위해 여러분을 다시 승선시켜 맞이하기를 고대합니다. 변함없는 성원과 지지에 감사드립니다.
+고객 관리 매니저 Cindy Robins 드림
+#단어
+valued | 소중한
+loyalty | 성원, 충성(도)
+thrilled | 매우 기쁜
+exclusive | 독점적인
+promotion | 판촉, 프로모션
+make a reservation | 예약하다
+depart | 출발하다
+additionally | 추가로
+specialty | 특선(품)
+onboard | 선내의
+take advantage of | ~을 이용하다
+aboard | 승선하여
+unforgettable | 잊지 못할
+#구문
+**To thank** you for your loyalty, we are thrilled **to offer** you an exclusive promotion! || 목적의 to부정사 / 감정의 원인 to부정사.
+Make a reservation for any cruise **departing** within the next six months **and** enjoy a 15% discount. || 현재분사 후치 수식. 명령문 병렬.
+a $20 coupon **to use** at the onboard gift shop || 형용사적 to부정사.
+We look forward to **welcoming** you back aboard || look forward to + 동명사.
+
+@19 | 늦을까 봐 초조했다가 비행기 지연 소식에 안도한 Sophie (불안 → 안도)
+#해석
+아침 내내 혼란스러웠다. Sophie의 하루는 알람 시계가 울리지 않으면서 시작되었고, 그것은 그녀를 극심한 서두름에 빠뜨렸다. 끔찍한 교통 체증 후에 그녀의 택시는 마침내 공항에 도착했는데, 그곳에서 그녀는 끝없는 보안 검색 줄과 마주했다. Sophie는 1초 1초가 한 시간처럼 느껴지는 가운데 계속해서 시계를 힐끗 보았다. 탑승구에 제시간에 도착하지 못할까 봐 걱정되어 그녀는 인파를 헤치고 서둘러 갔다. 바로 그때 그녀는 자신의 항공편이 '지연'되었다는 안내 방송을 들었다. 깊은 한숨을 내쉬며 그녀는 마침내 마음이 놓였다. 예상치 못한 한 시간의 여유가 생겨, 그녀는 여행 전에 쉬면서 공항 상점들을 둘러볼 시간이 있을 것이었다.
+#단어
+chaotic | 혼란스러운
+throw A into B | A를 B에 빠뜨리다
+intense | 극심한
+rush | 서두름
+be met with | ~와 마주치다
+security line | 보안 검색 줄
+glance at | ~을 힐끗 보다
+boarding gate | 탑승구
+in time | 제시간에
+announcement | 안내 방송
+let out a sigh | 한숨을 내쉬다
+at ease | 마음 편히
+spare | (시간을) 할애하다, 여유가 있다
+browse | 둘러보다
+#구문
+Sophie's day began with **her alarm clock failing** to ring, **which had thrown** her into an intense rush || 동명사 failing의 의미상 주어 her alarm clock. 계속적 용법 which(앞 내용 전체).
+her taxi finally arrived at the airport, **where** she was met with endless security lines || 계속적 용법 관계부사.
+Sophie kept glancing at her watch **with each second feeling** like an hour. || with + 명사 + 현재분사(부대상황).
+**Worried that** she could not get to the boarding gate in time, she rushed ~ || 과거분사로 시작하는 분사구문(= As she was worried ~).
+**With an unexpected hour to spare**, she would have time **to relax and browse** ~ || with + 명사 + to부정사. time을 수식하는 to부정사.
+
+@20 | 소셜 미디어 사용자는 정보의 정확성과 신뢰성 확보에 힘써야 한다
+#해석
+진실은 진보와 지식의 발전에 필수적인데, 그것이 신뢰할 수 있고 정확한 이해가 구축되는 토대 역할을 하기 때문이다. 그러나 지식 축적에 대한 가장 큰 위협 중 하나를 이제 소셜 미디어 플랫폼에서 찾을 수 있다. 소셜 미디어가 수백만 명의 주요 정보원이 되면서, 그것의 규제되지 않는 특성은 잘못된 정보가 빠르게 퍼지게 한다. 소셜 미디어 사용자들은 자신도 모르게 잘못된 정보를 만들고 유포하는 데 참여할 수 있으며, 다양한 세계적 사건들에서 보듯이 그것은 선거에 영향을 미치고, 폭력을 일으키고, 광범위한 공황을 만들어 낼 수 있다. 창작자이자 소비자로서, 정확성을 보장하기 위해 사실 확인 절차의 강화에 더 큰 역할을 맡는 것은 우리의 책임이다. 참여자들이 정보의 신뢰성을 보호하여 더 많은 정보를 갖추고 합리적인 공공 공동체를 지원하는 것이 매우 중요하다.
+#단어
+essential | 필수적인
+progress | 진보
+foundation | 토대
+reliable | 신뢰할 수 있는
+threat | 위협
+accumulation | 축적
+primary | 주요한
+unregulated | 규제되지 않는
+misinformation | 잘못된 정보
+unknowingly | 자신도 모르게
+circulate | 유포하다
+widespread | 광범위한
+enhancement | 강화
+fact-checking | 사실 확인
+protocol | 절차, 규약
+safeguard | 보호하다
+informed | 정보에 근거한, 정보를 갖춘
+rational | 합리적인
+#구문
+the foundation **upon which** reliable and accurate understanding **is built** || 전치사 + 관계대명사 + 수동태.
+its unregulated nature **allows misinformation to spread** rapidly || allow + 목적어 + to부정사.
+misinformation, **which can influence** elections, cause violence, and create widespread panic, **as seen in** various global incidents || 계속적 용법 which. as (it is) seen in ~: ~에서 보듯이.
+**it is our responsibility to take on** a greater role || 가주어 it-진주어 to부정사.
+**It is critical that** participants **safeguard** the reliability of information, **supporting** ~ || 이성적 판단 형용사(critical) + that + (should) 동사원형. 결과의 분사구문.
+
+@21 | 베란다에서만 관찰한 초기 민족지학자들 (밑줄: engaging in little direct contact with the people being studied)
+#해석
+20세기로 접어들 무렵, 자연 과학의 훈련을 받은 인류학자들은 인간에 관한 과학이 어떤 모습이어야 하는지, 그리고 사회 과학자들이 문화 집단을 어떻게 연구해야 하는지를 새롭게 구상하기 시작했다. 그 인류학자들 중 일부는 최소한 연구 대상인 사람들을 실제로 관찰하고 그들과 이야기하는 데 상당한 시간을 보내야 한다고 주장했다. Franz Boas와 Alfred Cort Haddon 같은 초기 민족지학자들은 일반적으로 해당 사람들이 사는 외딴 지역으로 가서 그곳에서 몇 주에서 몇 달을 보냈다. 그들은 그 사람들과 지역을 잘 아는 현지 서양인 주인(식민지 관리, 선교사, 사업가 등)을 찾아냈고, 그들을 통해 숙소를 구했다. 그들이 때때로 안내인 없이 공동체 안으로 과감히 들어가기도 했지만, 일반적으로 현지 사람들과 상당한 시간을 보내지는 않았다. 그래서 그들의 관찰은 주로 그들의 베란다에서 이루어졌다.
+#단어
+turn of the century | 세기의 전환기
+anthropologist | 인류학자
+reimagine | 새롭게 구상하다
+go about | ~에 착수하다, ~을 하다
+insist | 주장하다
+significant | 상당한
+ethnographer | 민족지학자
+remote | 외딴
+in question | 해당하는, 문제의
+seek out | 찾아내다
+colonial official | 식민지 관리
+missionary | 선교사
+accommodation | 숙소
+venture into | 과감히 ~에 들어가다
+primarily | 주로
+conduct | 수행하다
+#구문
+anthropologists **trained** in the natural sciences began to reimagine **what a science of humanity should look like and how social scientists ought to go about studying** cultural groups || 과거분사 후치 수식. 간접의문문 두 개가 병렬로 reimagine의 목적어.
+one should at least spend significant time actually **observing and talking to the people studied** || spend + 시간 + -ing. studied는 the people 수식.
+the remote locations **where the people in question lived** || 관계부사 where.
+Although they **did** at times **venture** into the community without a guide || 강조의 조동사 did.
+
+@22 | 도덕성은 학습되는 문화적 도구로서 인간 사회에만 나타난다
+#해석
+개를 선택과 계획을 할 수 있는 지각력 있는 존재로 여길 충분한 이유가 있지만, 그래서 우리가 '그것이 다르게 행동하는 것을 생각할 수 있었을 것'이라고 가정할 수도 있겠지만, 우리는 개가 아이를 공격한 것에 대해 사악하고 부도덕하다고 생각할 것 같지 않다. 도덕적 책임은 엔트로피나 온도처럼 우주의 모든 곳에서 동등하게 적용되고 비슷하게 측정될 수 있는 어떤 보편적인 개념이 아니다. 그것은 언어가 그런 것과 정확히 마찬가지로 특별히 인간의 사용을 위해 발달된 개념이다. 지각과 의지는 정신과 행위 주체성의 측면이지만, 도덕은 사회적 행동에 영향을 미치기 위해, 즉 바람직한 것을 기르고 해로운 것을 억제하기 위해 발달된 문화적 도구이다. 그것은 학습되는 것이지 태어날 때 주어지는 것이 아니다. 우리가 다른 사람들과 협력하는 성향을 가지고 태어나는 것은 가능하고, 실로 그럴 가능성이 높다. 그러나 오직 인간 사회 안에서만 우리는 이것을 도덕적 행동으로 이해하게 된다.
+#단어
+sentient | 지각력이 있는
+capable of | ~할 수 있는
+conceive of | ~을 생각하다, 상상하다
+otherwise | 다르게
+wicked | 사악한
+immoral | 부도덕한
+universal | 보편적인
+cosmos | 우주
+notion | 개념
+no more or less than | 정확히 ~만큼
+volition | 의지
+agency | 행위 주체성
+cultivate | 기르다
+discourage | 억제하다, 단념시키다
+predisposition | 성향
+#구문
+**Even though there is good reason to consider** a dog a sentient being **capable of making** choices and plans || consider A B(5형식). 형용사구가 being 수식.
+we're unlikely to think **it is wicked and immoral for attacking** a child || be unlikely to: ~할 것 같지 않다. for + 동명사(이유).
+something **that applies equally, and can be measured similarly,** everywhere in the cosmos || 관계사절 안 동사 병렬.
+It is a notion **developed specifically for human use, no more or less than languages are** (developed for human use) || 과거분사 후치 수식 + 비교 구문 생략.
+**only within human society do we come to understand** this as moral behaviour || only + 부사구 문두 → 조동사-주어 도치.
+
+@23 | 특이한 것을 이해하려면 일상적인 것에 대해 질문할 필요가 있다
+#해석
+떨어지는 물체나 밤이 낮으로, 낮이 밤으로 이어지는 것 같은 평범한 현상보다 일식이나 월식 같은 특이한 현상에 놀라는 것이 훨씬 더 자연스럽다. 많은 문화가 자신들을 충격에 빠뜨리고 겁먹게 하거나 놀라게 한 이러한 일식과 월식을 설명하기 위해 신을 만들어 냈지만, 떨어지는 물체의 신을 상상한 문화는 거의 없었는데, 그들은 떨어지는 물체에 너무 익숙해서 그것을 알아차리지조차 못했다. 그러나 일식과 월식의 이유는 궁극적으로 밤과 낮이 이어지는 것의 이유와 같다. 그것은 천체의 운동인데, 그것 자체는 뉴턴의 인력 법칙과, 그것이 우리가 물체를 놓았을 때 왜 떨어지는지를 어떻게 설명하는지에 기초한다. 그러므로 물리학자에게는 평범하고 습관적이며 빈번한 것을 이해하는 것이 무섭고 특이한 것을 설명할 수 있게 해 준다. 따라서 우주의 모든 수준에서 일어나는 훨씬 더 이상한 광범위한 현상을 이해하기 위해서는 "물체는 왜 떨어지는가?"라고 묻고 뉴턴의 답을 갖는 것이 필요했다.
+#단어
+phenomenon (pl. phenomena) | 현상
+eclipse | 일식, 월식
+succession | 연속, 이어짐
+frighten | 겁먹게 하다
+be accustomed to | ~에 익숙하다
+ultimately | 궁극적으로
+celestial body | 천체
+law of attraction | 인력의 법칙
+physicist | 물리학자
+habitual | 습관적인
+account for | ~을 설명하다
+singular | 특이한, 기이한
+bizarre | 이상한
+pose | (질문을) 제기하다
+#구문
+**It is much more natural to be surprised by** unusual phenomena like eclipses **than** ordinary phenomena || 가주어-진주어. much는 비교급 강조.
+very few imagined a god of falling bodies ― **to which they were so accustomed that** they did not even notice them || 전치사 + 관계대명사(be accustomed to) + so ~ that 구문.
+the reason for eclipses is ultimately the same as **that** of the succession of night and day || that = the reason.
+**understanding** the ordinary, the habitual, and the frequent thus **allows** us **to account for** the frightening and the singular || 동명사 주어. the + 형용사 = 추상명사(~한 것).
+**it was thus necessary to ask** "Why do things fall?" **and to have** Newton's response **to understand** ~ || 가주어 it-진주어 to부정사 병렬 + 목적의 to부정사.
+
+@24 | 사무실 디자인은 돌고 돈다
+#해석
+개방형 사무실 설계가 통용되게 된 데에는 충분한 이유가 있지만, 개방형 사무실이 모든 시대에 선택되는 설계는 아닐 수도 있다. 대신, 올바른 설계는 변화의 문화를 구축하는 것인 듯하다. 지나치게 굳은 습관과 관습은 아무리 깊이 고려되었거나 좋은 의도에서 나왔더라도 혁신을 위협한다. 시간에 따른 사무실 설계를 분석한 것에서 얻을 수 있는 결정적인 교훈은 답이 계속 바뀐다는 것이다. 직선적인 진보가 있는 것처럼 보일 수도 있지만, 그것은 근거 없는 믿음이다. 지난 80년간의 사무실 공간을 살펴보면 반복되는 순환을 볼 수 있다. 1940년대의 사무실과 현대의 사무실 공간을 비교해 보면, 칸막이와 칸막이 좌석이 더 일반적이었던 1980년대를 거쳐 본질적으로 같은 스타일로 다시 돌아왔다는 것을 알 수 있다. 기술과 색상은 다를 수 있지만, 1940년대와 2000년대의 설계는 한가운데를 따라 늘어선 기둥에 이르기까지 똑같다.
+#단어
+open-office plan | 개방형 사무실 설계
+gain currency | 통용되다, 널리 퍼지다
+rigid | 굳은, 경직된
+convention | 관습
+well-considered | 깊이 고려된
+well-intentioned | 선의의
+threaten | 위협하다
+crucial | 결정적인
+take-away | 교훈, 핵심 메시지
+myth | 근거 없는 믿음
+survey | 살펴보다
+contemporary | 현대의
+circle back | 다시 돌아오다
+via | ~을 거쳐
+partition | 칸막이
+cubicle | 칸막이 좌석
+norm | 일반적인 것, 표준
+pillar | 기둥
+#구문
+Overly rigid habits and conventions, **no matter how well-considered or well-intentioned** (they are), threaten innovation. || no matter how + 형용사: 아무리 ~하더라도(양보).
+The crucial take-away **from analyzing office plans over time** is **that** the answers **keep changing**. || 보어 that절. keep -ing.
+**Surveying** office spaces from the past eighty years, one can see a cycle **that repeats**. || 분사구문(조건). 주격 관계대명사.
+**Comparing** the offices of the 1940s with contemporary office spaces **shows that** they have circled back ~, via a period in the 1980s **when** partitions and cubicles were more the norm || 동명사 주어 + 단수 동사. 관계부사 when.
+
+@25 | 2022년 4개국의 가상 현실(VR)과 증강 현실(AR) 개념 인지 비율 (도표)
+#해석
+위 그래프는 2022년 4개국에서 가상 현실(VR)의 개념을 잘 알고 있는 응답자와 증강 현실(AR)의 개념을 잘 알고 있는 응답자의 비율을 보여 준다. ① 각 국가에서 VR을 잘 아는 응답자의 비율은 AR을 잘 아는 응답자의 비율보다 컸다. ② AR을 잘 아는 응답자의 비율이 가장 높은 국가는 한국이었다. ③ VR을 잘 아는 응답자 비율과 AR을 잘 아는 응답자 비율의 차이가 가장 큰 국가는 캐나다였다. ④ 일본에서 VR을 잘 아는 응답자의 비율은 60%보다 높았다. ⑤ VR을 잘 아는 응답자의 비율과 AR을 잘 아는 응답자의 비율은 각각 스위스가 일본보다 낮았다.
+#단어
+respondent | 응답자
+be familiar with | ~을 잘 알다
+virtual reality | 가상 현실
+augmented reality | 증강 현실
+gap | 차이
+respectively | 각각
+#구문
+the percentage of respondents **familiar with VR** || 형용사구 후치 수식(= who were familiar with VR).
+The country **with the largest gap between** A **and** B was Canada. || with + 명사구가 주어 수식. between A and B.
+were lower in Switzerland than in Japan, **respectively** || respectively: 각각(앞에 나온 순서대로).
+
+@26 | 예술가이자 교육자 György Kepes의 생애
+#해석
+György Kepes는 1906년 헝가리 Selyp에서 태어난 예술가이자 교육자였다. 그는 헝가리 부다페스트의 왕립 미술 아카데미에서 그림을 공부했다. 그 후 그는 독일 베를린에서 디자인과 영화를 공부했다. 그는 1937년 미국으로 갔고, 약 10년 후 매사추세츠 공과대학(MIT)에서 시각 디자인을 가르치기 시작했다. 그는 예술가와 과학자로 구성된 공동체를 형성하기 위해 MIT에 고등 시각 연구 센터를 설립했다. 'The New Landscape'라는 제목의 1951년 그의 전시회는 몇 년 후 출판된 그의 책 'The New Landscape in Art and Science'의 기초가 되었다. 그 책에서 그는 최신 과학 장비로 포착된, 이전에는 볼 수 없었던 이미지들을 제시했다. 1995년 헝가리 Eger에 그의 작품을 소장하기 위한 박물관이 설립되었다. 그는 예술과 기술을 연결하는 데 있어서 위대한 개척자였다.
+#단어
+educator | 교육자
+academy | 아카데미, 학교
+decade | 10년
+found | 설립하다
+composed of | ~로 구성된
+exhibition | 전시회
+titled | ~라는 제목의
+publish | 출판하다
+available | 이용 가능한, 볼 수 있는
+capture | 포착하다
+device | 장비
+house | 소장하다
+establish | 설립하다
+pioneer | 개척자
+#구문
+He went to the United States in 1937, and **about a decade later**, he started teaching visual design at MIT. || 1937년 미국행 → 약 10년 후 MIT 강의 → ② 불일치.
+a community **composed of** artists and scientists || 과거분사구 후치 수식.
+his book ~, **which was published** several years later || 계속적 용법 which.
+images **that were not previously available, captured by the latest scientific devices** || 관계사절과 과거분사구가 images를 수식.
+a museum **to house** his works || 형용사적 to부정사.
+
+@27 | Teverley 대학교 캠퍼스 방문의 날 안내
+#해석
+Teverley 대학교 캠퍼스 방문의 날
+Teverley 대학교가 여러분에게 잘 맞는지 알고 싶으신가요? 9월 26일 목요일 예비 학생을 위한 연례 캠퍼스 방문 행사에 오세요.
+참가자: 고등학교 3학년 학생만
+집합 시간 및 장소: 학생회관 강당, 오전 9시 30분
+일정: 오전 10시 입학 절차 설명회 / 오전 10시 30분 캠퍼스 투어 / 오후 12시 학생 식당에서 무료 점심 제공 / 오후 1시 학생 투어 스태프와의 질의응답
+※ 행사 후 대학 로고가 있는 티셔츠가 선물로 제공됩니다.
+등록: 9월 17일 오후 6시까지 웹사이트 www.teverley.edu에서 등록하세요.
+#단어
+fit | 잘 맞는 것
+annual | 연례의
+prospective | 예비의, 장래의
+auditorium | 강당
+presentation | 설명회, 발표
+admission | 입학
+cafeteria | 식당
+give out | 나눠 주다
+registration | 등록
+#구문
+Do you want to see **if** the University of Teverley is the right fit for you? || if: ~인지 아닌지(명사절).
+Free lunch **provided** at the students' cafeteria || 과거분사 후치 수식 → 무료 점심 제공 → ③ 불일치.
+a T-shirt with our university logo **will be given out** as a gift || 미래 수동태.
+
+@28 | 2024 Green Future 웹툰 공모전 안내
+#해석
+2024 Green Future 웹툰 공모전
+더 깨끗한 환경에 대한 여러분의 비전을 담은 웹툰을 만들어 창의력과 예술적 재능을 보여 주세요.
+주제: 녹색 미래를 위한 재생 에너지
+제출 세부 사항: 출품작은 10월 1일부터 11월 30일까지 접수합니다. / 출품작은 웹사이트에 업로드해야 합니다. / 각 참가자는 웹툰 한 편만 제출할 수 있습니다.
+상: 1등 1명 3,000달러 / 2등 2명 각 2,000달러 / 3등 3명 각 1,000달러
+수상자는 선정 위원회에서 결정되며 12월 30일에 발표됩니다.
+※ 자세한 정보는 웹사이트 www.grnftr.org를 방문하세요.
+#단어
+showcase | 보여 주다
+creativity | 창의력
+capture | 담아내다, 포착하다
+vision | 비전, 전망
+renewable energy | 재생 에너지
+submission | 제출(물)
+accept | 접수하다
+participant | 참가자
+prize money | 상금
+selection committee | 선정 위원회
+announce | 발표하다
+#구문
+**Showcase** your creativity ~ **by creating** a webtoon **that captures** your vision of a cleaner environment. || 명령문 + by 동명사 + 주격 관계대명사절.
+Each participant **is allowed to submit** only one webtoon. || be allowed to: ~하는 것이 허용되다.
+The winners **will be decided by** the selection committee **and will be announced** on December 30th. || 미래 수동태 병렬 → ⑤ 일치.
+
+@29 | 빅토리아 시대 영국의 산업 혁명과 불평등 (어법: ⑤ whose → which[that])
+#해석
+빅토리아 시대 영국은 산업 혁명의 완전한 발달로 특징지어진다. 영국은 세계 최초의 산업 국가가 되었고, 1850년경에는 농업보다 산업에 고용된 사람이 더 많은 최초의 국가가 되었다. 확대되는 무역은 제국의 성장과 동시에 일어나 영국에 막대한 부를 가져왔지만, 이 부는 고르게 분배되지 않았다. 많은 진취적인 개인들('자수성가한 사람들')이 미천한 출신에서 부와 영향력 있는 지위로 올라섰지만, 노동 계급의 많은 부분은 대도시의 과밀한 빈민가로 내몰렸고, 그곳에서 그들은 건강에 해로운 환경에서 낮은 임금을 받으며 장시간 일했다. 북부 잉글랜드의 제조업 도시들은 최악의 사례 일부를 제공했고, Kingsley의 'Alton Locke', Gaskell의 'Mary Barton', Dickens의 'Hard Times'와 같은 사회 의식적인 소설에 영감을 주었다. 남부에는 이미 세계에서 가장 큰 도시인 런던이 있었는데, 과잉 인구와 무계획적 성장으로 인해 생기는 모든 범죄, 악, 비참함을 보여 주고 있었다.
+[어법 포인트] ⑤ whose → which[that] (뒤에 주어가 빠진 불완전한 절 result from ~이 오므로 주격 관계대명사)
+#단어
+be characterised by | ~로 특징지어지다
+agriculture | 농업
+coincide with | ~와 동시에 일어나다
+evenly | 고르게
+distribute | 분배하다
+enterprising | 진취적인
+self-made | 자수성가한
+humble origins | 미천한 출신
+overcrowded | 과밀한
+slum | 빈민가
+wage | 임금
+manufacturing | 제조업의
+inspire | 영감을 주다
+socially conscious | 사회 의식적인
+misery | 비참함
+result from | ~로부터 생기다
+overpopulation | 과잉 인구
+#구문
+the first nation **to have more people employed in industry than in agriculture** || the first + 명사 + to부정사. have + 목적어 + 과거분사(목적어가 ~된).
+large sections of the working class **were forced into** the overcrowded slums of large cities **where** they worked long hours || 수동태(force A into B). 관계부사 where.
+**such** socially conscious novels **as** Kingsley's Alton Locke ~ || such A as B: B와 같은 A.
+London, already the largest city in the world, **showing** all the crime, evil, and misery **which result from** overpopulation ~ || 분사구문. 선행사가 복수(crime, evil, misery)이므로 result.
+
+@30 | 예측 가능하게 비합리적인 인간의 사고 (어휘: ⑤ rationality → irrationality)
+#해석
+우리는 모두 우리 자신을 합리적인 행위자, 즉 사고에 있어 신중하고 숙고하며, 건전하고 신뢰할 수 있는 판단을 할 수 있는 존재로 생각하기를 좋아한다. 우리는 일반적으로 다양한 관점을 고려하고 ① 정보에 근거한 결정을 내린다고 믿을지도 모른다. 사실 우리는, 심리학자 Dan Ariely가 그 주제에 관한 자신의 책 제목으로 붙였듯이, '예측 가능하게 비합리적'이다. 우리 모두는 자동적이고 반사적인 사고를 하며, 대개 ② 더 쉬운 길을 택하고 정신적 노력을 아낀다. 비록 우리 각자가 자신이 신중한 사고자라는 주관적인 인상을 가지고 있을지 모르지만, 우리는 흔히 성급한 판단을 하거나 전혀 진정한 판단을 하지 않는다. 게다가 수많은 편견이 성찰적이고 숙고하는 사고를 억제하거나 무시한다. 직관적 이론 또한 정확한 과학적 설명의 ③ 수용을 방해할 수 있다. 우리의 정신이 어떻게 작동하고 편견이 어떻게 작용할 수 있는지에 대해 더 많이 이해하는 것은 우리 각자를 오류가 있는 추론에 ④ 덜 영향받고, 더 합리적이며, 다른 사람들의 사고에 있는 문제를 더 잘 인식하게 만들 수 있다. 우리 정신 과정에 내재된 ⑤ 합리성(→ 비합리성)을 이해하는 법을 배우는 것은 또한 다른 사람들에게 더 효과적으로 정보를 제공하는 능력을 향상시키는 데 도움이 될 수 있다.
+#단어
+rational | 합리적인
+considered | 숙고한, 신중한
+sound | 건전한
+informed | 정보에 근거한
+predictably | 예측 가능하게
+irrational | 비합리적인
+reflexive | 반사적인
+conserve | 아끼다, 보존하다
+subjective | 주관적인
+snap judgment | 성급한 판단
+bias | 편견
+inhibit | 억제하다
+override | 무시하다, ~보다 우선하다
+deliberative | 숙고하는
+intuitive | 직관적인
+subject to | ~에 영향받기 쉬운
+fallacious | 오류가 있는
+built-in | 내재된
+#구문
+We all like to think of ourselves **as** rational actors, **careful and considered** in our thinking, **capable of** sound and reliable judgments. || think of A as B. 형용사구가 rational actors를 부연.
+**as** psychologist Dan Ariely **titled** his book on the topic || as: ~하듯이. title(동사): 제목을 붙이다.
+All of us engage in automatic, reflexive thinking, typically **taking** the easier path **and conserving** mental effort || 분사구문 병렬.
+**Understanding more about how our minds work and how biases may operate can make** us each **less subject to** fallacious reasoning, more rational, and more aware of ~ || 동명사 주어. make + 목적어 + 형용사(구) 병렬.
+**Learning to understand** the built-in irrationality of our mental processes can also **help us improve** our ability **to inform** others || 동명사 주어 + help + 목적어 + 동사원형.
+
+@31 | 빛에 이끌리기보다 갇히는 나방 (빈칸: trapped)
+#해석
+나방이 왜 빛에 이끌리는지에 관해 많은 논의가 있어 왔다. 나방은 빛에 이끌린다기보다는 빛에 [갇힌다]는 것이 합의된 견해인 것 같다. 빛은 곤충의 방향 감각을 잃게 하고 그것을 대기 비행 패턴으로 보내는 감각 과부하가 된다. 마하 밴드 이론이라고 불리는 한 가설은 나방이 광원 주위의 어두운 영역을 보고 빛에서 벗어나기 위해 그쪽으로 향한다고 말한다. 또 다른 이론은 나방이 광원에서 오는 빛을 중앙에 어두운 점이 있는 널리 퍼진 후광으로 인식한다고 말한다. 빛에서 벗어나려는 나방은 그 상상의 '출입구'를 향해 날아가고, 이는 그들을 광원에 더 가까이 데려간다. 빛에 접근하면서 그들의 기준점이 바뀌고, 그들은 출입구에 도달하려고 절망적으로 애쓰며 빛 주위를 맴돈다. 모든 사람은 현관 등 주위를 맴도는 나방을 잘 알고 있다. 그들의 비행은 목적이 없는 것처럼 보이지만, 그들은 빛의 끌어당김에서 벗어나려고 애쓰고 있는 것으로 여겨진다.
+#단어
+moth | 나방
+consensus | 합의
+not so much A as B | A라기보다는 B
+sensory overload | 감각 과부하
+disorient | 방향 감각을 잃게 하다
+holding pattern | 대기 비행 (패턴)
+hypothesis | 가설
+light source | 광원
+head for | ~로 향하다
+perceive | 인식하다
+diffuse | 널리 퍼진
+halo | 후광, 빛무리
+portal | 출입구
+reference point | 기준점
+porch | 현관
+#구문
+moths are **not so much** attracted to lights **as** they are trapped by them || not so much A as B: A라기보다는 B.
+a sensory overload **that disorients** the insects **and sends** them into a holding pattern || 주격 관계대명사절 안 동사 병렬.
+moths perceive the light **coming from a source as** a diffuse halo || perceive A as B. coming은 the light 수식.
+The moths, **attempting to escape the light**, fly toward that imagined "portal," **bringing** them closer to the source. || 분사구문 삽입 + 결과의 분사구문.
+they are, **it is believed**, trying to escape the pull of the light || 삽입절(그렇게 여겨진다).
+
+@32 | 통신 기술 투자는 다수의 사람에게 적절한 형태로 이루어지지 않는다 (빈칸: are most appropriate for the majority of people)
+#해석
+통신 기술의 이용을 결정하는 요인 중 하나는 장비와 인력에 이루어지는 투자의 종류, 즉 누가 투자하고 그들이 그 대가로 무엇을 기대하는지일 것이다. 그 투자가 반드시 [대다수의 사람에게 가장 적절한] 통신 형태로 이루어질 것이라는 보장은 없다. 투자 자금의 소유권이 상업 조직의 손에 있는 경향이 있기 때문에, 통신 기반 시설의 현대화는 잠재적 수익성에 기초해서만 이루어진다. 예를 들어 아프리카 대륙을 가로지르는 광섬유 통신 케이블 설치를 생각해 보라. 많은 아프리카 국가들이 그 개발에 관여하고 있지만, 그것의 운영 구조는 접속료를 지불할 수 있는 사람들을 지향할 것이다. 그것을 교육과 정보에 사용하기를 원할 수도 있는 많은 국가들은 그것이 너무 비쌀 뿐만 아니라 아예 이용할 수 없다는 것을 알게 될지도 모른다. 그 개발이 공동체의 수요보다는 투자 기회에 의해 주도되었다는 것에는 의심의 여지가 없다.
+#단어
+determine | 결정하다
+investment | 투자
+personnel | 인력
+in return | 대가로
+guarantee | 보장
+ownership | 소유권
+commercial | 상업적인
+modernisation | 현대화
+infrastructure | 기반 시설
+profitability | 수익성
+installation | 설치
+fibre-optic | 광섬유의
+continent | 대륙
+be oriented to | ~을 지향하다
+access | 접속, 접근
+#구문
+the kinds of investments **made in equipment and personnel**; **who makes them, and what they expect in return** || 과거분사 후치 수식. 세미콜론 뒤 간접의문문이 앞 내용 부연.
+There is no guarantee **that** the investment will necessarily be in forms of communication **that** are most appropriate ~ || 동격 that절 + 주격 관계대명사 that. not necessarily: 반드시 ~은 아닌(부분 부정).
+**Take, for example,** the installation of fibre-optic communications cable || take(생각해 보라) + 목적어.
+Many states **that might wish to use it** for education and information **may not only find it too expensive but also simply unavailable** to them || 관계사절이 주어 수식. find + 목적어 + 형용사. not only A but also B.
+**There can be no doubt that** the development has been led by investment opportunity **rather than** community demand || 동격 that. A rather than B.
+
+@33 | 머무는 활동이 많은 도시의 높은 질 (빈칸: the city quality is so inviting)
+#해석
+도시의 질은 선택적 활동에 매우 중요해서, 머무는 활동의 정도는 흔히 도시 공간의 질뿐만 아니라 도시 자체의 질을 측정하는 잣대로 사용될 수 있다. 도시의 많은 보행자가 반드시 좋은 도시 질의 지표인 것은 아니다. 돌아다니는 많은 사람은 흔히 부족한 대중교통 선택지나 도시의 다양한 기능 사이의 먼 거리의 신호일 수 있다. 반대로, 많은 사람이 걷지 않는 도시가 흔히 좋은 도시 질을 나타낸다고 주장할 수 있다. 로마 같은 도시에서 눈에 띄는 것은 바로 걷기보다는 광장에 서 있거나 앉아 있는 많은 사람이다. 그리고 그것은 필요 때문이 아니라 오히려 [도시의 질이 매우 매력적이기] 때문이다. 머물고 싶은 유혹이 그렇게 많은 도시 공간에서는 계속 움직이기가 어렵다. 대조적으로 많은 사람이 걸어서 지나가지만 거의 멈추거나 머무르지 않는 많은 새로운 지구와 단지들이 있다.
+#단어
+crucial | 매우 중요한
+optional | 선택적인
+extent | 정도
+measuring stick | 잣대, 척도
+pedestrian | 보행자
+indication | 지표, 표시
+insufficient | 부족한
+transit | 대중교통
+conversely | 반대로
+square | 광장
+conspicuous | 눈에 띄는
+temptation | 유혹
+quarter | 지구, 구역
+complex | (건물) 단지
+inviting | 매력적인, 유혹하는
+#구문
+City quality is **so crucial for** optional activities **that** the extent of staying activities can often be used as a measuring stick for the quality of the city **as well as** of its space || so ~ that 구문. B as well as A.
+Many pedestrians in a city are **not necessarily** an indication of good city quality || 부분 부정.
+**it can be claimed that** a city **in which** many people are not walking often indicates good city quality || 가주어 it-진주어 that절. 전치사 + 관계대명사.
+**it is the large number of people standing or sitting** in squares rather than walking **that is conspicuous** || It is ~ that 강조 구문(주어 강조).
+**In contrast are** many new quarters and complexes **that** many people walk through but rarely stop or stay in || 보어(In contrast) 문두 → 주어-동사 도치.
+
+@34 | 루소: 인간은 정서적 애착에 의해 형성된다 (빈칸: the shaping of the individual by his emotional attachments)
+#해석
+사람들이 다른 사람들을 필요로 한다는 것은 새로운 소식이 아니지만, 루소에게 이러한 의존은 동료애나 심지어 사랑을 훨씬 넘어 인간이 되는 과정 그 자체에까지 확장되었다. 루소는 사람은 태어나는 것이 아니라 만들어진다고 믿었는데, 모든 개인은 그 실현을 위해 다른 사람들의 적극적인 관여를 필요로 하는 잠재력의 묶음이라는 것이다. 자기 계발은 사회적 과정이다. 자급자족은 불가능한 환상이다. 대부분의 경우 루소는 그렇지 않기를 열렬히 바랐다. '로빈슨 크루소'는 그가 가장 좋아하는 책이었고, 그는 사회생활의 고통과 불확실성에서 벗어나기를 갈망했다. 그러나 그의 글은 [정서적 애착에 의한 개인의 형성]을 놀라울 정도로 명확하게 기록한다. "우리의 가장 달콤한 존재는 상대적이고 집단적이며, 우리의 진정한 자아는 완전히 우리 안에 있지 않다." 그리고 이 집단적 존재의 열쇠가 되는 것은 바로 친절함인데, 루소는 그것을 '피티에(pitié)'라는 항목 아래에서 분석했으며, 이는 '연민'으로 번역되지만 흄과 스미스가 정의한 '공감'에 훨씬 더 가깝다.
+#단어
+dependence | 의존
+companionship | 동료애
+a bundle of | ~의 묶음
+potential | 잠재력
+realization | 실현
+involvement | 관여
+self-development | 자기 계발
+self-sufficiency | 자급자족
+passionately | 열렬히
+yearn | 갈망하다
+document | 기록하다
+clarity | 명확성
+collective | 집단적인
+rubric | 항목, 제목
+translate as | ~로 번역되다
+sympathy | 공감
+attachment | 애착
+#구문
+**That people need other people is** hardly news || That절 주어 + 단수 동사. hardly: 거의 ~ 아닌.
+every individual (being) a bundle of potentials **whose realization requires** the active involvement of other people || 독립분사구문(being 생략). 소유격 관계대명사 whose.
+Rousseau wished passionately **that it were not** (an impossible fantasy) || wish + 가정법 과거.
+**it is kindness** ― which Rousseau analyzed under the rubric of pitié, **which translates as "pity" but is much closer to "sympathy" as Hume and Smith defined it** ― **that is** the key to this collective existence || It is ~ that 강조 구문 사이에 계속적 용법 관계사절이 삽입됨.
+
+@35 | 수집가를 위한 최고의 딜러들이 제공하는 폭넓은 서비스 (무관한 문장: ④)
+#해석
+최고의 딜러들은 단순히 상품을 진열해 두고 '재고에서 판매하는' 것보다 훨씬 더 폭넓은 서비스를 제공한다. 일단 특정 수집가의 요구를 알게 되면, 그들은 소장품의 빈틈을 채울 특정 물품을 적극적으로 찾을 수 있다. ① 그것이 그들의 일이고 그들이 전적으로 헌신하는 일이기 때문에, 그들은 필연적으로 어떤 비전문 수집가가 개발할 수 있는 것보다 훨씬 더 넓은 인맥을 갖게 될 것이다. ② 당연히 그들은 다른 도시의 딜러들, 그리고 일부 범주에서는 가장 중요하게 해외의 딜러들로부터 물품 입수 가능성에 대해 문의할 수 있다. ③ 그들은 모든 경매와 중요한 개인 판매 소식을 일상적으로 통지받을 것이며, 아직 판매되고 있지는 않지만 일정 가격에 구할 수 있을지도 모르는 물품에 대해 이따금 들을 수 있을 만큼 인맥이 충분히 좋을 것이다. (④ 딜러로부터 구매하는 것의 주된 이점은 구매에 대해 개인 맞춤 서비스를 받는 것이다.) ⑤ 이어서, 그들은 원하는 물품이나 주제의 '희망 목록'을 자신의 연락처들에 회람시킬 수 있어서, 고객 수집가들이 소장품을 확장할 가능성을 크게 높일 수 있다.
+#단어
+dealer | 딜러, 판매상
+on display | 진열된
+stock | 재고
+collector | 수집가
+fill gaps | 빈틈을 채우다
+devote oneself to | ~에 헌신하다
+inevitably | 필연적으로
+as a matter of course | 당연히
+enquire about | ~에 대해 문의하다
+availability | 입수 가능성
+overseas | 해외
+routinely | 일상적으로
+auction | 경매
+circulate | 회람시키다
+multiply | 크게 늘리다
+#구문
+Because it is their business, **to which they devote themselves full-time**, they will inevitably have a much wider network **than any non-professional collector can ever develop** || 계속적 용법 전치사 + 관계대명사. 비교 구문.
+They **will be routinely informed of** news of all auctions ~, and should be **well-enough connected to hear** occasionally of items **which are not yet quite on sale** || be informed of: ~을 통지받다. 형용사 + enough to부정사.
+they can circulate their own contacts with 'want-lists' of desired items or subjects, **multiplying** their client collectors' chances of expanding their collections || 결과의 분사구문.
+
+@36 | 연결주의 이론으로 본 학습: 새 정보의 낯섦 정도에 따른 조정 (순서: C-B-A)
+#해석
+[주어진 글] 만약 학습이 단순히 사실의 목록을 축적하는 문제라면, 우리가 이미 알고 있는 것을 약간 넘어서는 정보를 제시받든, 완전히 새로운 정보를 제시받든 아무런 차이가 없어야 한다.
+(C) 각각의 사실은 그저 따로따로 저장될 것이다. 그러나 연결주의 이론에 따르면 우리의 지식은 활동 패턴으로 조직되어 있으며, 우리가 새로운 것을 배울 때마다 새로운 정보를 추가하면서 옛 자료를 유지하도록 옛 패턴을 수정해야 한다.
+(B) 그 조정은 새로운 정보가 단지 약간 새로울 때, 즉 그것이 우리가 이미 알고 있는 것과 양립 가능해서 옛 패턴이 새로운 지식을 수용하는 데 약간의 조정만 필요할 때 분명히 가장 작다.
+(A) 그러나 우리가 완전히 새로운 것을 이해하려고 할 때는, 우리가 이미 가지고 있는 패턴의 단위에 더 큰 조정을 해야 하는데, 이는 우리 뇌의 많은 연결의 강도를 바꾸는 것을 필요로 하며, 이것은 어렵고 지치는 과정이다.
+#단어
+accumulate | 축적하다
+make a difference | 차이가 생기다
+store | 저장하다
+separately | 따로따로
+connectionist theory | 연결주의 이론
+modify | 수정하다
+adjustment | 조정
+compatible with | ~와 양립 가능한
+accommodate | 수용하다
+tiring | 지치게 하는
+#구문
+**If** learning **were** simply a matter of accumulating lists of facts, then it **shouldn't make** any difference **if** we are presented with information ~ **or** totally new information || 가정법 과거. 두 번째 if는 '~인지 (아닌지)'의 명사절.
+information **that is just a little bit beyond what we already know** || 주격 관계대명사절 + what 관계대명사절.
+**each time** we learn something new we have to modify the old patterns **so as to keep** the old material **while adding** the new information || each time: ~할 때마다. so as to: ~하기 위해. 접속사 + 분사.
+the old patterns **need only a little bit of adjustment to accommodate** the new knowledge || 목적의 to부정사.
+the units of the patterns we already have, **which requires changing** the strengths ~ || 계속적 용법 which(앞 내용 전체) + require + 동명사.
+
+@37 | 건강을 유지하기 위해 동물이 진화시킨 방법들 (순서: B-C-A)
+#해석
+[주어진 글] 건강과 동물이 원하는 것 사이에 일반적으로 밀접한 연관성이 존재하는 이유는 올바른 것을 얻기를 원하고 잘못된 것을 피하기를 원하는 것이 동물이 스스로를 건강하게 유지하는 주요 방식이기 때문이다.
+(B) 동물은 건강을 유지하고, 건강이 손상되었을 때 다시 회복하는 많은 다양한 방법을 진화시켜 왔는데, 다쳤을 때 상처를 치유하는 능력과 감염을 막기 위한 놀랍도록 복잡한 면역 체계가 그 예이다.
+(C) 그러나 동물은 부상과 질병이 일어나기도 전에 그것에 대처하는 데에도 똑같이 능숙하다. 그들은 위험을 예상하고 완전히 피하기 위한 복잡한 일련의 메커니즘을 진화시켜 왔다.
+(A) 그들은 최악의 상황이 결코 일어나지 않도록 선제적인 조치를 취할 수 있다. 그들은 지금이 아니라 미래의 어느 시점에 자신의 건강과 생존에 필요할 것들을 원하기 시작한다.
+#단어
+obtain | 얻다
+evolve | 진화시키다
+maintain | 유지하다
+regain | 회복하다
+heal | 치유하다
+wound | 상처
+immune system | 면역 체계
+ward off | 막다, 피하다
+infection | 감염
+be good at | ~에 능숙하다
+injury | 부상
+anticipate | 예상하다
+altogether | 완전히
+pre-emptive | 선제의
+#구문
+The generally close connection ~ exists **because wanting to obtain** the right things **and wanting to avoid** the wrong ones **are** major ways **in which** animals keep themselves healthy || because절 안의 동명사 주어 두 개 → 복수 동사 are. 전치사 + 관계대명사.
+many different ways **of maintaining** their health **and then regaining** it again **once it has been damaged** || of + 동명사 병렬. once: 일단 ~하면.
+an amazingly complex immune system **for warding off** infection || for + 동명사(목적).
+They can take pre-emptive action **so that the worst never happens**. || so that: ~하도록.
+things **that will be necessary** for their health and survival **not for now but for** some time in the future || not A but B.
+
+@38 | 로봇이 자신과 외부 대상을 구별하는 능력의 중요성 (주어진 문장 위치: ⑤)
+#해석
+지각하고 행동하도록 설계된 로봇의 구상과 공학에 관여하는 사람들은 환경 속의 다른 실재물로부터 자신을 구별하는 능력이 얼마나 근본적인지 알고 있다. 그러한 능력 없이는 어떤 목표 지향적 행동도 가능하지 않을 것이다. ( ① ) 방에 흩어진 블록을 쌓기 위해 그것들을 찾을 수 있는 로봇을 만들어야 한다고 상상해 보라. ( ② ) 이 간단한 작업조차 여러분의 기계가 자신의 기계 장치에서 비롯되는 자극과 환경 속 블록에서 비롯되는 자극을 구별할 수 있을 것을 요구할 것이다. ( ③ ) 여러분이 블록을 감지하고, 잡고, 쌓기 위해 로봇에 인공 눈과 인공 팔을 장착한다고 가정해 보라. ( ④ ) 성공하려면, 여러분의 기계는 블록의 감지와 자신의 팔의 감지를 구별할 수 있게 해 주는 어떤 내장 시스템을 가지고 있어야 할 것이다. ( ⑤ ) [그렇지 않으면, 로봇은 블록이 아니라 자기 자신을 끝없이 쫓을지도 모른다.] 여러분의 로봇은 자신을 목표나 외부 목적에서 멀어지게 하는 순환적이고 자기중심적인 행동을 하게 될 것이다.
+#단어
+conception | 구상
+engineering | 공학
+perceive | 지각하다
+fundamental | 근본적인
+discriminate | 구별하다
+entity | 실재물
+goal-oriented | 목표 지향적인
+scatter | 흩어지게 하다
+pile | 쌓다
+stimulation | 자극
+originate from | ~에서 비롯되다
+machinery | 기계 장치
+equip A with B | A에 B를 장착하다
+artificial | 인공의
+detect | 감지하다
+grab | 잡다
+circular | 순환적인
+self-centered | 자기중심적인
+#구문
+People **involved** in the conception and engineering of robots **designed to perceive and act know how fundamental is the ability** to discriminate oneself from other entities || 과거분사 후치 수식 두 번. 간접의문문에서 주어(the ability ~)가 길어 동사와 도치.
+**Without such an ability, no goal-oriented action would be possible.** || without 가정법 과거.
+a robot **able to search for** blocks **scattered** in a room **in order to pile** them || 형용사구·과거분사 후치 수식 + 목적의 to부정사.
+this simple task **would require that** your machine **be able to discriminate** between stimulation **that originates from** ~ **and** stimulation **that originates from** ~ || 요구 동사 require + that + (should) 동사원형.
+some built-in system **enabling it to discriminate** between the detection of a block and the detection of its own arm || 현재분사 후치 수식 + enable 목적어 to부정사.
+
+@39 | 보호 구역 관리에서 미래 예측의 불확실성 (주어진 문장 위치: ④)
+#해석
+생태계에 개입할지 여부와 어떻게 개입할지를 결정하기 위해, 보호 구역 관리자들은 보통 자신들이 개입하지 않는다면 미래의 생태계가 어떠할지에 대한 상당히 명확한 생각이 필요하다. ( ① ) 관리 관행은 보통 더 바람직한 미래 상태를 정의하고 생태계를 그 상태로 밀거나 이끌도록 설계된 관리 조치를 시행하는 것을 포함한다. ( ② ) 관리자들은 자신의 개입이 가져올 가능성이 높은 결과에 대한 확신이 필요하다. ( ③ ) 이 전통적이고 본질적으로 논리적인 접근법은 높은 수준의 예측 능력을 필요로 하며, 예측은 흔히 국지적이고 단기적인, 적절한 공간적·시간적 규모로 개발되어야 한다. ( ④ ) [불행히도, 보호 구역 관리에 가장 유용한 규모, 정확도, 정밀도에서 미래는 전례가 없을 것일 뿐만 아니라 예측할 수 없을 것이기도 하다.] 이를 설명하기 위해, 기후 변화를 예측하는 것, 생태계가 기후 변화에 어떻게 반응할 가능성이 있는지, 그리고 기후 변화의 해로운 영향에 대응하기 위해 취해질 수 있는 조치의 가능한 효과에 수반되는 불확실성을 생각해 보라. ( ⑤ ) 비슷한 불확실성이 다른 생태계 스트레스 요인의 미래 변화의 성격과 크기를 둘러싸고 있다.
+#단어
+scale | 규모
+accuracy | 정확도
+precision | 정밀도
+protected area | 보호 구역
+unprecedented | 전례가 없는
+unpredictable | 예측할 수 없는
+intervene | 개입하다
+ecosystem | 생태계
+reasonably | 상당히
+implement | 시행하다
+intervention | 개입
+inherently | 본질적으로
+spatial | 공간적인
+temporal | 시간적인
+near-term | 단기적인
+efficacy | 효과
+counter | 대응하다
+adverse | 해로운
+magnitude | 크기
+stressor | 스트레스 요인
+#구문
+the future **not only promises to be** unprecedented, **but it also promises to be** unpredictable || not only A but also B. promise to부정사: ~할 것 같다.
+To decide **whether and how to intervene** in ecosystems, ~ need a reasonably clear idea of **what future ecosystems would be like if they did not intervene** || whether/how + to부정사. 간접의문문 + 가정법 과거.
+management actions **designed to push or guide** ecosystems toward that condition || 과거분사 후치 수식.
+consider the uncertainties **involved in predicting** climatic changes, **how ecosystems are likely to respond** ~, and **the likely efficacy of actions that might be taken to counter** ~ || 전치사 in의 목적어로 동명사구·간접의문문·명사구 병렬.
+
+@40 | 동물의 울음과 인간 언어의 차이: 유한한 소리의 무한한 조합 (요약문: represents – finite)
+#해석
+인간의 말은 여러 면에서 다른 종의 울음소리와 다르다. 매우 중요한 한 가지 차이점은 다른 모든 동물이 의사소통의 일반 원칙으로 하나의 메시지에 하나의 소리를 사용한다는 것이다. 이는 가능한 메시지의 수가 매우 제한되어 있다는 것을 의미한다. 새로운 메시지가 그 체계에 포함되려면 새로운 소리도 도입되어야 한다. 처음 몇십 개의 소리 이후에는 새로운 구별되는 소리를 만들어 내는 것, 그리고 다음에 그것이 필요할 때를 위해 그것을 기억하는 것이 어려워진다. 인간의 말은 제한된 수의 소리를 결합하여 무제한의 메시지를 만드는 원리에 기반을 둔다. 전형적인 인간 언어에는 약 30~40개의 구별되는 말소리가 있다. 이러한 소리는 사슬로 결합되어 말 그대로 무제한의 단어를 형성할 수 있다. 한 번에 한 단어로만 의사소통할 수 있는 어린아이조차 다른 어떤 동물이 사용하는 어떤 체계보다 무한히 우수한 의사소통 체계를 사용한다.
+[요약문] 동물의 울음에서 각 소리는 다른 메시지를 (A) 나타내며, 이는 가능한 메시지의 수를 제한하는 반면, 인간 언어는 (B) 한정된 구별되는 소리의 집합을 이용해 무제한의 메시지를 만들어 낸다.
+#단어
+cry | 울음소리
+distinction | 차이점
+principle | 원칙
+restricted | 제한된
+distinctive | 구별되는
+build on | ~에 기반을 두다
+combine A into B | A를 결합해 B로 만들다
+unlimited | 무제한의
+chain | 사슬, 연쇄
+literally | 말 그대로
+infinitely | 무한히
+superior to | ~보다 우수한
+utilize | 사용하다
+finite | 한정된, 유한한
+#구문
+**If** a new message **is to be included** in the system, a new sound **has to be introduced**, too. || be to 용법(의도: ~하려면). 수동태.
+**it becomes difficult to invent** new distinctive sounds, **and also to remember** them **for the next time they are needed** || 가주어 it-진주어 to부정사 병렬. time 뒤 관계부사 생략.
+Even a small child, **who can communicate** by only one word at a time, uses a system for communication **that is infinitely superior to any system utilized by any other animal** || 계속적 용법 관계사절 삽입. superior to(than 아님). 과거분사 후치 수식.
+
+@41-42 | 시는 일상 언어를 새롭게 한다 (42번 어휘: (c) sensitive → insensitive)
+#해석
+문자 사회의 문자 시와 비문자 사회의 구전 시가 공동체에서 쓰이는 일상 언어와 상당히 다르다고 느낄 때 사람들은 옳다. 청자들은 단어의 (a) 이상한 사용, 어순의 재배열, 유운, 두운, 리듬, 각운, 사고의 압축 등을 받아들일 뿐만 아니라, 실제로 시에서 이러한 것들을 발견하기를 기대하며 시가 '시적'으로 들리지 않을 때 실망한다. 그러나 시를 완전히 (b) 다른 범주의 언어로 여기는 사람들은 시인의 진정한 성취를 알아듣지 못한다. 오히려 시인은 일상 언어에서 사용되는 것과 같은 언어의 원재료를 솜씨 있게 다룬다. 그의 기술은 이미 언어 속에 있는 자원에서 새로운 가능성을 찾는 것이다. 해변에 사는 사람들이 파도 소리에 너무 익숙해져서 더 이상 그것을 듣지 못하게 되는 것과 거의 같은 방식으로, 우리 대부분은 우리의 고막을 때리는 매일 수백만 개에 달하는 말의 밀물에 (c) 민감해졌다(→ 무감각해졌다). 시의 한 가지 기능은 (d) 새로운 인식으로 세상을 묘사하는 것, 즉 그것을 낯설게 만드는 것이며, 그래서 우리가 다시 한번 언어에 귀 기울이게 하는 것이다. 그러나 성공적인 시인은 결코 언어의 낯선 세계로 너무 멀리 떠나 청자 중 아무도 그를 (e) 따라올 수 없게 하지 않는다. 그는 여전히 의사소통자, 말의 사람으로 남는다.
+#단어
+literate | 문자를 사용하는
+oral | 구전의
+considerably | 상당히
+rearrangement | 재배열
+assonance | 유운
+alliteration | 두운
+rhyme | 각운
+compression | 압축
+be deaf to | ~을 알아듣지 못하다
+artfully | 솜씨 있게
+manipulate | 다루다, 조작하다
+raw material | 원재료
+resource | 자원
+be accustomed to | ~에 익숙하다
+flood tide | 밀물
+eardrum | 고막
+depict | 묘사하다
+perception | 인식
+depart | 떠나다, 벗어나다
+#구문
+Listeners **not only accept** the strange use of words ~ ― they **actually expect to find** these things in poetry || not only A ― (but also) B 구조.
+**those who regard** poetry **as** a different category of language altogether **are** deaf to ~ || those who ~ + 복수 동사. regard A as B.
+the poet artfully manipulates **the same** raw materials of his language **as are used** in everyday speech || the same ~ as: 유사관계대명사 as.
+**In much the same way that** people living at the seashore become **so accustomed to** the sound of waves **that** they no longer hear it || in the same way that: ~와 같은 방식으로. so ~ that 구문.
+the flood tide of words, **millions of them every day, that hit** our eardrums || 삽입 + 주격 관계대명사 that(선행사 the flood tide of words).
+the successful poet never departs **so far** into the strange world of language **that none of his listeners can follow** him || so ~ that 부정 구문.
+
+@43-45 | 중고 거래 앱으로 원하던 식물을 구한 Helen (43번 순서: C-B-D)
+#해석
+(A) Helen은 Anna라는 판매자로부터 중고 거래 앱 알림을 받았을 때 매우 기뻤다. 몇 달 동안 그녀는 하트 모양의 어둡고 벨벳 같은 잎을 가진 콜롬비아 식물인 필로덴드론 글로리오섬을 찾고 있었다. 그녀는 그것을 구하는 것을 거의 포기했었다. 그런데 Anna가 하나를 판매용으로 올렸다. 게시글에는 이렇게 적혀 있었다. "(a) 저는 해외로 이사 가서 제가 가장 좋아하는 식물을 팝니다. 오늘 Edincester Heights에서 가져가시면 시가의 절반인 현재 가격에 가져가실 수 있어요."
+(C) Helen은 즉시 판매자에게 메시지를 보냈다. "안녕하세요! (d) 당신의 식물을 구매하고 싶어요. 일정이 괜찮으시다면 10분 안에 갈 수 있어요!" Anna가 답했다. "안녕하세요! 제가 지금 직장에 있는데, 제 하우스메이트 Julia가 건물 앞에서 만날 수 있어요." 자신의 행운을 믿을 수 없어서 Helen은 신이 나서 답장을 입력했다. "좋아요! 지금 출발할 수 있어요. 검은색 야구 모자를 쓰고 갈게요."
+(B) 건물에 도착하자 Helen은 Julia가 들고 있는 큰 종이 가방으로 그녀를 알아볼 수 있었다. 가방 위로 잎이 삐져나와 있었다. (b) 그녀가 말했다. "Julia 씨시군요!" 그 여자는 웃으며 말했다. "네! 이 식물 잘 돌봐 주세요. Anna가 6년 동안 키워서 가족처럼 여기거든요." 그녀는 가방에서 두껍고 윤기 나는 잎을 가진 아주 작은 식물 하나를 더 꺼냈다. "이거 아세요? 드래곤스 테일이라고 해요. (c) 제 하우스메이트가 원하시면 이것도 가져가셔도 된다고 했어요."
+(D) Helen이 외쳤다. "네, 정말 좋아요! Anna에게 고맙다고 전해 주세요. 둘 다 상태가 정말 좋네요. 좋은 상태로 유지하는 팁이 있나요?" 가방을 건네주며 Julia가 대답했다. "저는 식물 전문가는 아니지만, Anna가 직사광선을 피하려고 창문에서 멀리 두었던 건 알아요. (e) 그녀에게 메시지를 보내 보는 게 어때요? 기꺼이 조언해 줄 거예요." "꼭 그렇게 할게요." Helen이 현금을 건네며 말했다.
+[지칭] (a) Anna (b) Helen (c) Anna (d) Anna (e) Anna → (b)만 Helen
+#단어
+thrilled | 매우 기쁜
+notification | 알림
+second-hand | 중고의
+velvety | 벨벳 같은
+give up on | ~을 포기하다
+put up for sale | 판매용으로 내놓다
+posting | 게시글
+move abroad | 해외로 이사하다
+market rate | 시가
+purchase | 구매하다
+identify | 알아보다
+stick out | 삐져나오다
+glossy | 윤기 나는
+exclaim | 외치다
+in good shape | 좋은 상태로
+direct sunlight | 직사광선
+hand over | 건네주다
+#구문
+she **had been looking for** a Philodendron gloriosum, a Colombian plant with dark, velvety leaves **shaped like hearts** || 과거완료 진행. 동격 + 과거분사 후치 수식.
+you can have it for the current price, **which is half the market rate** || 계속적 용법 which.
+**Unable to believe** her good luck, Helen typed back in excitement || being이 생략된 분사구문.
+Helen could identify Julia by the large paper bag **she was holding** || 목적격 관계대명사 생략.
+**Anna had it for six years, so she considers it family.** || consider + 목적어 + 목적격보어.
+Anna **kept them away from** windows **to avoid** direct sunlight. **Why don't you** message her? || keep A away from B. 목적의 to부정사. Why don't you ~?: ~하는 게 어때?
